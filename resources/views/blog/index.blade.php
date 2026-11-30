@@ -4,7 +4,7 @@
 
 @section('content')
     <!-- 1. Urutan Pertama: Slider Artikel Hits & Terbaru (Desain Sama Persis dengan Konten Kedua, Ukuran Lebih Besar, Hover Animation) -->
-    <section class="py-12 sm:py-16 bg-slate-50 overflow-hidden border-b border-gray-100 relative"
+    <section class="py-12 sm:py-16 bg-[#FAF7F2] overflow-hidden border-b border-[#EFE9DF] relative"
              x-data="{
                 isDown: false,
                 startX: 0,
@@ -126,7 +126,7 @@
     </section>
 
     <!-- 2. Urutan Kedua: Katalog Blog Lengkap dengan Filter Kategori & Kartu Animasi Hover -->
-    <section class="py-16 bg-slate-50" x-data="{ currentFilter: '{{ $category ?? 'All' }}' }">
+    <section class="py-16 bg-[#FAF7F2]" x-data="{ currentFilter: '{{ $category ?? 'All' }}' }">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
             
             <!-- Section Header (Rata Tengah, Tanpa Label Merah Kecil) & Filter Tabs -->
@@ -142,16 +142,16 @@
 
                 <!-- Category Filter Tabs -->
                 <div class="flex flex-wrap justify-center gap-2.5 pt-2">
-                    <button @click="currentFilter = 'All'" :class="currentFilter === 'All' || currentFilter === 'Semua' ? 'bg-[#ac0c0c] text-white shadow-md' : 'bg-white text-gray-700 border border-gray-200 hover:bg-gray-50'" class="px-6 py-2.5 rounded-full text-xs font-bold transition-all">
+                    <button @click="currentFilter = 'All'" :class="currentFilter === 'All' || currentFilter === 'Semua' ? 'bg-[#ac0c0c] text-white shadow-md' : 'bg-white text-gray-700 border border-[#E8E1D6] hover:bg-[#FAF7F2]'" class="px-6 py-2.5 rounded-full text-xs font-bold transition-all">
                         {{ __('Semua Kategori') }}
                     </button>
-                    <button @click="currentFilter = 'Pembersihan Rumah'" :class="currentFilter === 'Pembersihan Rumah' || currentFilter === 'Home Cleaning' || currentFilter === 'Cleaning Service' ? 'bg-[#ac0c0c] text-white shadow-md' : 'bg-white text-gray-700 border border-gray-200 hover:bg-gray-50'" class="px-6 py-2.5 rounded-full text-xs font-bold transition-all">
+                    <button @click="currentFilter = 'Pembersihan Rumah'" :class="currentFilter === 'Pembersihan Rumah' || currentFilter === 'Home Cleaning' || currentFilter === 'Cleaning Service' ? 'bg-[#ac0c0c] text-white shadow-md' : 'bg-white text-gray-700 border border-[#E8E1D6] hover:bg-[#FAF7F2]'" class="px-6 py-2.5 rounded-full text-xs font-bold transition-all">
                         {{ __('Pembersihan Rumah') }}
                     </button>
-                    <button @click="currentFilter = 'Perbaikan Rumah'" :class="currentFilter === 'Perbaikan Rumah' || currentFilter === 'Jasa Tukang & Renovasi' ? 'bg-[#ac0c0c] text-white shadow-md' : 'bg-white text-gray-700 border border-gray-200 hover:bg-gray-50'" class="px-6 py-2.5 rounded-full text-xs font-bold transition-all">
+                    <button @click="currentFilter = 'Perbaikan Rumah'" :class="currentFilter === 'Perbaikan Rumah' || currentFilter === 'Jasa Tukang & Renovasi' ? 'bg-[#ac0c0c] text-white shadow-md' : 'bg-white text-gray-700 border border-[#E8E1D6] hover:bg-[#FAF7F2]'" class="px-6 py-2.5 rounded-full text-xs font-bold transition-all">
                         {{ __('Perbaikan Rumah') }}
                     </button>
-                    <button @click="currentFilter = 'Pengangkutan Sampah'" :class="currentFilter === 'Pengangkutan Sampah' ? 'bg-[#ac0c0c] text-white shadow-md' : 'bg-white text-gray-700 border border-gray-200 hover:bg-gray-50'" class="px-6 py-2.5 rounded-full text-xs font-bold transition-all">
+                    <button @click="currentFilter = 'Pengangkutan Sampah'" :class="currentFilter === 'Pengangkutan Sampah' ? 'bg-[#ac0c0c] text-white shadow-md' : 'bg-white text-gray-700 border border-[#E8E1D6] hover:bg-[#FAF7F2]'" class="px-6 py-2.5 rounded-full text-xs font-bold transition-all">
                         {{ __('Pengangkutan Sampah') }}
                     </button>
                 </div>
@@ -222,7 +222,7 @@
                         <a href="{{ route('blog.show', $post->slug) }}" class="absolute inset-0 z-30 focus:outline-none focus:ring-2 focus:ring-[#ac0c0c] rounded-3xl" aria-label="{{ __($post->title) }}"></a>
                     </div>
                 @empty
-                    <div class="col-span-full py-16 text-center bg-white rounded-3xl border border-dashed border-gray-200 space-y-3">
+                    <div class="col-span-full py-16 text-center bg-white rounded-3xl border border-dashed border-[#E8E1D6] space-y-3">
                         <p class="text-sm font-bold text-gray-700">{{ __('Artikel Belum Tersedia') }}</p>
                         <p class="text-xs text-gray-500 max-w-md mx-auto">{{ __('Konten artikel dan tips bermanfaat seputar fasilitas akan segera diperbarui.') }}</p>
                     </div>

@@ -4,7 +4,7 @@
 
 @section('content')
     <!-- Hero Section -->
-    <section class="py-16 md:py-24 bg-slate-50 border-b border-gray-100">
+    <section class="py-16 md:py-24 bg-[#FAF7F2] border-b border-[#EFE9DF]">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 <!-- Left: Title & Subtitle -->
@@ -20,7 +20,7 @@
 
                 <!-- Right: Hero Building Image -->
                 <div class="lg:col-span-6">
-                    <div class="rounded-3xl overflow-hidden shadow-2xl border border-gray-100 bg-white">
+                    <div class="rounded-3xl overflow-hidden shadow-2xl border border-[#EFE9DF] bg-white">
                         <img src="{{ asset('images/team-indonesia.png') }}" alt="Tim KOOTA SERVICE" class="w-full h-[360px] sm:h-[420px] object-cover">
                     </div>
                 </div>
@@ -29,7 +29,7 @@
     </section>
 
     <!-- Section: 3 Layanan Utama Kami -->
-    <section class="py-20 bg-white border-b border-gray-100">
+    <section class="py-20 bg-white border-b border-[#EFE9DF]">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
             <div class="text-center max-w-3xl mx-auto space-y-3">
                 <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0f172a] tracking-tight">
@@ -43,10 +43,10 @@
             <!-- Grid 3 Services -->
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 @foreach($services as $service)
-                    <div class="bg-slate-50 rounded-3xl overflow-visible border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 group flex flex-col justify-between hover:-translate-y-1">
+                    <div class="bg-[#FAF7F2] rounded-3xl overflow-visible border border-[#EFE9DF] shadow-sm hover:shadow-xl transition-all duration-300 group flex flex-col justify-between hover:-translate-y-1">
                         <div>
                             <!-- Top Image -->
-                            <div class="h-52 overflow-hidden rounded-t-3xl relative bg-gray-100">
+                            <div class="h-52 overflow-hidden rounded-t-3xl relative bg-[#F3EDE3]">
                                 <img src="{{ $service->hero_image }}" alt="{{ $service->title }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             </div>
 
@@ -75,7 +75,7 @@
     </section>
 
     <!-- Section: Why Us (Official 4 Points from User) -->
-    <section class="py-20 bg-slate-50 border-b border-gray-100">
+    <section class="py-20 bg-[#FAF7F2] border-b border-[#EFE9DF]">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
             <div class="text-center max-w-3xl mx-auto space-y-3">
                 <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0f172a] tracking-tight">
@@ -117,7 +117,7 @@
                 @foreach($featuresList as $f)
                     <div class="flex flex-col group">
                         <!-- Clean Calendar Sheet Card -->
-                        <div class="bg-white rounded-2xl sm:rounded-3xl border border-gray-200/90 shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-xl transition-all duration-300 flex flex-col justify-between flex-1 overflow-hidden group-hover:border-[#ac0c0c]/40">
+                        <div class="bg-white rounded-2xl sm:rounded-3xl border border-[#E8E1D6] shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-xl transition-all duration-300 flex flex-col justify-between flex-1 overflow-hidden group-hover:border-[#ac0c0c]/40">
                             <!-- Calendar Red Header Strip -->
                             <div class="bg-[#ac0c0c] text-white px-5 py-2.5 flex items-center justify-between">
                                 <span class="text-[11px] font-black uppercase tracking-widest text-white">
@@ -142,7 +142,7 @@
                                     </p>
                                 </div>
 
-                                <div class="pt-3 border-t border-gray-100 flex items-center justify-between text-[11px] text-gray-400">
+                                <div class="pt-3 border-t border-[#EFE9DF] flex items-center justify-between text-[11px] text-gray-400">
                                     <span class="font-medium text-gray-500">{{ __('SOP Terstandarisasi') }}</span>
                                     <svg class="w-4 h-4 text-[#ac0c0c]" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
                                 </div>

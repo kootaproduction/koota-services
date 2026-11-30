@@ -4,7 +4,7 @@
 
 @section('content')
     <!-- Hero Section -->
-    <section class="relative bg-white py-16 md:py-24 overflow-hidden border-b border-slate-200/70">
+    <section class="relative bg-white py-16 md:py-24 overflow-hidden border-b border-[#EAE3D9]">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 <!-- Left Column -->
@@ -50,7 +50,7 @@
     </section>
 
     <!-- Section 2: Layanan Utama Kami (3 Services Only) -->
-    <section id="layanan-utama" class="py-20 bg-white border-b border-gray-100">
+    <section id="layanan-utama" class="py-20 bg-white border-b border-[#EFE9DF]">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
             <div class="text-center max-w-3xl mx-auto space-y-3">
                 <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0f172a] tracking-tight">
@@ -94,7 +94,7 @@
 
                                     <div class="service-card-anim-item service-card-anim-item-delay mt-4 pt-3.5 border-t border-white/20 flex items-center justify-between">
                                         <!-- Primary Detail Button -->
-                                        <span class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white text-[#ac0c0c] hover:bg-gray-100 font-bold text-xs sm:text-sm shadow-md transition-all">
+                                        <span class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white text-[#ac0c0c] hover:bg-[#EFE8DC] font-bold text-xs sm:text-sm shadow-md transition-all">
                                             <span>{{ __('Pelajari Layanan') }}</span>
                                             <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
@@ -114,14 +114,14 @@
     </section>
 
     <!-- Section 3: Bagian Why Us (Official 4 Points from User) -->
-    <section class="py-20 bg-slate-50 border-b border-gray-100">
+    <section class="py-20 bg-[#FAF7F2] border-b border-[#EFE9DF]">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 <!-- Left: Local Indonesian Team Photo -->
                 <div class="lg:col-span-5">
-                    <div class="rounded-3xl overflow-hidden shadow-xl border border-gray-100 bg-white relative">
+                    <div class="rounded-3xl overflow-hidden shadow-xl border border-[#EFE9DF] bg-white relative">
                         <img src="/images/tim.png" alt="Tim Profesional Lokal KOOTA SERVICE" class="w-full h-[450px] object-cover">
-                        <div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-md p-4 rounded-2xl border border-gray-100 shadow-lg">
+                        <div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-md p-4 rounded-2xl border border-[#EFE9DF] shadow-lg">
                             <p class="text-xs font-bold text-[#ac0c0c] uppercase tracking-wider">{{ __('Kualitas Terjamin') }}</p>
                             <p class="text-sm font-extrabold text-gray-900">{{ __('SDM Profesional & Berpengalaman') }}</p>
                         </div>
@@ -139,7 +139,7 @@
                     <!-- 4 Points Cards -->
                     <div class="space-y-4">
                         <!-- Point 1 -->
-                        <div class="relative overflow-hidden bg-white rounded-2xl border border-gray-100 shadow-2xs">
+                        <div class="relative overflow-hidden bg-white rounded-2xl border border-[#EFE9DF] shadow-2xs">
                             <div class="absolute top-0 right-0 w-14 h-12 sm:w-16 sm:h-14 bg-[#ac0c0c] text-white rounded-bl-2xl flex items-center justify-center font-extrabold text-sm">
                                 01
                             </div>
@@ -154,7 +154,7 @@
                         </div>
 
                         <!-- Point 2 -->
-                        <div class="relative overflow-hidden bg-white rounded-2xl border border-gray-100 shadow-2xs">
+                        <div class="relative overflow-hidden bg-white rounded-2xl border border-[#EFE9DF] shadow-2xs">
                             <div class="absolute top-0 right-0 w-14 h-12 sm:w-16 sm:h-14 bg-[#ac0c0c] text-white rounded-bl-2xl flex items-center justify-center font-extrabold text-sm">
                                 02
                             </div>
@@ -169,7 +169,7 @@
                         </div>
 
                         <!-- Point 3 -->
-                        <div class="relative overflow-hidden bg-white rounded-2xl border border-gray-100 shadow-2xs">
+                        <div class="relative overflow-hidden bg-white rounded-2xl border border-[#EFE9DF] shadow-2xs">
                             <div class="absolute top-0 right-0 w-14 h-12 sm:w-16 sm:h-14 bg-[#ac0c0c] text-white rounded-bl-2xl flex items-center justify-center font-extrabold text-sm">
                                 03
                             </div>
@@ -184,7 +184,7 @@
                         </div>
 
                         <!-- Point 4 -->
-                        <div class="relative overflow-hidden bg-white rounded-2xl border border-gray-100 shadow-2xs">
+                        <div class="relative overflow-hidden bg-white rounded-2xl border border-[#EFE9DF] shadow-2xs">
                             <div class="absolute top-0 right-0 w-14 h-12 sm:w-16 sm:h-14 bg-[#ac0c0c] text-white rounded-bl-2xl flex items-center justify-center font-extrabold text-sm">
                                 04
                             </div>
@@ -205,7 +205,7 @@
 
     <!-- Section: Transformasi Before & After -->
     @if(isset($transformations) && $transformations->isNotEmpty())
-        <section class="py-20 bg-white border-b border-gray-100">
+        <section class="py-20 bg-white border-b border-[#EFE9DF]">
             <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
                 <!-- Section Header -->
                 <div class="text-center max-w-3xl mx-auto space-y-3">
@@ -220,7 +220,7 @@
                 <!-- Grid Cards -->
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                     @foreach($transformations as $item)
-                        <div class="bg-slate-50 rounded-3xl border border-gray-200/80 overflow-hidden shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+                        <div class="bg-[#FAF7F2] rounded-3xl border border-[#E8E1D6] overflow-hidden shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
                             <!-- Before & After Comparison Frame -->
                             <div class="grid grid-cols-2 h-56 sm:h-64 relative bg-gray-900 overflow-hidden">
                                 <div class="relative group">
@@ -261,7 +261,7 @@
                                 @endif
 
                                 @if($item->duration)
-                                    <div class="pt-2 border-t border-gray-200/60 flex items-center justify-between text-xs text-gray-500">
+                                    <div class="pt-2 border-t border-[#E8E1D6]/60 flex items-center justify-between text-xs text-gray-500">
                                         <span>{{ __('Estimasi Waktu') }}</span>
                                         <span class="font-bold text-gray-900">{{ __($item->duration) }}</span>
                                     </div>
@@ -276,7 +276,7 @@
 
     <!-- Section: Ulasan & Testimonial Pelanggan -->
     @if(isset($testimonials) && $testimonials->isNotEmpty())
-        <section class="py-20 bg-slate-50 border-b border-gray-100">
+        <section class="py-20 bg-[#FAF7F2] border-b border-[#EFE9DF]">
             <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
                 <!-- Section Header -->
                 <div class="text-center max-w-3xl mx-auto space-y-3">
@@ -291,7 +291,7 @@
                 <!-- Grid Testimonials -->
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                     @foreach($testimonials as $testi)
-                        <div class="bg-white rounded-3xl p-6 border border-gray-200/80 shadow-2xs hover:shadow-lg transition-all duration-300 flex flex-col justify-between space-y-4">
+                        <div class="bg-white rounded-3xl p-6 border border-[#E8E1D6] shadow-2xs hover:shadow-lg transition-all duration-300 flex flex-col justify-between space-y-4">
                             <div class="space-y-3">
                                 <!-- Star Rating -->
                                 <div class="flex items-center gap-1 text-amber-400">
@@ -308,7 +308,7 @@
                                 </p>
                             </div>
 
-                            <div class="pt-4 border-t border-gray-100 space-y-0.5">
+                            <div class="pt-4 border-t border-[#EFE9DF] space-y-0.5">
                                 <p class="font-bold text-sm text-gray-900 leading-tight">
                                     {{ $testi->client_name }}
                                 </p>
@@ -367,7 +367,7 @@
                         <!-- Question Bar (Hover Target) -->
                         <div 
                             class="w-full flex items-center justify-between p-4 sm:p-5 rounded-2xl border transition-all duration-200 cursor-pointer select-none"
-                            :class="activeFaq === {{ $faq->id }} ? 'bg-red-50/70 border-red-200 shadow-md translate-x-1' : 'bg-slate-50 border-gray-200 hover:border-red-200 hover:bg-white shadow-2xs'"
+                            :class="activeFaq === {{ $faq->id }} ? 'bg-red-50/70 border-red-200 shadow-md translate-x-1' : 'bg-[#FAF7F2] border-[#E8E1D6] hover:border-red-200 hover:bg-white shadow-2xs'"
                         >
                             <span 
                                 class="text-sm sm:text-base font-bold text-gray-900 transition-colors leading-relaxed pr-4"
@@ -379,7 +379,7 @@
 
                             <div 
                                 class="w-7 h-7 rounded-full flex items-center justify-center shrink-0 transition-all duration-200"
-                                :class="activeFaq === {{ $faq->id }} ? 'bg-[#ac0c0c] text-white rotate-90 shadow-2xs' : 'bg-gray-200/70 text-gray-400'"
+                                :class="activeFaq === {{ $faq->id }} ? 'bg-[#ac0c0c] text-white rotate-90 shadow-2xs' : 'bg-[#EFE8DC] text-gray-400'"
                             >
                                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/>
@@ -400,7 +400,7 @@
                             class="absolute bottom-full left-0 right-0 mb-3 z-30 p-5 sm:p-6 rounded-2xl bg-white text-gray-800 border border-red-100 shadow-[0_20px_45px_rgba(172,12,12,0.12)] pointer-events-none"
                         >
                             <div class="space-y-2">
-                                <div class="flex items-center justify-between pb-2 border-b border-gray-100">
+                                <div class="flex items-center justify-between pb-2 border-b border-[#EFE9DF]">
                                     <span class="text-xs font-bold text-[#ac0c0c] uppercase tracking-wider flex items-center gap-1.5">
                                         <span class="w-1.5 h-1.5 rounded-full bg-[#ac0c0c]"></span>
                                         {{ __('Jawaban') }}
