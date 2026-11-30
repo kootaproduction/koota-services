@@ -416,22 +416,21 @@
                 </div>
 
                 <div class="lg:col-span-5">
-                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-gray-100 bg-white group">
-                        <img src="{{ $service->hero_image }}" alt="{{ __($service->title) }}" class="w-full h-[420px] object-cover group-hover:scale-105 transition-transform duration-700">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent"></div>
-
-                        <!-- Trust Card Overlays -->
-                        <div class="absolute bottom-6 inset-x-6 space-y-2.5 z-10">
-                            <div class="flex items-center gap-2.5 p-3 rounded-2xl bg-white/95 backdrop-blur-md shadow-md text-xs font-bold text-gray-900">
-                                <span class="w-6 h-6 rounded-full bg-red-50 text-[#ac0c0c] flex items-center justify-center shrink-0">
-                                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                    <div class="rounded-2xl overflow-hidden shadow-sm border border-slate-200/90 bg-white group">
+                        <div class="overflow-hidden">
+                            <img src="{{ $service->hero_image }}" alt="{{ __($service->title) }}" class="w-full h-[320px] sm:h-[350px] object-cover group-hover:scale-105 transition-transform duration-700">
+                        </div>
+                        <div class="p-5 sm:p-6 border-t border-slate-100 space-y-3 bg-white">
+                            <p class="border-l-2 border-[#ac0c0c] pl-3 text-sm font-bold text-slate-900 leading-snug">
+                                {{ __('Garansi Kualitas & SOP Pengerjaan Ketat') }}
+                            </p>
+                            <div class="pt-2 border-t border-slate-100 flex flex-col gap-0.5">
+                                <span class="text-[11px] font-medium uppercase tracking-wider text-slate-400">
+                                    {{ __('Wilayah Layanan Resmi') }}
                                 </span>
-                                <span>{{ __('Garansi Kualitas & SOP Pengerjaan Ketat') }}</span>
-                            </div>
-
-                            <div class="flex items-center justify-between text-[11px] text-white/90 font-medium px-2">
-                                <span>{{ __('Wilayah Layanan Resmi') }}</span>
-                                <span class="font-bold text-white">{{ __('Surabaya • Sidoarjo • Gresik • Bali • Jakarta') }}</span>
+                                <span class="text-xs font-semibold text-slate-700">
+                                    {{ __('Surabaya • Sidoarjo • Gresik • Bali • Jakarta') }}
+                                </span>
                             </div>
                         </div>
                     </div>
