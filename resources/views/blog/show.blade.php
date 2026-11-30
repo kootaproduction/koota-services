@@ -17,14 +17,6 @@
                     <span>{{ __('Kembali ke Blog') }}</span>
                 </a>
 
-                <!-- Breadcrumb Path -->
-                <nav class="hidden sm:flex items-center gap-2 text-xs text-[#6F6A63] font-medium">
-                    <a href="{{ route('home') }}" class="hover:text-[#292929] transition-colors">{{ __('Beranda') }}</a>
-                    <span>/</span>
-                    <a href="{{ route('blog.index') }}" class="hover:text-[#292929] transition-colors">{{ __('Blog') }}</a>
-                    <span>/</span>
-                    <span class="text-[#ac0c0c] font-bold truncate max-w-[220px]">{{ __($post->category) }}</span>
-                </nav>
             </div>
         </div>
 
@@ -35,14 +27,6 @@
             <header class="max-w-4xl space-y-5">
                 <!-- Metadata Badges -->
                 <div class="flex flex-wrap items-center gap-3 text-xs">
-                    <!-- Category Tag -->
-                    <a href="{{ route('blog.index', ['category' => $post->category]) }}" 
-                       class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-100/80 text-[#ac0c0c] font-extrabold uppercase tracking-wider text-[11px] border border-red-200 hover:bg-[#ac0c0c] hover:text-white transition-all shadow-[0_2px_10px_rgba(41,41,41,0.04)]">
-                        <span class="w-1.5 h-1.5 rounded-full bg-[#ac0c0c] animate-pulse"></span>
-                        <span>{{ __($post->category) }}</span>
-                    </a>
-
-                    <span class="text-gray-300">•</span>
 
                     <!-- Reading Time -->
                     <span class="inline-flex items-center gap-1.5 text-[#6F6A63] font-medium">
@@ -186,20 +170,6 @@
                         </div>
                     </div>
 
-                    <!-- Author Editorial Profile Card -->
-                    <div class="p-6 sm:p-8 rounded-3xl bg-[#FFFEFC] border border-[#E8E2D9] shadow-xs flex flex-col sm:flex-row items-center sm:items-start gap-5 text-center sm:text-left">
-                        <div class="w-14 h-14 rounded-2xl bg-[#FFFEFC] border border-[#E8E2D9] flex items-center justify-center p-2.5 shadow-xs shrink-0">
-                            <img src="{{ asset('images/logo.svg') }}" alt="KOOTA SERVICES" class="w-full h-full object-contain">
-                        </div>
-                        <div class="space-y-2">
-                            <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-3">
-                                <h3 class="text-base font-bold text-[#292929]">{{ __('Diterbitkan oleh KOOTA SERVICES') }}</h3>
-                            </div>
-                            <p class="text-xs text-[#6F6A63] leading-relaxed">
-                                {{ __('KOOTA SERVICES adalah penyedia layanan terpadu profesional untuk Home Cleaning, Perbaikan Rumah, dan Pengangkutan Sampah berlisensi di Surabaya, Sidoarjo, Gresik, Bali, dan Jakarta. Seluruh artikel disusun berdasarkan pengalaman teknis nyata di lapangan.') }}
-                            </p>
-                        </div>
-                    </div>
 
                 </div>
 

@@ -3,16 +3,6 @@
 @section('title', __($project->title) . ' - ' . __('Portofolio Proyek') . ' KOOTA SERVICES')
 
 @section('content')
-    <!-- Breadcrumb -->
-    <div class="bg-[#FFFEFC] border-b border-[#E8E2D9] py-3 text-xs text-[#6F6A63]">
-        <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center space-x-2">
-            <a href="{{ route('home') }}" class="hover:text-[#ac0c0c] transition-colors">{{ __('Home') }}</a>
-            <span>›</span>
-            <a href="{{ route('portfolio.index') }}" class="hover:text-[#ac0c0c] transition-colors">{{ __('Portofolio') }}</a>
-            <span>›</span>
-            <span class="font-bold text-[#292929] truncate max-w-xs">{{ __($project->title) }}</span>
-        </div>
-    </div>
 
     @php
         $photos = array_values(array_unique(array_filter(array_merge([$project->image], $project->gallery_images ?? []))));

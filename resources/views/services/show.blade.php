@@ -3,16 +3,6 @@
 @section('title', __($service->title) . ' - KOOTA SERVICE')
 
 @section('content')
-    <!-- Breadcrumb -->
-    <div class="bg-white border-b border-[#E8E2D9] py-3 text-xs text-[#6F6A63]">
-        <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center space-x-2">
-            <a href="{{ route('home') }}" class="hover:text-[#ac0c0c] transition-colors">{{ __('Home') }}</a>
-            <span class="text-gray-300">/</span>
-            <a href="{{ route('services.index') }}" class="hover:text-[#ac0c0c] transition-colors">{{ __('Layanan') }}</a>
-            <span class="text-gray-300">/</span>
-            <span class="font-bold text-[#292929]">{{ __($service->title) }}</span>
-        </div>
-    </div>
 
     @php
         $slug = $service->slug;
@@ -361,22 +351,6 @@
                 {{ $heroHook }}
             </h1>
 
-            <!-- Sub Scope Pills -->
-            <div class="flex flex-wrap justify-center items-center gap-2 max-w-3xl mx-auto pt-1">
-                @foreach(explode(', ', $heroSubPills) as $pill)
-                    <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-[#292929] border border-[#E8E2D9] shadow-[0_2px_10px_rgba(41,41,41,0.04)]">
-                        {{ $pill }}
-                    </span>
-                @endforeach
-            </div>
-
-            <!-- CTA -->
-            <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3.5">
-                <a href="#detail-layanan" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-white hover:bg-[#EFEBE3] text-[#292929] hover:text-[#ac0c0c] font-semibold text-sm sm:text-base border border-[#E8E2D9] hover:border-[#ac0c0c] shadow-xs transition-all">
-                    <span>{{ __('Pelajari Lingkup Layanan') }}</span>
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-                </a>
-            </div>
         </div>
     </section>
 
