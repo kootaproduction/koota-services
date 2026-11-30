@@ -569,7 +569,7 @@
                                     {!! $social['svg'] !!}
                                 </a>
                             @else
-                                <span aria-label="{{ $social['name'] }}" aria-disabled="true" title="{{ $social['name'] }} ({{ __('Segera hadir') }})" class="inline-flex w-11 h-11 rounded-xl items-center justify-center bg-neutral-900 text-neutral-600 border border-neutral-800 cursor-not-allowed">
+                                <span aria-label="{{ $social['name'] }}" class="inline-flex w-11 h-11 rounded-xl items-center justify-center bg-white text-[#ac0c0c] shadow-sm cursor-default">
                                     {!! $social['svg'] !!}
                                 </span>
                             @endif
