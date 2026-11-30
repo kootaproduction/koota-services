@@ -55,7 +55,7 @@
                          x-transition:leave="transition ease-in duration-150" 
                          x-transition:leave-start="opacity-100 translate-y-0" 
                          x-transition:leave-end="opacity-0 translate-y-2" 
-                         class="fixed left-1/2 top-[5.25rem] -translate-x-1/2 w-[min(800px,calc(100vw-2rem))] max-h-[calc(100dvh-6rem)] overflow-y-auto bg-[#FAF6EE]/98 backdrop-blur-xl rounded-2xl shadow-2xl border border-[#EFE9DF]/80 p-4 sm:p-6 lg:p-8 z-[60]"
+                         class="fixed left-1/2 top-[5.25rem] -translate-x-1/2 w-[min(800px,calc(100vw-2rem))] max-h-[calc(100dvh-6rem)] overflow-y-auto bg-[#F3EBDD]/98 backdrop-blur-xl rounded-2xl shadow-2xl border border-[#EFE9DF]/80 p-4 sm:p-6 lg:p-8 z-[60]"
                          style="display: none;">
                         
                         <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 sm:gap-4 lg:gap-6 text-left">
@@ -124,7 +124,7 @@
 
                 <!-- Modern Glossy Language Switcher with Flags -->
                 <div class="relative" x-data="{ openLang: false }">
-                    <button @click="openLang = !openLang" class="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-white/80 backdrop-blur-md border border-[#EAE2D6]/60 text-sm font-semibold text-gray-700 hover:bg-white hover:shadow-md focus:outline-none transition-all duration-200">
+                    <button @click="openLang = !openLang" class="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-white/80 backdrop-blur-md border border-[#E5DAC7]/60 text-sm font-semibold text-gray-700 hover:bg-white hover:shadow-md focus:outline-none transition-all duration-200">
                         @if(app()->getLocale() === 'en')
                             <img src="https://flagcdn.com/w40/us.png" alt="EN" class="w-5 h-3.5 rounded-sm object-cover shadow-xs">
                             <span class="text-xs font-bold">EN</span>
@@ -145,13 +145,13 @@
                          x-transition:leave="transition ease-in duration-150"
                          x-transition:leave-start="opacity-100 scale-100"
                          x-transition:leave-end="opacity-0 scale-95"
-                         class="absolute right-0 mt-2 w-36 bg-[#FAF6EE]/95 backdrop-blur-xl rounded-2xl shadow-2xl border border-[#EFE9DF]/80 py-2 z-50"
+                         class="absolute right-0 mt-2 w-36 bg-[#F3EBDD]/95 backdrop-blur-xl rounded-2xl shadow-2xl border border-[#EFE9DF]/80 py-2 z-50"
                          style="display: none;">
-                        <a href="{{ route('locale.switch', 'en') }}" class="flex items-center gap-3 px-4 py-2.5 text-sm font-semibold transition-colors {{ app()->getLocale() === 'en' ? 'text-[#ac0c0c] bg-red-50/60' : 'text-gray-700 hover:bg-[#FAF6EE]' }}">
+                        <a href="{{ route('locale.switch', 'en') }}" class="flex items-center gap-3 px-4 py-2.5 text-sm font-semibold transition-colors {{ app()->getLocale() === 'en' ? 'text-[#ac0c0c] bg-red-50/60' : 'text-gray-700 hover:bg-[#F3EBDD]' }}">
                             <img src="https://flagcdn.com/w40/us.png" alt="EN" class="w-5 h-3.5 rounded-sm object-cover shadow-xs">
                             <span>English</span>
                         </a>
-                        <a href="{{ route('locale.switch', 'id') }}" class="flex items-center gap-3 px-4 py-2.5 text-sm font-semibold transition-colors {{ app()->getLocale() === 'id' ? 'text-[#ac0c0c] bg-red-50/60' : 'text-gray-700 hover:bg-[#FAF6EE]' }}">
+                        <a href="{{ route('locale.switch', 'id') }}" class="flex items-center gap-3 px-4 py-2.5 text-sm font-semibold transition-colors {{ app()->getLocale() === 'id' ? 'text-[#ac0c0c] bg-red-50/60' : 'text-gray-700 hover:bg-[#F3EBDD]' }}">
                             <img src="https://flagcdn.com/w40/id.png" alt="ID" class="w-5 h-3.5 rounded-sm object-cover shadow-xs">
                             <span>Indonesia</span>
                         </a>
@@ -159,7 +159,7 @@
                 </div>
 
                 <!-- Mobile menu toggle -->
-                <button @click="sideDrawer = true" class="lg:hidden px-3 py-2 rounded-xl border border-[#EAE2D6] text-xs font-bold text-gray-700 hover:bg-[#FAF6EE] hover:text-[#ac0c0c] hover:border-red-200 transition-all focus:outline-none" aria-label="{{ __('Buka Menu') }}">
+                <button @click="sideDrawer = true" class="lg:hidden px-3 py-2 rounded-xl border border-[#E5DAC7] text-xs font-bold text-gray-700 hover:bg-[#F3EBDD] hover:text-[#ac0c0c] hover:border-red-200 transition-all focus:outline-none" aria-label="{{ __('Buka Menu') }}">
                     {{ __('Menu') }}
                 </button>
             </div>
@@ -285,11 +285,11 @@
                     <div class="pt-2 flex items-center justify-between text-xs font-bold text-gray-600">
                         <span>{{ __('Pilihan Bahasa') }}</span>
                         <div class="flex items-center gap-2">
-                            <a href="{{ route('locale.switch', 'id') }}" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-extrabold transition-all {{ app()->getLocale() === 'id' ? 'bg-[#ac0c0c] text-white border-[#ac0c0c] shadow-xs' : 'bg-white text-gray-700 border-[#EAE2D6]' }}">
+                            <a href="{{ route('locale.switch', 'id') }}" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-extrabold transition-all {{ app()->getLocale() === 'id' ? 'bg-[#ac0c0c] text-white border-[#ac0c0c] shadow-xs' : 'bg-white text-gray-700 border-[#E5DAC7]' }}">
                                 <img src="https://flagcdn.com/w40/id.png" alt="ID" class="w-4 h-3 rounded-xs object-cover">
                                 <span>ID</span>
                             </a>
-                            <a href="{{ route('locale.switch', 'en') }}" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-extrabold transition-all {{ app()->getLocale() === 'en' ? 'bg-[#ac0c0c] text-white border-[#ac0c0c] shadow-xs' : 'bg-white text-gray-700 border-[#EAE2D6]' }}">
+                            <a href="{{ route('locale.switch', 'en') }}" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-extrabold transition-all {{ app()->getLocale() === 'en' ? 'bg-[#ac0c0c] text-white border-[#ac0c0c] shadow-xs' : 'bg-white text-gray-700 border-[#E5DAC7]' }}">
                                 <img src="https://flagcdn.com/w40/us.png" alt="EN" class="w-4 h-3 rounded-xs object-cover">
                                 <span>EN</span>
                             </a>
@@ -299,7 +299,7 @@
             </div>
 
             <!-- Drawer Bottom Actions (WhatsApp Urgency Green) -->
-            <div class="p-6 border-t border-[#EFE9DF] bg-[#FAF6EE] space-y-4">
+            <div class="p-6 border-t border-[#EFE9DF] bg-[#F3EBDD] space-y-4">
                 <a href="https://wa.me/6281217597109?text=Halo%20KOOTA%20SERVICES,%20saya%20ingin%20berkonsultasi." target="_blank" @click="sideDrawer = false" class="flex items-center justify-center gap-2 w-full py-3.5 text-center rounded-xl bg-[#16a34a] hover:bg-[#15803d] text-white font-extrabold text-sm shadow-md transition-all active:scale-95">
                     <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
                         <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
@@ -338,7 +338,7 @@
             x-transition:leave-start="opacity-100 translate-y-0 scale-100"
             x-transition:leave-end="opacity-0 translate-y-6 scale-95"
             x-cloak
-            class="mb-3 w-[min(94vw,380px)] overflow-hidden rounded-3xl border border-[#EAE2D6] bg-[#FAF6EE] shadow-[0_20px_50px_rgba(0,0,0,0.2)] flex flex-col max-h-[85vh] sm:max-h-[580px]"
+            class="mb-3 w-[min(94vw,380px)] overflow-hidden rounded-3xl border border-[#E5DAC7] bg-[#F3EBDD] shadow-[0_20px_50px_rgba(0,0,0,0.2)] flex flex-col max-h-[85vh] sm:max-h-[580px]"
         >
             <!-- Chat Header -->
             <div class="flex items-center justify-between bg-gradient-to-r from-[#ac0c0c] to-[#ac0c0c] px-4 py-3.5 text-white shadow-xs">
@@ -369,7 +369,7 @@
             </div>
 
             <!-- Messages Stream -->
-            <div x-ref="messageContainer" class="flex-1 overflow-y-auto p-4 space-y-3 bg-[#FAF6EE] min-h-[260px] max-h-[360px]">
+            <div x-ref="messageContainer" class="flex-1 overflow-y-auto p-4 space-y-3 bg-[#F3EBDD] min-h-[260px] max-h-[360px]">
                 <template x-for="(message, index) in messages" :key="index">
                     <div :class="message.role === 'user' ? 'flex justify-end' : 'flex justify-start gap-2.5'">
                         <template x-if="message.role === 'bot'">
@@ -382,7 +382,7 @@
                             class="max-w-[85%] rounded-2xl px-4 py-2.5 text-xs sm:text-sm leading-relaxed whitespace-pre-line shadow-2xs font-normal"
                             :class="message.role === 'user'
                                 ? 'bg-[#ac0c0c] text-white rounded-br-xs'
-                                : 'bg-white text-gray-800 border border-[#EAE2D6] rounded-tl-xs'"
+                                : 'bg-white text-gray-800 border border-[#E5DAC7] rounded-tl-xs'"
                             x-text="message.text"
                         ></div>
                     </div>
@@ -393,7 +393,7 @@
                     <div class="w-7 h-7 rounded-full bg-red-100 flex items-center justify-center shrink-0 border border-red-200">
                         <img src="{{ asset('images/bot.png') }}" class="w-5 h-5 object-contain">
                     </div>
-                    <div class="inline-flex items-center gap-2 rounded-2xl bg-[#FAF6EE] border border-[#EAE2D6] px-3.5 py-2 text-xs text-gray-600 shadow-2xs">
+                    <div class="inline-flex items-center gap-2 rounded-2xl bg-[#F3EBDD] border border-[#E5DAC7] px-3.5 py-2 text-xs text-gray-600 shadow-2xs">
                         <span class="flex gap-1">
                             <span class="w-1.5 h-1.5 rounded-full bg-[#ac0c0c] animate-bounce" style="animation-delay: 0ms"></span>
                             <span class="w-1.5 h-1.5 rounded-full bg-[#ac0c0c] animate-bounce" style="animation-delay: 150ms"></span>
@@ -423,7 +423,7 @@
                     x-model="draft"
                     type="text"
                     placeholder="{{ __('Tanya harga, layanan, survei...') }}"
-                    class="flex-1 rounded-full border border-gray-300 bg-[#FAF6EE] px-4 py-2 text-xs sm:text-sm text-gray-800 placeholder:text-gray-400 focus:bg-white focus:border-[#ac0c0c] focus:ring-1 focus:ring-[#ac0c0c] focus:outline-none"
+                    class="flex-1 rounded-full border border-gray-300 bg-[#F3EBDD] px-4 py-2 text-xs sm:text-sm text-gray-800 placeholder:text-gray-400 focus:bg-white focus:border-[#ac0c0c] focus:ring-1 focus:ring-[#ac0c0c] focus:outline-none"
                 >
                 <button
                     type="submit"
@@ -445,7 +445,7 @@
                 type="button"
                 x-show="!isOpen"
                 @click="toggleChat()"
-                class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-2xl bg-[#FAF6EE] border border-[#EAE2D6] shadow-md text-xs font-bold text-gray-800 hover:border-[#ac0c0c] hover:text-[#ac0c0c] transition-all cursor-pointer"
+                class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-2xl bg-[#F3EBDD] border border-[#E5DAC7] shadow-md text-xs font-bold text-gray-800 hover:border-[#ac0c0c] hover:text-[#ac0c0c] transition-all cursor-pointer"
             >
                 <span>{{ __('Ada yang bisa dibantu?') }}</span>
             </button>
@@ -503,7 +503,7 @@
         <button
             type="button"
             @click="scrollToTop()"
-            class="group flex h-11 w-11 sm:h-12 sm:w-12 items-center justify-center rounded-full bg-white/95 backdrop-blur-md text-[#ac0c0c] border border-[#EAE2D6] shadow-[0_6px_20px_rgba(0,0,0,0.12)] hover:bg-[#ac0c0c] hover:text-white hover:border-[#ac0c0c] hover:shadow-[0_8px_24px_rgba(172,12,12,0.35)] active:scale-95 transition-all duration-300 cursor-pointer"
+            class="group flex h-11 w-11 sm:h-12 sm:w-12 items-center justify-center rounded-full bg-white/95 backdrop-blur-md text-[#ac0c0c] border border-[#E5DAC7] shadow-[0_6px_20px_rgba(0,0,0,0.12)] hover:bg-[#ac0c0c] hover:text-white hover:border-[#ac0c0c] hover:shadow-[0_8px_24px_rgba(172,12,12,0.35)] active:scale-95 transition-all duration-300 cursor-pointer"
             aria-label="{{ __('Kembali ke Atas') }}"
             title="{{ __('Kembali ke Atas') }}"
         >

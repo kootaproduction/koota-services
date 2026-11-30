@@ -364,7 +364,7 @@
             <!-- Sub Scope Pills -->
             <div class="flex flex-wrap justify-center items-center gap-2 max-w-3xl mx-auto pt-1">
                 @foreach(explode(', ', $heroSubPills) as $pill)
-                    <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-slate-700 border border-[#EAE2D6] shadow-2xs">
+                    <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-slate-700 border border-[#E5DAC7] shadow-2xs">
                         {{ $pill }}
                     </span>
                 @endforeach
@@ -372,7 +372,7 @@
 
             <!-- CTA -->
             <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3.5">
-                <a href="#detail-layanan" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-white hover:bg-[#FAF6EE] text-slate-800 hover:text-[#ac0c0c] font-semibold text-sm sm:text-base border border-slate-300 hover:border-[#ac0c0c] shadow-xs transition-all">
+                <a href="#detail-layanan" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-white hover:bg-[#F3EBDD] text-slate-800 hover:text-[#ac0c0c] font-semibold text-sm sm:text-base border border-slate-300 hover:border-[#ac0c0c] shadow-xs transition-all">
                     <span>{{ __('Pelajari Lingkup Layanan') }}</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
                 </a>
@@ -397,7 +397,7 @@
                 </div>
 
                 <div class="lg:col-span-5">
-                    <div class="rounded-2xl overflow-hidden shadow-sm border border-[#EAE2D6] bg-[#FAF6EE] group">
+                    <div class="rounded-2xl overflow-hidden shadow-sm border border-[#E5DAC7] bg-[#F3EBDD] group">
                         <div class="overflow-hidden">
                             <img src="{{ $service->hero_image }}" alt="{{ __($service->title) }}" class="w-full h-[320px] sm:h-[350px] object-cover group-hover:scale-105 transition-transform duration-700">
                         </div>
@@ -443,7 +443,7 @@
 
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
                 @foreach($pillarsList as $p)
-                    <div class="bg-[#FAF6EE] rounded-2xl border border-[#EAE2D6] border-t-2 border-t-[#ac0c0c] p-6 space-y-3 shadow-2xs hover:shadow-md transition-shadow">
+                    <div class="bg-[#F3EBDD] rounded-2xl border border-[#E5DAC7] border-t-2 border-t-[#ac0c0c] p-6 space-y-3 shadow-2xs hover:shadow-md transition-shadow">
                         <span class="text-[11px] font-bold uppercase tracking-wider text-[#ac0c0c] block">
                             {{ $p['num'] }} · {{ $p['sub'] }}
                         </span>
@@ -480,7 +480,7 @@
                 @foreach($categories as $idx => $cat)
                     <button type="button" 
                             @click="activeIdx = {{ $idx }}" 
-                            :class="activeIdx === {{ $idx }} ? 'bg-[#ac0c0c] text-white shadow-xs font-bold' : 'bg-white text-gray-700 border border-[#EAE2D6] hover:border-gray-300 font-medium'"
+                            :class="activeIdx === {{ $idx }} ? 'bg-[#ac0c0c] text-white shadow-xs font-bold' : 'bg-white text-gray-700 border border-[#E5DAC7] hover:border-gray-300 font-medium'"
                             class="px-5 py-2 rounded-full text-xs sm:text-sm transition-all cursor-pointer">
                         {{ $cat }}
                     </button>
@@ -515,7 +515,7 @@
                              x-transition:enter="transition ease-out duration-300"
                              x-transition:enter-start="opacity-0 scale-95"
                              x-transition:enter-end="opacity-100 scale-100"
-                             class="rounded-3xl overflow-hidden shadow-2xs hover:shadow-lg transition-all duration-300 border border-[#EAE2D6] bg-[#FAF6EE] group aspect-[4/3] relative">
+                             class="rounded-3xl overflow-hidden shadow-2xs hover:shadow-lg transition-all duration-300 border border-[#E5DAC7] bg-[#F3EBDD] group aspect-[4/3] relative">
                             <img src="{{ $dp->image }}" alt="{{ __($dp->title) }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent flex flex-col justify-end p-5">
                                 @if($dp->location)
@@ -671,7 +671,7 @@
                 <!-- Left: Clean Editorial Review Cards -->
                 <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
                     @foreach($combinedReviews as $rev)
-                        <article class="bg-[#FAF6EE] rounded-2xl border border-[#EAE2D6] p-6 flex flex-col justify-between space-y-4 shadow-2xs">
+                        <article class="bg-[#F3EBDD] rounded-2xl border border-[#E5DAC7] p-6 flex flex-col justify-between space-y-4 shadow-2xs">
                             <div class="space-y-3">
                                 <div class="flex items-center justify-between">
                                     <span class="text-xs font-bold text-amber-500 tracking-wide">
@@ -694,7 +694,7 @@
                 </div>
 
                 <!-- Right: Form Input Ulasan -->
-                <div class="lg:col-span-5 bg-[#FAF6EE] rounded-2xl border border-[#EAE2D6] p-6 sm:p-7 shadow-xs space-y-5">
+                <div class="lg:col-span-5 bg-[#F3EBDD] rounded-2xl border border-[#E5DAC7] p-6 sm:p-7 shadow-xs space-y-5">
                     <div class="space-y-1">
                         <h3 class="text-lg font-bold text-slate-900">{{ __('Tulis Ulasan Anda') }}</h3>
                         <p class="text-xs text-slate-500">{{ __('Sudah pernah memakai layanan kami? Bagikan pengalaman Anda di sini.') }}</p>
@@ -722,12 +722,12 @@
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                             <div class="space-y-1">
                                 <label class="block text-xs font-semibold text-slate-700">{{ __('Nama Lengkap') }} <span class="text-red-500">*</span></label>
-                                <input type="text" name="client_name" value="{{ old('client_name') }}" required placeholder="Contoh: Budi Santoso" class="w-full px-3.5 py-2.5 rounded-xl border border-[#EAE2D6] text-xs text-slate-900 focus:border-[#ac0c0c] focus:ring-2 focus:ring-[#ac0c0c]/10 outline-none">
+                                <input type="text" name="client_name" value="{{ old('client_name') }}" required placeholder="Contoh: Budi Santoso" class="w-full px-3.5 py-2.5 rounded-xl border border-[#E5DAC7] text-xs text-slate-900 focus:border-[#ac0c0c] focus:ring-2 focus:ring-[#ac0c0c]/10 outline-none">
                             </div>
 
                             <div class="space-y-1">
                                 <label class="block text-xs font-semibold text-slate-700">{{ __('Kota') }} <span class="text-red-500">*</span></label>
-                                <select name="location" required class="w-full px-3.5 py-2.5 rounded-xl border border-[#EAE2D6] text-xs text-slate-900 bg-white focus:border-[#ac0c0c] focus:ring-2 focus:ring-[#ac0c0c]/10 outline-none">
+                                <select name="location" required class="w-full px-3.5 py-2.5 rounded-xl border border-[#E5DAC7] text-xs text-slate-900 bg-white focus:border-[#ac0c0c] focus:ring-2 focus:ring-[#ac0c0c]/10 outline-none">
                                     <option value="Surabaya" {{ old('location') === 'Surabaya' ? 'selected' : '' }}>Surabaya</option>
                                     <option value="Sidoarjo" {{ old('location') === 'Sidoarjo' ? 'selected' : '' }}>Sidoarjo</option>
                                     <option value="Gresik" {{ old('location') === 'Gresik' ? 'selected' : '' }}>Gresik</option>
@@ -740,7 +740,7 @@
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 items-center">
                             <div class="space-y-1">
                                 <label class="block text-xs font-semibold text-slate-700">{{ __('Pekerjaan / Layanan') }}</label>
-                                <input type="text" name="client_title" value="{{ old('client_title') }}" placeholder="Contoh: Deep Cleaning Rumah" class="w-full px-3.5 py-2.5 rounded-xl border border-[#EAE2D6] text-xs text-slate-900 focus:border-[#ac0c0c] focus:ring-2 focus:ring-[#ac0c0c]/10 outline-none">
+                                <input type="text" name="client_title" value="{{ old('client_title') }}" placeholder="Contoh: Deep Cleaning Rumah" class="w-full px-3.5 py-2.5 rounded-xl border border-[#E5DAC7] text-xs text-slate-900 focus:border-[#ac0c0c] focus:ring-2 focus:ring-[#ac0c0c]/10 outline-none">
                             </div>
 
                             <div class="space-y-1">
@@ -756,7 +756,7 @@
 
                         <div class="space-y-1">
                             <label class="block text-xs font-semibold text-slate-700">{{ __('Ulasan Anda') }} <span class="text-red-500">*</span></label>
-                            <textarea name="content" rows="3" required minlength="10" placeholder="Ceritakan hasil pengerjaan dan pelayanan tim kami..." class="w-full px-3.5 py-2.5 rounded-xl border border-[#EAE2D6] text-xs text-slate-900 focus:border-[#ac0c0c] focus:ring-2 focus:ring-[#ac0c0c]/10 outline-none resize-none">{{ old('content') }}</textarea>
+                            <textarea name="content" rows="3" required minlength="10" placeholder="Ceritakan hasil pengerjaan dan pelayanan tim kami..." class="w-full px-3.5 py-2.5 rounded-xl border border-[#E5DAC7] text-xs text-slate-900 focus:border-[#ac0c0c] focus:ring-2 focus:ring-[#ac0c0c]/10 outline-none resize-none">{{ old('content') }}</textarea>
                         </div>
 
                         <button type="submit" class="w-full py-3 rounded-xl bg-[#ac0c0c] hover:bg-[#8f0a0a] text-white font-bold text-xs sm:text-sm transition-colors shadow-xs cursor-pointer">
@@ -807,7 +807,7 @@
                             <!-- Question Bar (Hover Target) -->
                             <div 
                                 class="w-full flex items-center justify-between p-4 sm:p-5 rounded-2xl border transition-all duration-200 cursor-pointer select-none"
-                                :class="activeFaq === {{ $idx + 1 }} ? 'bg-red-50/70 border-red-200 shadow-md translate-x-1' : 'bg-[#FAF6EE] border-[#EAE2D6] hover:border-red-200 hover:bg-[#F5EFE4] shadow-2xs'"
+                                :class="activeFaq === {{ $idx + 1 }} ? 'bg-red-50/70 border-red-200 shadow-md translate-x-1' : 'bg-[#F3EBDD] border-[#E5DAC7] hover:border-red-200 hover:bg-[#EBE1D0] shadow-2xs'"
                             >
                                 <span 
                                     class="text-sm sm:text-base font-bold text-gray-900 transition-colors leading-relaxed pr-4"

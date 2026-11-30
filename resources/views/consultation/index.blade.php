@@ -53,7 +53,7 @@
             @endif
 
             <!-- 1. Refined Editorial Header (Modern, Concise, Zero AI Fluff) -->
-            <div class="pt-2 sm:pt-4 pb-2 border-b border-[#EAE2D6]">
+            <div class="pt-2 sm:pt-4 pb-2 border-b border-[#E5DAC7]">
                 <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-6">
                     <div class="space-y-2 max-w-2xl">
                         <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0f172a] tracking-tight leading-tight">
@@ -91,7 +91,7 @@
                 <aside class="lg:col-span-4 space-y-6">
                     
                     <!-- Card 1: Live Support Consultant Card -->
-                    <div class="rounded-3xl border border-[#EAE2D6] bg-[#FAF6EE] p-6 sm:p-7 shadow-xs space-y-5">
+                    <div class="rounded-3xl border border-[#E5DAC7] bg-[#F3EBDD] p-6 sm:p-7 shadow-xs space-y-5">
                         
                         <!-- Consultant Header with Live Indicator -->
                         <div class="pb-3 border-b border-[#EFE9DF]">
@@ -123,7 +123,7 @@
 
                         <!-- Email Direct -->
                         <a href="mailto:kootaproduction@gmail.com?subject=Konsultasi%20Layanan%20KOOTA%20SERVICES" 
-                           class="flex items-center justify-between gap-3 p-3.5 rounded-2xl bg-[#FAF6EE] border border-[#EAE2D6] hover:bg-[#EDE5D8] transition-all text-gray-700">
+                           class="flex items-center justify-between gap-3 p-3.5 rounded-2xl bg-[#F3EBDD] border border-[#E5DAC7] hover:bg-[#EDE5D8] transition-all text-gray-700">
                             <div class="min-w-0">
                                 <span class="block text-[10px] font-bold uppercase tracking-wider text-gray-500">{{ __('Email Resmi') }}</span>
                                 <span class="block text-xs font-bold text-gray-900 truncate">kootaproduction@gmail.com</span>
@@ -139,7 +139,7 @@
                     </div>
 
                     <!-- Card 2: 3 Core Guarantees & Why KOOTA -->
-                    <div class="rounded-3xl border border-[#EAE2D6] bg-[#FAF6EE] p-6 sm:p-7 shadow-xs space-y-4">
+                    <div class="rounded-3xl border border-[#E5DAC7] bg-[#F3EBDD] p-6 sm:p-7 shadow-xs space-y-4">
                         <h3 class="text-xs font-black uppercase tracking-wider text-[#ac0c0c]">
                             {{ __('Jaminan Layanan KOOTA') }}
                         </h3>
@@ -178,7 +178,7 @@
                     </div>
 
                     <!-- Card 3: Coverage Area Strip -->
-                    <div class="rounded-3xl border border-[#EAE2D6] bg-gradient-to-br from-neutral-900 to-neutral-800 text-white p-6 shadow-md space-y-2">
+                    <div class="rounded-3xl border border-[#E5DAC7] bg-gradient-to-br from-neutral-900 to-neutral-800 text-white p-6 shadow-md space-y-2">
                         <span class="text-xs font-bold text-red-300 uppercase tracking-wider block">
                             {{ __('Wilayah Layanan Aktif') }}
                         </span>
@@ -188,14 +188,14 @@
                     </div>
 
                     <!-- Card 4: Quick Mini FAQ Accordion -->
-                    <div class="rounded-3xl border border-[#EAE2D6] bg-[#FAF6EE] p-6 shadow-xs space-y-3">
+                    <div class="rounded-3xl border border-[#E5DAC7] bg-[#F3EBDD] p-6 shadow-xs space-y-3">
                         <h4 class="text-xs font-black uppercase tracking-wider text-gray-800">
                             {{ __('Pertanyaan Umum (FAQ)') }}
                         </h4>
 
                         <div class="space-y-2 text-xs">
                             <div class="border border-[#EFE9DF] rounded-xl overflow-hidden">
-                                <button type="button" @click="activeFaq = activeFaq === 1 ? null : 1" class="w-full p-3 text-left font-bold text-gray-800 flex items-center justify-between bg-[#FAF6EE] hover:bg-[#EDE5D8] transition-colors">
+                                <button type="button" @click="activeFaq = activeFaq === 1 ? null : 1" class="w-full p-3 text-left font-bold text-gray-800 flex items-center justify-between bg-[#F3EBDD] hover:bg-[#EDE5D8] transition-colors">
                                     <span>{{ __('Berapa lama estimasi biaya keluar?') }}</span>
                                     <span class="text-gray-400 font-mono text-sm" x-text="activeFaq === 1 ? '−' : '+'"></span>
                                 </button>
@@ -205,7 +205,7 @@
                             </div>
 
                             <div class="border border-[#EFE9DF] rounded-xl overflow-hidden">
-                                <button type="button" @click="activeFaq = activeFaq === 2 ? null : 2" class="w-full p-3 text-left font-bold text-gray-800 flex items-center justify-between bg-[#FAF6EE] hover:bg-[#EDE5D8] transition-colors">
+                                <button type="button" @click="activeFaq = activeFaq === 2 ? null : 2" class="w-full p-3 text-left font-bold text-gray-800 flex items-center justify-between bg-[#F3EBDD] hover:bg-[#EDE5D8] transition-colors">
                                     <span>{{ __('Apakah survei lokasi berbayar?') }}</span>
                                     <span class="text-gray-400 font-mono text-sm" x-text="activeFaq === 2 ? '−' : '+'"></span>
                                 </button>
@@ -224,7 +224,7 @@
                     <form action="{{ route('consultation.store') }}" 
                           method="POST" 
                           enctype="multipart/form-data" 
-                          class="rounded-3xl border border-[#EAE2D6] bg-[#FAF6EE] shadow-xl shadow-gray-200/50 overflow-hidden">
+                          class="rounded-3xl border border-[#E5DAC7] bg-[#F3EBDD] shadow-xl shadow-gray-200/50 overflow-hidden">
                         @csrf
 
                         <!-- Form Header Banner -->
@@ -268,7 +268,7 @@
                                     <div @click="selectedService = 'Pembersihan Rumah'"
                                          :class="selectedService === 'Pembersihan Rumah' || selectedService === 'Home Cleaning' || selectedService === 'Cleaning Service'
                                             ? 'border-[#ac0c0c] bg-gradient-to-br from-red-50/70 via-white to-red-50/30 ring-2 ring-[#ac0c0c]/20 shadow-md -translate-y-1'
-                                            : 'border-[#EAE2D6] bg-[#FAF6EE] hover:border-gray-300 hover:bg-white'"
+                                            : 'border-[#E5DAC7] bg-[#F3EBDD] hover:border-gray-300 hover:bg-white'"
                                          class="relative rounded-2xl border p-5 cursor-pointer transition-all duration-200 flex flex-col justify-between min-h-[140px] group">
                                         
                                         <div class="flex items-center justify-between mb-2">
@@ -295,7 +295,7 @@
                                     <div @click="selectedService = 'Perbaikan Rumah'"
                                          :class="selectedService === 'Perbaikan Rumah' || selectedService === 'Jasa Tukang & Renovasi'
                                             ? 'border-[#ac0c0c] bg-gradient-to-br from-red-50/70 via-white to-red-50/30 ring-2 ring-[#ac0c0c]/20 shadow-md -translate-y-1'
-                                            : 'border-[#EAE2D6] bg-[#FAF6EE] hover:border-gray-300 hover:bg-white'"
+                                            : 'border-[#E5DAC7] bg-[#F3EBDD] hover:border-gray-300 hover:bg-white'"
                                          class="relative rounded-2xl border p-5 cursor-pointer transition-all duration-200 flex flex-col justify-between min-h-[140px] group">
                                         
                                         <div class="flex items-center justify-between mb-2">
@@ -322,7 +322,7 @@
                                     <div @click="selectedService = 'Pengangkutan Sampah'"
                                          :class="selectedService === 'Pengangkutan Sampah'
                                             ? 'border-[#ac0c0c] bg-gradient-to-br from-red-50/70 via-white to-red-50/30 ring-2 ring-[#ac0c0c]/20 shadow-md -translate-y-1'
-                                            : 'border-[#EAE2D6] bg-[#FAF6EE] hover:border-gray-300 hover:bg-white'"
+                                            : 'border-[#E5DAC7] bg-[#F3EBDD] hover:border-gray-300 hover:bg-white'"
                                          class="relative rounded-2xl border p-5 cursor-pointer transition-all duration-200 flex flex-col justify-between min-h-[140px] group">
                                         
                                         <div class="flex items-center justify-between mb-2">
@@ -365,7 +365,7 @@
                                         <label class="block text-xs font-bold text-gray-800">
                                             {{ __('Kota Operasional') }} <span class="text-red-500">*</span>
                                         </label>
-                                        <select name="location" required class="w-full px-4 py-3 rounded-2xl border border-[#EAE2D6] bg-white text-xs sm:text-sm text-gray-900 font-medium focus:bg-[#FAF6EE] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none">
+                                        <select name="location" required class="w-full px-4 py-3 rounded-2xl border border-[#E5DAC7] bg-white text-xs sm:text-sm text-gray-900 font-medium focus:bg-[#F3EBDD] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none">
                                             <option value="Surabaya" {{ old('location') === 'Surabaya' ? 'selected' : '' }}>Surabaya</option>
                                             <option value="Sidoarjo" {{ old('location') === 'Sidoarjo' ? 'selected' : '' }}>Sidoarjo</option>
                                             <option value="Gresik" {{ old('location') === 'Gresik' ? 'selected' : '' }}>Gresik</option>
@@ -381,7 +381,7 @@
                                         <label class="block text-xs font-bold text-gray-800">
                                             {{ __('Tipe Properti / Bangunan') }} <span class="text-red-500">*</span>
                                         </label>
-                                        <select name="property_type" required class="w-full px-4 py-3 rounded-2xl border border-[#EAE2D6] bg-white text-xs sm:text-sm text-gray-900 font-medium focus:bg-[#FAF6EE] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none">
+                                        <select name="property_type" required class="w-full px-4 py-3 rounded-2xl border border-[#E5DAC7] bg-white text-xs sm:text-sm text-gray-900 font-medium focus:bg-[#F3EBDD] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none">
                                             <option value="Rumah Tinggal / Hunian" {{ old('property_type') === 'Rumah Tinggal / Hunian' ? 'selected' : '' }}>{{ __('Rumah Tinggal / Residensial') }}</option>
                                             <option value="Apartemen / Studio" {{ old('property_type') === 'Apartemen / Studio' ? 'selected' : '' }}>{{ __('Apartemen / Studio') }}</option>
                                             <option value="Ruko / Tempat Usaha" {{ old('property_type') === 'Ruko / Tempat Usaha' ? 'selected' : '' }}>{{ __('Ruko / Kantor Ruko') }}</option>
@@ -400,7 +400,7 @@
                                         {{ __('Alamat Lengkap Lokasi Properti') }}
                                         <span class="text-gray-400 font-normal">({{ __('Nama jalan, nomor rumah/unit, RT/RW, kelurahan/kecamatan') }})</span>
                                     </label>
-                                    <textarea name="address" rows="2" placeholder="Contoh: Jl. Mayjen Sungkono No. 45, Dukuh Pakis, Surabaya Barat (Dekat Bundaran Satelit)..." class="w-full px-4 py-3 rounded-2xl border border-[#EAE2D6] bg-white text-xs sm:text-sm text-gray-900 font-medium focus:bg-[#FAF6EE] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none leading-relaxed">{{ old('address') }}</textarea>
+                                    <textarea name="address" rows="2" placeholder="Contoh: Jl. Mayjen Sungkono No. 45, Dukuh Pakis, Surabaya Barat (Dekat Bundaran Satelit)..." class="w-full px-4 py-3 rounded-2xl border border-[#E5DAC7] bg-white text-xs sm:text-sm text-gray-900 font-medium focus:bg-[#F3EBDD] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none leading-relaxed">{{ old('address') }}</textarea>
                                     @error('address') <span class="text-[11px] text-red-600 block">{{ $message }}</span> @enderror
                                 </div>
                             </div>
@@ -422,7 +422,7 @@
                                         <label class="block text-xs font-bold text-gray-800">
                                             {{ __('Nama Lengkap / Instansi') }} <span class="text-red-500">*</span>
                                         </label>
-                                        <input type="text" name="name" value="{{ old('name') }}" required placeholder="Contoh: Bpk. Hendra Gunawan" class="w-full px-4 py-3 rounded-2xl border border-[#EAE2D6] bg-white text-xs sm:text-sm text-gray-900 font-medium focus:bg-[#FAF6EE] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none">
+                                        <input type="text" name="name" value="{{ old('name') }}" required placeholder="Contoh: Bpk. Hendra Gunawan" class="w-full px-4 py-3 rounded-2xl border border-[#E5DAC7] bg-white text-xs sm:text-sm text-gray-900 font-medium focus:bg-[#F3EBDD] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none">
                                         @error('name') <span class="text-[11px] text-red-600 block">{{ $message }}</span> @enderror
                                     </div>
 
@@ -431,7 +431,7 @@
                                         <label class="block text-xs font-bold text-gray-800">
                                             {{ __('Nomor WhatsApp Aktif') }} <span class="text-red-500">*</span>
                                         </label>
-                                        <input type="tel" name="whatsapp" value="{{ old('whatsapp') }}" required placeholder="0812-xxxx-xxxx" class="w-full px-4 py-3 rounded-2xl border border-[#EAE2D6] bg-white text-xs sm:text-sm text-gray-900 font-medium focus:bg-[#FAF6EE] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none">
+                                        <input type="tel" name="whatsapp" value="{{ old('whatsapp') }}" required placeholder="0812-xxxx-xxxx" class="w-full px-4 py-3 rounded-2xl border border-[#E5DAC7] bg-white text-xs sm:text-sm text-gray-900 font-medium focus:bg-[#F3EBDD] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none">
                                         @error('whatsapp') <span class="text-[11px] text-red-600 block">{{ $message }}</span> @enderror
                                     </div>
                                 </div>
@@ -442,7 +442,7 @@
                                         <label class="block text-xs font-bold text-gray-800">
                                             {{ __('Alamat Email') }} <span class="text-red-500">*</span>
                                         </label>
-                                        <input type="email" name="email" value="{{ old('email') }}" required placeholder="email@perusahaan.com" class="w-full px-4 py-3 rounded-2xl border border-[#EAE2D6] bg-white text-xs sm:text-sm text-gray-900 font-medium focus:bg-[#FAF6EE] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none">
+                                        <input type="email" name="email" value="{{ old('email') }}" required placeholder="email@perusahaan.com" class="w-full px-4 py-3 rounded-2xl border border-[#E5DAC7] bg-white text-xs sm:text-sm text-gray-900 font-medium focus:bg-[#F3EBDD] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none">
                                         @error('email') <span class="text-[11px] text-red-600 block">{{ $message }}</span> @enderror
                                     </div>
 
@@ -454,17 +454,17 @@
                                         
                                         <div class="grid grid-cols-3 gap-2">
                                             <button type="button" @click="scheduleChoice = 'Hari Ini'"
-                                                    :class="scheduleChoice === 'Hari Ini' ? 'bg-[#ac0c0c] text-white font-bold border-[#ac0c0c] shadow-xs' : 'bg-[#FAF6EE] text-gray-700 border-[#EAE2D6] hover:bg-[#EDE5D8]'"
+                                                    :class="scheduleChoice === 'Hari Ini' ? 'bg-[#ac0c0c] text-white font-bold border-[#ac0c0c] shadow-xs' : 'bg-[#F3EBDD] text-gray-700 border-[#E5DAC7] hover:bg-[#EDE5D8]'"
                                                     class="py-2.5 px-2 rounded-xl border text-xs text-center font-medium transition-all">
                                                 {{ __('Hari Ini') }}
                                             </button>
                                             <button type="button" @click="scheduleChoice = 'Besok'"
-                                                    :class="scheduleChoice === 'Besok' ? 'bg-[#ac0c0c] text-white font-bold border-[#ac0c0c] shadow-xs' : 'bg-[#FAF6EE] text-gray-700 border-[#EAE2D6] hover:bg-[#EDE5D8]'"
+                                                    :class="scheduleChoice === 'Besok' ? 'bg-[#ac0c0c] text-white font-bold border-[#ac0c0c] shadow-xs' : 'bg-[#F3EBDD] text-gray-700 border-[#E5DAC7] hover:bg-[#EDE5D8]'"
                                                     class="py-2.5 px-2 rounded-xl border text-xs text-center font-medium transition-all">
                                                 {{ __('Besok') }}
                                             </button>
                                             <button type="button" @click="scheduleChoice = 'Fleksibel'"
-                                                    :class="scheduleChoice === 'Fleksibel' ? 'bg-[#ac0c0c] text-white font-bold border-[#ac0c0c] shadow-xs' : 'bg-[#FAF6EE] text-gray-700 border-[#EAE2D6] hover:bg-[#EDE5D8]'"
+                                                    :class="scheduleChoice === 'Fleksibel' ? 'bg-[#ac0c0c] text-white font-bold border-[#ac0c0c] shadow-xs' : 'bg-[#F3EBDD] text-gray-700 border-[#E5DAC7] hover:bg-[#EDE5D8]'"
                                                     class="py-2.5 px-2 rounded-xl border text-xs text-center font-medium transition-all">
                                                 {{ __('Fleksibel') }}
                                             </button>
@@ -491,12 +491,12 @@
                                         <span class="text-[11px] text-gray-400">JPG, PNG, WEBP</span>
                                     </label>
 
-                                    <div class="relative rounded-2xl border-2 border-dashed border-gray-300 bg-[#FAF6EE] hover:bg-[#FAF6EE] transition-colors p-6 text-center">
+                                    <div class="relative rounded-2xl border-2 border-dashed border-gray-300 bg-[#F3EBDD] hover:bg-[#F3EBDD] transition-colors p-6 text-center">
                                         
                                         <!-- Template when image is selected -->
                                         <template x-if="photoPreview">
                                             <div class="space-y-3">
-                                                <div class="relative inline-block mx-auto rounded-xl overflow-hidden border border-[#EAE2D6] shadow-sm max-h-48">
+                                                <div class="relative inline-block mx-auto rounded-xl overflow-hidden border border-[#E5DAC7] shadow-sm max-h-48">
                                                     <img :src="photoPreview" alt="{{ __('Preview Foto') }}" class="h-44 w-auto object-cover rounded-xl">
                                                 </div>
                                                 <div class="flex items-center justify-center gap-3">
@@ -536,7 +536,7 @@
                                     <label class="block text-xs font-bold text-gray-800">
                                         {{ __('Catatan Spesifik Kebutuhan & Kendala Properti') }}
                                     </label>
-                                    <textarea name="notes" rows="4" placeholder="Ceritakan detail kendala (misal: luas ruangan perkiraan, jumlah kamar mandi berkerak, pipa plafon bocor aktif, atau volume sampah yang perlu diangkut)..." class="w-full px-4 py-3 rounded-2xl border border-[#EAE2D6] bg-white text-xs sm:text-sm text-gray-900 font-medium focus:bg-[#FAF6EE] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none leading-relaxed">{{ old('notes', request('notes')) }}</textarea>
+                                    <textarea name="notes" rows="4" placeholder="Ceritakan detail kendala (misal: luas ruangan perkiraan, jumlah kamar mandi berkerak, pipa plafon bocor aktif, atau volume sampah yang perlu diangkut)..." class="w-full px-4 py-3 rounded-2xl border border-[#E5DAC7] bg-white text-xs sm:text-sm text-gray-900 font-medium focus:bg-[#F3EBDD] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none leading-relaxed">{{ old('notes', request('notes')) }}</textarea>
                                 </div>
                             </div>
 
@@ -544,7 +544,7 @@
                             <!-- STEP 5: SUBMISSION & CONFIRMATION              -->
                             <!-- ============================================== -->
                             <div class="pt-8 border-t border-[#EFE9DF] space-y-4">
-                                <div class="p-4 rounded-2xl bg-[#FAF6EE] border border-[#EFE9DF] text-[11px] sm:text-xs text-gray-600 leading-relaxed">
+                                <div class="p-4 rounded-2xl bg-[#F3EBDD] border border-[#EFE9DF] text-[11px] sm:text-xs text-gray-600 leading-relaxed">
                                     {{ __('Data pemohon dijamin aman dan hanya digunakan oleh tim teknis KOOTA SERVICES untuk kebutuhan estimasi biaya serta konfirmasi jadwal survei lokasi.') }}
                                 </div>
 

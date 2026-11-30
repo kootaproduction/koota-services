@@ -20,7 +20,7 @@
 
                 <!-- Right: Hero Building Image -->
                 <div class="lg:col-span-6">
-                    <div class="rounded-3xl overflow-hidden shadow-2xl border border-[#EFE9DF] bg-[#FAF6EE]">
+                    <div class="rounded-3xl overflow-hidden shadow-2xl border border-[#EFE9DF] bg-[#F3EBDD]">
                         <img src="{{ asset('images/team-indonesia.png') }}" alt="Tim KOOTA SERVICE" class="w-full h-[360px] sm:h-[420px] object-cover">
                     </div>
                 </div>
@@ -43,7 +43,7 @@
             <!-- Grid 3 Services -->
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 @foreach($services as $service)
-                    <div class="bg-[#FAF6EE] rounded-3xl overflow-visible border border-[#EFE9DF] shadow-sm hover:shadow-xl transition-all duration-300 group flex flex-col justify-between hover:-translate-y-1">
+                    <div class="bg-[#F3EBDD] rounded-3xl overflow-visible border border-[#EFE9DF] shadow-sm hover:shadow-xl transition-all duration-300 group flex flex-col justify-between hover:-translate-y-1">
                         <div>
                             <!-- Top Image -->
                             <div class="h-52 overflow-hidden rounded-t-3xl relative bg-[#F2ECE1]">
@@ -117,7 +117,7 @@
                 @foreach($featuresList as $f)
                     <div class="flex flex-col group">
                         <!-- Clean Calendar Sheet Card -->
-                        <div class="bg-[#FAF6EE] rounded-2xl sm:rounded-3xl border border-[#EAE2D6] shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-xl transition-all duration-300 flex flex-col justify-between flex-1 overflow-hidden group-hover:border-[#ac0c0c]/40">
+                        <div class="bg-[#F3EBDD] rounded-2xl sm:rounded-3xl border border-[#E5DAC7] shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-xl transition-all duration-300 flex flex-col justify-between flex-1 overflow-hidden group-hover:border-[#ac0c0c]/40">
                             <!-- Calendar Red Header Strip -->
                             <div class="bg-[#ac0c0c] text-white px-5 py-2.5 flex items-center justify-between">
                                 <span class="text-[11px] font-black uppercase tracking-widest text-white">

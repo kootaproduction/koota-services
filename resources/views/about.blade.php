@@ -28,7 +28,7 @@
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
 
             <!-- Vision + Stats Card (Clean Light Design) -->
-            <article class="rounded-2xl bg-[#FAF6EE] p-6 sm:p-10 border border-[#EAE2D6] shadow-2xs">
+            <article class="rounded-2xl bg-[#F3EBDD] p-6 sm:p-10 border border-[#E5DAC7] shadow-2xs">
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                     <div class="lg:col-span-7 space-y-3">
                         <span class="text-[11px] font-bold tracking-widest uppercase text-[#ac0c0c] block">
@@ -41,15 +41,15 @@
 
                     <div class="lg:col-span-5">
                         <dl class="grid grid-cols-3 gap-3 text-center">
-                            <div class="rounded-xl bg-[#FAF6EE] border border-[#EFE9DF] p-4">
+                            <div class="rounded-xl bg-[#F3EBDD] border border-[#EFE9DF] p-4">
                                 <dd class="text-xl sm:text-2xl font-extrabold text-slate-900">10+</dd>
                                 <dt class="mt-1 text-[11px] font-medium text-slate-500 uppercase tracking-wide">{{ __('Tahun Pengalaman') }}</dt>
                             </div>
-                            <div class="rounded-xl bg-[#FAF6EE] border border-[#EFE9DF] p-4">
+                            <div class="rounded-xl bg-[#F3EBDD] border border-[#EFE9DF] p-4">
                                 <dd class="text-xl sm:text-2xl font-extrabold text-slate-900">200+</dd>
                                 <dt class="mt-1 text-[11px] font-medium text-slate-500 uppercase tracking-wide">{{ __('Klien') }}</dt>
                             </div>
-                            <div class="rounded-xl bg-[#FAF6EE] border border-[#EFE9DF] p-4">
+                            <div class="rounded-xl bg-[#F3EBDD] border border-[#EFE9DF] p-4">
                                 <dd class="text-xl sm:text-2xl font-extrabold text-slate-900">50+</dd>
                                 <dt class="mt-1 text-[11px] font-medium text-slate-500 uppercase tracking-wide">{{ __('Gedung') }}</dt>
                             </div>
@@ -73,7 +73,7 @@
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-                    <article class="rounded-2xl bg-[#FAF6EE] p-6 border border-[#EAE2D6] border-t-2 border-t-[#ac0c0c] shadow-2xs">
+                    <article class="rounded-2xl bg-[#F3EBDD] p-6 border border-[#E5DAC7] border-t-2 border-t-[#ac0c0c] shadow-2xs">
                         <span class="text-[11px] font-bold text-[#ac0c0c] tracking-widest uppercase">01</span>
                         <h3 class="mt-1.5 text-base font-bold text-slate-900">{{ __('Standar Kualitas Tertinggi') }}</h3>
                         <p class="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -81,7 +81,7 @@
                         </p>
                     </article>
 
-                    <article class="rounded-2xl bg-[#FAF6EE] p-6 border border-[#EAE2D6] border-t-2 border-t-[#ac0c0c] shadow-2xs">
+                    <article class="rounded-2xl bg-[#F3EBDD] p-6 border border-[#E5DAC7] border-t-2 border-t-[#ac0c0c] shadow-2xs">
                         <span class="text-[11px] font-bold text-[#ac0c0c] tracking-widest uppercase">02</span>
                         <h3 class="mt-1.5 text-base font-bold text-slate-900">{{ __('Solusi Ramah Lingkungan') }}</h3>
                         <p class="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -89,7 +89,7 @@
                         </p>
                     </article>
 
-                    <article class="rounded-2xl bg-[#FAF6EE] p-6 border border-[#EAE2D6] border-t-2 border-t-[#ac0c0c] shadow-2xs">
+                    <article class="rounded-2xl bg-[#F3EBDD] p-6 border border-[#E5DAC7] border-t-2 border-t-[#ac0c0c] shadow-2xs">
                         <span class="text-[11px] font-bold text-[#ac0c0c] tracking-widest uppercase">03</span>
                         <h3 class="mt-1.5 text-base font-bold text-slate-900">{{ __('Keselamatan & Kepuasan Prima') }}</h3>
                         <p class="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -114,7 +114,7 @@
                     <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
                         {{ __('Kami memadukan keahlian teknis, transparansi penuh, dan jaminan pengerjaan bergaransi untuk setiap hunian dan fasilitas di Surabaya, Sidoarjo, Gresik, Bali, dan Jakarta.') }}
                     </p>
-                    <div class="rounded-2xl overflow-hidden border border-[#EAE2D6] bg-[#FAF6EE] p-3">
+                    <div class="rounded-2xl overflow-hidden border border-[#E5DAC7] bg-[#F3EBDD] p-3">
                         <img src="{{ asset('images/tim2.png') }}" alt="Tim Teknisi Koota Services" class="h-auto w-full object-contain rounded-xl">
                     </div>
                 </div>
@@ -146,7 +146,7 @@
 
                 <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
                     @foreach ($whyUsItems as $item)
-                        <article class="rounded-2xl bg-[#FAF6EE] border border-[#EAE2D6] p-6 space-y-2.5 hover:bg-[#FAF6EE] hover:shadow-sm transition-all">
+                        <article class="rounded-2xl bg-[#F3EBDD] border border-[#E5DAC7] p-6 space-y-2.5 hover:bg-[#F3EBDD] hover:shadow-sm transition-all">
                             <span class="text-xs font-bold text-[#ac0c0c] tracking-wider block">{{ $item['number'] }}</span>
                             <h3 class="text-base font-bold text-slate-900 leading-snug">{{ $item['title'] }}</h3>
                             <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">{{ $item['description'] }}</p>
@@ -172,7 +172,7 @@
                         {{ __('Dari kebersihan rutin hingga perawatan properti dan pengelolaan lingkungan, KOOTA SERVICES menyatukan berbagai kebutuhan fasilitas dalam satu mitra yang disesuaikan dengan kebutuhan tiap lokasi.') }}
                     </p>
 
-                    <div class="border-t border-[#EAE2D6] pt-5">
+                    <div class="border-t border-[#E5DAC7] pt-5">
                         <p class="text-xs font-bold uppercase tracking-wider text-slate-500">
                             {{ __('Area Operasional:') }}
                         </p>
@@ -206,7 +206,7 @@
 
                     <div
                         id="service-area-map"
-                        class="service-area-map relative z-0 w-full overflow-hidden rounded-2xl border border-[#EAE2D6] bg-[#F2ECE1] shadow-xs"
+                        class="service-area-map relative z-0 w-full overflow-hidden rounded-2xl border border-[#E5DAC7] bg-[#F2ECE1] shadow-xs"
                         role="region"
                         aria-label="{{ __('Peta area layanan KOOTA SERVICES') }}"
                         data-locations="{{ json_encode($serviceLocations, JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP | JSON_HEX_TAG) }}"
@@ -274,7 +274,7 @@
                             <!-- Question Bar (Hover Target) -->
                             <div 
                                 class="w-full flex items-center justify-between p-4 sm:p-5 rounded-2xl border transition-all duration-200 cursor-pointer select-none"
-                                :class="activeFaq === {{ $faq->id }} ? 'bg-red-50/70 border-red-200 shadow-md translate-x-1' : 'bg-[#FAF6EE] border-[#EAE2D6] hover:border-red-200 hover:bg-[#F5EFE4] shadow-2xs'"
+                                :class="activeFaq === {{ $faq->id }} ? 'bg-red-50/70 border-red-200 shadow-md translate-x-1' : 'bg-[#F3EBDD] border-[#E5DAC7] hover:border-red-200 hover:bg-[#EBE1D0] shadow-2xs'"
                             >
                                 <span 
                                     class="text-sm sm:text-base font-bold text-gray-900 transition-colors leading-relaxed pr-4"

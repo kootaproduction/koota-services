@@ -3,7 +3,7 @@
 @section('title', __($post->title) . ' - KOOTA SERVICES')
 
 @section('content')
-    <div class="bg-[#FAF6EE] min-h-screen pb-20" x-data="{ copied: false }">
+    <div class="bg-[#F3EBDD] min-h-screen pb-20" x-data="{ copied: false }">
 
         <!-- 1. Breadcrumbs & Top Navigation Bar -->
         <div class="border-b border-[#EFE9DF] bg-white/70 backdrop-blur-md sticky top-0 z-30">
@@ -78,10 +78,10 @@
                 @endif
 
                 <!-- Author & Quick Share Strip -->
-                <div class="pt-4 border-t border-[#EAE2D6] flex flex-wrap items-center justify-between gap-4">
+                <div class="pt-4 border-t border-[#E5DAC7] flex flex-wrap items-center justify-between gap-4">
                     <!-- Author Information -->
                     <div class="flex items-center gap-3">
-                        <div class="w-11 h-11 rounded-2xl bg-[#FAF6EE] border border-[#EAE2D6] flex items-center justify-center p-2 shadow-2xs shrink-0">
+                        <div class="w-11 h-11 rounded-2xl bg-[#F3EBDD] border border-[#E5DAC7] flex items-center justify-center p-2 shadow-2xs shrink-0">
                             <img src="{{ asset('images/logo.svg') }}" alt="KOOTA SERVICES" class="w-full h-full object-contain">
                         </div>
                         <div>
@@ -114,7 +114,7 @@
                         <!-- Copy Link -->
                         <button type="button" 
                                 @click="navigator.clipboard.writeText(window.location.href); copied = true; setTimeout(() => copied = false, 2500)"
-                                class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white hover:bg-[#FAF6EE] border border-[#EAE2D6] text-gray-700 text-xs font-semibold transition-all shadow-2xs active:scale-95">
+                                class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white hover:bg-[#F3EBDD] border border-[#E5DAC7] text-gray-700 text-xs font-semibold transition-all shadow-2xs active:scale-95">
                             <svg class="w-4 h-4 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
                             </svg>
@@ -125,7 +125,7 @@
             </header>
 
             <!-- 3. Featured Image Showcase (High-End Frame) -->
-            <div class="mt-8 rounded-3xl overflow-hidden shadow-xl border border-[#EAE2D6] bg-gray-900 relative group">
+            <div class="mt-8 rounded-3xl overflow-hidden shadow-xl border border-[#E5DAC7] bg-gray-900 relative group">
                 <img src="{{ $post->image }}" 
                      alt="{{ $post->title }}" 
                      class="w-full h-[320px] sm:h-[440px] md:h-[500px] object-cover transition-transform duration-700 ease-out group-hover:scale-105">
@@ -151,7 +151,7 @@
 
 
                     <!-- Article Body Content with Editorial Typography -->
-                    <div class="bg-[#FAF6EE] p-7 sm:p-10 lg:p-12 rounded-3xl border border-[#EAE2D6] shadow-xs">
+                    <div class="bg-[#F3EBDD] p-7 sm:p-10 lg:p-12 rounded-3xl border border-[#E5DAC7] shadow-xs">
                         <div class="blog-rich-content">
                             @if(str_contains($post->content, '<p') || str_contains($post->content, '<h2'))
                                 {!! $post->content !!}
@@ -187,8 +187,8 @@
                     </div>
 
                     <!-- Author Editorial Profile Card -->
-                    <div class="p-6 sm:p-8 rounded-3xl bg-[#FAF6EE] border border-[#EAE2D6] shadow-xs flex flex-col sm:flex-row items-center sm:items-start gap-5 text-center sm:text-left">
-                        <div class="w-14 h-14 rounded-2xl bg-[#FAF6EE] border border-[#EAE2D6] flex items-center justify-center p-2.5 shadow-xs shrink-0">
+                    <div class="p-6 sm:p-8 rounded-3xl bg-[#F3EBDD] border border-[#E5DAC7] shadow-xs flex flex-col sm:flex-row items-center sm:items-start gap-5 text-center sm:text-left">
+                        <div class="w-14 h-14 rounded-2xl bg-[#F3EBDD] border border-[#E5DAC7] flex items-center justify-center p-2.5 shadow-xs shrink-0">
                             <img src="{{ asset('images/logo.svg') }}" alt="KOOTA SERVICES" class="w-full h-full object-contain">
                         </div>
                         <div class="space-y-2">
@@ -240,7 +240,7 @@
                         </div>
 
                         <!-- 2. Related Articles Card -->
-                        <div class="p-6 rounded-3xl bg-[#FAF6EE] border border-[#EAE2D6] shadow-xs space-y-4">
+                        <div class="p-6 rounded-3xl bg-[#F3EBDD] border border-[#E5DAC7] shadow-xs space-y-4">
                             <div class="flex items-center justify-between border-b border-[#EFE9DF] pb-3">
                                 <h3 class="text-sm font-bold text-gray-900">{{ __('Artikel Terkait Lainnya') }}</h3>
                                 <a href="{{ route('blog.index') }}" class="text-[11px] font-bold text-[#ac0c0c] hover:underline">
@@ -251,7 +251,7 @@
                             <div class="space-y-4">
                                 @forelse($relatedPosts as $rel)
                                     <a href="{{ route('blog.show', $rel->slug) }}" class="group flex gap-3.5 items-start">
-                                        <div class="w-16 h-16 rounded-xl overflow-hidden bg-[#F2ECE1] shrink-0 border border-[#EAE2D6] relative">
+                                        <div class="w-16 h-16 rounded-xl overflow-hidden bg-[#F2ECE1] shrink-0 border border-[#E5DAC7] relative">
                                             <img src="{{ $rel->image }}" alt="{{ $rel->title }}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300">
                                         </div>
                                         <div class="space-y-1 min-w-0">
@@ -273,7 +273,7 @@
                         </div>
 
                         <!-- 3. Coverage Area Widget -->
-                        <div class="p-5 rounded-2xl bg-[#FAF6EE] border border-[#EFE9DF] text-xs text-gray-600 space-y-2">
+                        <div class="p-5 rounded-2xl bg-[#F3EBDD] border border-[#EFE9DF] text-xs text-gray-600 space-y-2">
                             <div class="flex items-center gap-2 font-bold text-gray-900">
                                 <svg class="w-4 h-4 text-[#ac0c0c]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
@@ -292,7 +292,7 @@
             </div>
 
             <!-- 5. Bottom Section: More Articles Slider / Grid (Interactive Style) -->
-            <section class="mt-20 pt-12 border-t border-[#EAE2D6] space-y-8">
+            <section class="mt-20 pt-12 border-t border-[#E5DAC7] space-y-8">
                 <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
                     <div>
                         <span class="text-xs font-bold text-[#ac0c0c] uppercase tracking-wider block mb-1">

@@ -119,9 +119,9 @@
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 <!-- Left: Local Indonesian Team Photo -->
                 <div class="lg:col-span-5">
-                    <div class="rounded-3xl overflow-hidden shadow-xl border border-[#EFE9DF] bg-[#FAF6EE] relative">
+                    <div class="rounded-3xl overflow-hidden shadow-xl border border-[#EFE9DF] bg-[#F3EBDD] relative">
                         <img src="/images/tim.png" alt="Tim Profesional Lokal KOOTA SERVICE" class="w-full h-[450px] object-cover">
-                        <div class="absolute bottom-4 left-4 right-4 bg-[#FAF6EE]/95 backdrop-blur-md p-4 rounded-2xl border border-[#EFE9DF] shadow-lg">
+                        <div class="absolute bottom-4 left-4 right-4 bg-[#F3EBDD]/95 backdrop-blur-md p-4 rounded-2xl border border-[#EFE9DF] shadow-lg">
                             <p class="text-xs font-bold text-[#ac0c0c] uppercase tracking-wider">{{ __('Kualitas Terjamin') }}</p>
                             <p class="text-sm font-extrabold text-gray-900">{{ __('SDM Profesional & Berpengalaman') }}</p>
                         </div>
@@ -139,7 +139,7 @@
                     <!-- 4 Points Cards -->
                     <div class="space-y-4">
                         <!-- Point 1 -->
-                        <div class="relative overflow-hidden bg-[#FAF6EE] rounded-2xl border border-[#EFE9DF] shadow-2xs">
+                        <div class="relative overflow-hidden bg-[#F3EBDD] rounded-2xl border border-[#EFE9DF] shadow-2xs">
                             <div class="absolute top-0 right-0 w-14 h-12 sm:w-16 sm:h-14 bg-[#ac0c0c] text-white rounded-bl-2xl flex items-center justify-center font-extrabold text-sm">
                                 01
                             </div>
@@ -154,7 +154,7 @@
                         </div>
 
                         <!-- Point 2 -->
-                        <div class="relative overflow-hidden bg-[#FAF6EE] rounded-2xl border border-[#EFE9DF] shadow-2xs">
+                        <div class="relative overflow-hidden bg-[#F3EBDD] rounded-2xl border border-[#EFE9DF] shadow-2xs">
                             <div class="absolute top-0 right-0 w-14 h-12 sm:w-16 sm:h-14 bg-[#ac0c0c] text-white rounded-bl-2xl flex items-center justify-center font-extrabold text-sm">
                                 02
                             </div>
@@ -169,7 +169,7 @@
                         </div>
 
                         <!-- Point 3 -->
-                        <div class="relative overflow-hidden bg-[#FAF6EE] rounded-2xl border border-[#EFE9DF] shadow-2xs">
+                        <div class="relative overflow-hidden bg-[#F3EBDD] rounded-2xl border border-[#EFE9DF] shadow-2xs">
                             <div class="absolute top-0 right-0 w-14 h-12 sm:w-16 sm:h-14 bg-[#ac0c0c] text-white rounded-bl-2xl flex items-center justify-center font-extrabold text-sm">
                                 03
                             </div>
@@ -184,7 +184,7 @@
                         </div>
 
                         <!-- Point 4 -->
-                        <div class="relative overflow-hidden bg-[#FAF6EE] rounded-2xl border border-[#EFE9DF] shadow-2xs">
+                        <div class="relative overflow-hidden bg-[#F3EBDD] rounded-2xl border border-[#EFE9DF] shadow-2xs">
                             <div class="absolute top-0 right-0 w-14 h-12 sm:w-16 sm:h-14 bg-[#ac0c0c] text-white rounded-bl-2xl flex items-center justify-center font-extrabold text-sm">
                                 04
                             </div>
@@ -220,7 +220,7 @@
                 <!-- Grid Cards -->
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                     @foreach($transformations as $item)
-                        <div class="bg-[#FAF6EE] rounded-3xl border border-[#EAE2D6] overflow-hidden shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+                        <div class="bg-[#F3EBDD] rounded-3xl border border-[#E5DAC7] overflow-hidden shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
                             <!-- Before & After Comparison Frame -->
                             <div class="grid grid-cols-2 h-56 sm:h-64 relative bg-gray-900 overflow-hidden">
                                 <div class="relative group">
@@ -261,7 +261,7 @@
                                 @endif
 
                                 @if($item->duration)
-                                    <div class="pt-2 border-t border-[#EAE2D6]/60 flex items-center justify-between text-xs text-gray-500">
+                                    <div class="pt-2 border-t border-[#E5DAC7]/60 flex items-center justify-between text-xs text-gray-500">
                                         <span>{{ __('Estimasi Waktu') }}</span>
                                         <span class="font-bold text-gray-900">{{ __($item->duration) }}</span>
                                     </div>
@@ -291,7 +291,7 @@
                 <!-- Grid Testimonials -->
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                     @foreach($testimonials as $testi)
-                        <div class="bg-[#FAF6EE] rounded-3xl p-6 border border-[#EAE2D6] shadow-2xs hover:shadow-lg transition-all duration-300 flex flex-col justify-between space-y-4">
+                        <div class="bg-[#F3EBDD] rounded-3xl p-6 border border-[#E5DAC7] shadow-2xs hover:shadow-lg transition-all duration-300 flex flex-col justify-between space-y-4">
                             <div class="space-y-3">
                                 <!-- Star Rating -->
                                 <div class="flex items-center gap-1 text-amber-400">
@@ -367,7 +367,7 @@
                         <!-- Question Bar (Hover Target) -->
                         <div 
                             class="w-full flex items-center justify-between p-4 sm:p-5 rounded-2xl border transition-all duration-200 cursor-pointer select-none"
-                            :class="activeFaq === {{ $faq->id }} ? 'bg-red-50/70 border-red-200 shadow-md translate-x-1' : 'bg-[#FAF6EE] border-[#EAE2D6] hover:border-red-200 hover:bg-[#F5EFE4] shadow-2xs'"
+                            :class="activeFaq === {{ $faq->id }} ? 'bg-red-50/70 border-red-200 shadow-md translate-x-1' : 'bg-[#F3EBDD] border-[#E5DAC7] hover:border-red-200 hover:bg-[#EBE1D0] shadow-2xs'"
                         >
                             <span 
                                 class="text-sm sm:text-base font-bold text-gray-900 transition-colors leading-relaxed pr-4"
