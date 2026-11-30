@@ -346,11 +346,11 @@
     @endphp
 
     <!-- 1. HERO SECTION (Clean Light Aesthetic) -->
-    <section class="relative bg-[#FAF9F6] text-[#292929] py-20 md:py-28 overflow-hidden border-b border-[#E8E2D9]">
+    <section class="relative bg-white text-[#292929] py-20 md:py-28 overflow-hidden border-b border-[#E8E2D9]">
         <!-- Subtle Light Background Texture & Soft Ambient Accents -->
         <div class="absolute inset-0 z-0">
             <img src="{{ $service->hero_image }}" alt="{{ __($service->title) }}" class="w-full h-full object-cover opacity-12 scale-105">
-            <div class="absolute inset-0 bg-[#FAF9F6]/90"></div>
+            <div class="absolute inset-0 bg-white/90"></div>
             
         </div>
 
@@ -381,7 +381,7 @@
     </section>
 
     <!-- 2. VENDOR CREDIBILITY & VALUE INTRO SECTION -->
-    <section id="detail-layanan" class="py-20 bg-[#F4F1EA] border-b border-[#E8E2D9] scroll-mt-20">
+    <section id="detail-layanan" class="py-20 bg-white border-b border-[#E8E2D9] scroll-mt-20">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 <div class="lg:col-span-7 space-y-6">
@@ -421,7 +421,7 @@
     </section>
 
     <!-- 3. STANDAR LAYANAN UTAMA (CLEAN & ELEGANT 4-COLUMN GRID) -->
-    <section id="pillar-section" class="py-16 sm:py-20 bg-[#FAF9F6] border-b border-[#E8E2D9]">
+    <section id="pillar-section" class="py-16 sm:py-20 bg-white border-b border-[#E8E2D9]">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
             <div class="max-w-2xl space-y-2">
                 <h2 class="text-2xl sm:text-3xl font-extrabold text-[#292929] tracking-tight">
@@ -460,7 +460,7 @@
     </section>
 
     <!-- 6. SOCIAL PROOF & PROJECT GALLERY (INTERACTIVE CATEGORY FILTER) -->
-    <section class="py-20 bg-[#F4F1EA] border-b border-[#E8E2D9]" 
+    <section class="py-20 bg-white border-b border-[#E8E2D9]" 
              x-data="{ 
                 activeIdx: 0, 
                 categoryNames: {{ json_encode($categories) }} 
@@ -540,7 +540,7 @@
 
     <!-- 8. VIDEO HIGHLIGHT (LIHAT HASIL PROJECT KAMI) -->
     @if(isset($videoProjects) && $videoProjects->isNotEmpty())
-        <section class="py-16 sm:py-20 bg-[#FAF9F6] border-b border-[#E8E2D9]" x-data="{ videoModal: false, currentVideoUrl: '' }" @keydown.escape.window="videoModal = false; currentVideoUrl = ''">
+        <section class="py-16 sm:py-20 bg-white border-b border-[#E8E2D9]" x-data="{ videoModal: false, currentVideoUrl: '' }" @keydown.escape.window="videoModal = false; currentVideoUrl = ''">
             <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-8 sm:space-y-10">
                 <div class="text-center max-w-2xl mx-auto space-y-2">
                     <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#292929] tracking-tight">
@@ -656,7 +656,7 @@
             ]);
         }
     @endphp
-    <section id="ulasan" class="py-16 sm:py-20 bg-[#F4F1EA] border-b border-[#E8E2D9] scroll-mt-20">
+    <section id="ulasan" class="py-16 sm:py-20 bg-white border-b border-[#E8E2D9] scroll-mt-20">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
             <div class="max-w-2xl space-y-2">
                 <h2 class="text-2xl sm:text-3xl font-extrabold text-[#292929] tracking-tight">
@@ -769,7 +769,7 @@
     </section>
 
     <!-- 12. PERTANYAAN YANG SERING DITANYAKAN (7 FAQ ITEMS) -->
-    <section class="py-20 bg-[#FAF9F6]">
+    <section class="py-20 bg-white">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
             <div class="text-center max-w-3xl mx-auto space-y-2">
                 <h2 class="text-3xl sm:text-4xl font-extrabold text-[#292929] tracking-tight">

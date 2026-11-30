@@ -4,13 +4,13 @@
 
 @section('content')
     <!-- 1. Hero Section (Clean Light Editorial) -->
-    <section class="relative bg-[#FAF9F6] border-b border-[#E8E2D9] overflow-hidden">
+    <section class="relative bg-white border-b border-[#E8E2D9] overflow-hidden">
         <div class="relative isolate min-h-[280px] sm:min-h-[340px] w-full flex items-center justify-center" aria-labelledby="about-hero-title">
             <video class="absolute inset-0 h-full w-full object-cover opacity-35" autoplay muted loop playsinline aria-hidden="true" tabindex="-1">
                 <source src="{{ asset('images/koota.mp4') }}" type="video/mp4">
             </video>
 
-            <div class="absolute inset-0 bg-[#FAF9F6]/88"></div>
+            <div class="absolute inset-0 bg-white/88"></div>
 
             <div class="relative z-10 max-w-[1000px] mx-auto px-5 py-16 sm:py-20 text-center space-y-4">
                 <h1 id="about-hero-title" class="text-3xl sm:text-5xl font-extrabold tracking-tight text-[#292929] leading-[1.15]">
@@ -24,7 +24,7 @@
     </section>
 
     <!-- 2. Visi, Misi & Rekam Jejak -->
-    <section id="vision-mission" class="py-14 md:py-18 bg-[#F4F1EA] border-b border-[#E8E2D9]" aria-labelledby="vision-mission-title">
+    <section id="vision-mission" class="py-14 md:py-18 bg-white border-b border-[#E8E2D9]" aria-labelledby="vision-mission-title">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
 
             <!-- Vision + Stats Card (Clean Light Design) -->
@@ -41,15 +41,15 @@
 
                     <div class="lg:col-span-5">
                         <dl class="grid grid-cols-3 gap-3 text-center">
-                            <div class="rounded-xl bg-[#FAF9F6] border border-[#E8E2D9] p-4">
+                            <div class="rounded-xl bg-[#FFFEFC] border border-[#E8E2D9] p-4">
                                 <dd class="text-xl sm:text-2xl font-extrabold text-[#292929]">10+</dd>
                                 <dt class="mt-1 text-[11px] font-medium text-[#6F6A63] uppercase tracking-wide">{{ __('Tahun Pengalaman') }}</dt>
                             </div>
-                            <div class="rounded-xl bg-[#FAF9F6] border border-[#E8E2D9] p-4">
+                            <div class="rounded-xl bg-[#FFFEFC] border border-[#E8E2D9] p-4">
                                 <dd class="text-xl sm:text-2xl font-extrabold text-[#292929]">200+</dd>
                                 <dt class="mt-1 text-[11px] font-medium text-[#6F6A63] uppercase tracking-wide">{{ __('Klien') }}</dt>
                             </div>
-                            <div class="rounded-xl bg-[#FAF9F6] border border-[#E8E2D9] p-4">
+                            <div class="rounded-xl bg-[#FFFEFC] border border-[#E8E2D9] p-4">
                                 <dd class="text-xl sm:text-2xl font-extrabold text-[#292929]">50+</dd>
                                 <dt class="mt-1 text-[11px] font-medium text-[#6F6A63] uppercase tracking-wide">{{ __('Gedung') }}</dt>
                             </div>
@@ -103,7 +103,7 @@
     </section>
 
     <!-- 3. Keunggulan Operasional & Tim -->
-    <section class="py-14 md:py-18 bg-[#FAF9F6] border-b border-[#E8E2D9]">
+    <section class="py-14 md:py-18 bg-white border-b border-[#E8E2D9]">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
 
@@ -159,7 +159,7 @@
     </section>
 
     <!-- 4. Jangkauan Wilayah Layanan & Peta Interaktif -->
-    <section class="py-14 md:py-18 bg-[#F4F1EA] border-b border-[#E8E2D9]">
+    <section class="py-14 md:py-18 bg-white border-b border-[#E8E2D9]">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
 
@@ -235,7 +235,7 @@
     </section>
 
     <!-- 5. FAQ Section (Floating Answer Card on Hover - Unified with All Pages) -->
-    <section class="py-14 sm:py-18 bg-[#FAF9F6]">
+    <section class="py-14 sm:py-18 bg-white">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
 
             <div class="text-center max-w-3xl mx-auto space-y-2">

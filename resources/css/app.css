@@ -13,8 +13,8 @@
     --color-koota-green: #059669;
     --color-koota-green-light: #6ee7b7;
     --color-koota-wa: #16a34a;
-    --color-koota-bg: #FAF9F6;
-    --color-koota-bg-secondary: #F4F1EA;
+    --color-koota-bg: #ffffff;
+    --color-koota-bg-secondary: #ffffff;
     --color-koota-surface: #FFFEFC;
     --color-koota-cream: #EFEBE3;
     --color-koota-border: #E8E2D9;
@@ -24,7 +24,7 @@
 
 body {
     font-family: var(--font-sans);
-    background-color: #FAF9F6;
+    background-color: #ffffff;
     color: #292929;
     margin: 0;
     padding: 0;

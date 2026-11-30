@@ -4,7 +4,7 @@
 
 @section('content')
     @if(file_exists(public_path('images/portfolio-banner.png')))
-        <section aria-label="{{ __('Banner portofolio') }}" class="border-b border-[#E8E2D9] bg-[#FAF9F6]">
+        <section aria-label="{{ __('Banner portofolio') }}" class="border-b border-[#E8E2D9] bg-white">
             <img
                 src="{{ asset('images/portfolio-banner.png') }}"
                 alt="{{ __('Banner portofolio KOOTA SERVICES') }}"
@@ -14,7 +14,7 @@
     @endif
 
     <!-- Main Portfolio Grid & Filter Section -->
-    <section class="py-16 bg-[#F4F1EA]" x-data="{ currentFilter: '{{ $category ?? 'All' }}' }">
+    <section class="py-16 bg-white" x-data="{ currentFilter: '{{ $category ?? 'All' }}' }">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
             <!-- Filter Pills -->
             <div class="flex flex-wrap justify-center gap-2.5">

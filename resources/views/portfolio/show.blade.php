@@ -19,7 +19,7 @@
     @endphp
 
     <!-- Simple, Modern, Minimalist Photo Documentation -->
-    <section class="py-12 md:py-16 bg-[#FAF9F6]"
+    <section class="py-12 md:py-16 bg-white"
              x-data="{
                  lightbox: false,
                  photos: @js($photos),

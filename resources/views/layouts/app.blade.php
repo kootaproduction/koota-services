@@ -21,7 +21,7 @@
         body { font-family: 'Plus Jakarta Sans', sans-serif; }
     </style>
 </head>
-<body class="bg-[#FAF9F6] text-[#292929] font-sans antialiased flex flex-col min-h-screen" x-data="{ sideDrawer: false }">
+<body class="bg-white text-[#292929] font-sans antialiased flex flex-col min-h-screen" x-data="{ sideDrawer: false }">
 
     <!-- Header / Navbar with Bubble Gloss Hover & Slide-out Menu -->
     <header x-data="{ openMegaMenu: false, openLang: false }" class="sticky top-0 z-50 bg-[#FFFEFC] border-b border-[#E8E2D9]">

@@ -3,7 +3,7 @@
 @section('title', __('Konsultasi & Reservasi Layanan') . ' - KOOTA SERVICES')
 
 @section('content')
-    <div class="relative bg-[#FAF9F6] min-h-screen pb-24 pt-4 sm:pt-8" 
+    <div class="relative bg-white min-h-screen pb-24 pt-4 sm:pt-8" 
          x-data="{ 
             selectedService: '{{ old('service_type', $selectedService ?? 'Pembersihan Rumah') }}',
             scheduleChoice: 'Fleksibel',
@@ -33,7 +33,7 @@
 
             <!-- Success State Toast / Banner -->
             @if(session('success'))
-                <div class="overflow-hidden rounded-3xl border border-[#E8E2D9] bg-[#F4F1EA] p-6 sm:p-8 shadow-xl shadow-emerald-900/5">
+                <div class="overflow-hidden rounded-3xl border border-[#E8E2D9] bg-[#FFFEFC] p-6 sm:p-8 shadow-xl shadow-emerald-900/5">
                     <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
                         <div class="space-y-1">
                             <h3 class="text-lg font-black text-emerald-950">{{ __('Permintaan Konsultasi Berhasil Terkirim!') }}</h3>
@@ -228,7 +228,7 @@
                         @csrf
 
                         <!-- Form Header Banner -->
-                        <div class="p-6 sm:p-8 bg-[#F4F1EA] border-b border-[#E8E2D9] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div class="p-6 sm:p-8 bg-[#FFFEFC] border-b border-[#E8E2D9] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                             <div>
                                 <h2 class="text-xl sm:text-2xl font-black text-[#292929] tracking-tight">
                                     {{ __('Formulir Pemesanan & Survei') }}

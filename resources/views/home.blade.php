@@ -4,7 +4,7 @@
 
 @section('content')
     <!-- Hero Section -->
-    <section class="relative bg-[#FAF9F6] py-16 md:py-24 overflow-hidden border-b border-[#E8E2D9]">
+    <section class="relative bg-white py-16 md:py-24 overflow-hidden border-b border-[#E8E2D9]">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 <!-- Left Column -->
@@ -50,7 +50,7 @@
     </section>
 
     <!-- Section 2: Layanan Utama Kami (3 Services Only) -->
-    <section id="layanan-utama" class="py-20 bg-[#F4F1EA] border-b border-[#E8E2D9]">
+    <section id="layanan-utama" class="py-20 bg-white border-b border-[#E8E2D9]">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
             <div class="text-center max-w-3xl mx-auto space-y-3">
                 <h2 class="text-3xl sm:text-4xl font-extrabold text-[#292929] tracking-tight">
@@ -114,7 +114,7 @@
     </section>
 
     <!-- Section 3: Bagian Why Us (Official 4 Points from User) -->
-    <section class="py-20 bg-[#FAF9F6] border-b border-[#E8E2D9]">
+    <section class="py-20 bg-white border-b border-[#E8E2D9]">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 <!-- Left: Local Indonesian Team Photo -->
@@ -276,7 +276,7 @@
 
     <!-- Section: Ulasan & Testimonial Pelanggan -->
     @if(isset($testimonials) && $testimonials->isNotEmpty())
-        <section class="py-20 bg-[#FAF9F6] border-b border-[#E8E2D9]">
+        <section class="py-20 bg-white border-b border-[#E8E2D9]">
             <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
                 <!-- Section Header -->
                 <div class="text-center max-w-3xl mx-auto space-y-3">

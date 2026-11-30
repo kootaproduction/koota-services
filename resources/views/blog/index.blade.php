@@ -4,7 +4,7 @@
 
 @section('content')
     <!-- 1. Urutan Pertama: Slider Artikel Hits & Terbaru (Desain Sama Persis dengan Konten Kedua, Ukuran Lebih Besar, Hover Animation) -->
-    <section class="py-12 sm:py-16 bg-[#FAF9F6] overflow-hidden border-b border-[#E8E2D9] relative"
+    <section class="py-12 sm:py-16 bg-white overflow-hidden border-b border-[#E8E2D9] relative"
              x-data="{
                 isDown: false,
                 startX: 0,
