@@ -72,30 +72,43 @@
                     </span>
                 </div>
 
+                @php
+                    $missions = [
+                        [
+                            'number' => '01',
+                            'title' => __('Standar Kualitas Tertinggi'),
+                            'description' => __('Memberikan layanan pemeliharaan komersial dan residensial berstandar tinggi.'),
+                        ],
+                        [
+                            'number' => '02',
+                            'title' => __('Solusi Ramah Lingkungan'),
+                            'description' => __('Menerapkan solusi ramah lingkungan dan teknologi modern dalam setiap operasional.'),
+                        ],
+                        [
+                            'number' => '03',
+                            'title' => __('Keselamatan & Kepuasan Prima'),
+                            'description' => __('Mengutamakan keselamatan kerja, ketepatan waktu, dan kepuasan pelanggan prima.'),
+                        ],
+                    ];
+                @endphp
+
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-                    <article class="rounded-2xl bg-[#FFFEFC] p-6 border border-[#E8E2D9] border-t-2 border-t-[#ac0c0c] shadow-[0_2px_10px_rgba(41,41,41,0.04)]">
-                        <span class="text-[11px] font-bold text-[#ac0c0c] tracking-widest uppercase">01</span>
-                        <h3 class="mt-1.5 text-base font-bold text-[#292929]">{{ __('Standar Kualitas Tertinggi') }}</h3>
-                        <p class="mt-2 text-xs sm:text-sm text-[#6F6A63] leading-relaxed">
-                            {{ __('Memberikan layanan pemeliharaan komersial dan residensial berstandar tinggi.') }}
-                        </p>
-                    </article>
-
-                    <article class="rounded-2xl bg-[#FFFEFC] p-6 border border-[#E8E2D9] border-t-2 border-t-[#ac0c0c] shadow-[0_2px_10px_rgba(41,41,41,0.04)]">
-                        <span class="text-[11px] font-bold text-[#ac0c0c] tracking-widest uppercase">02</span>
-                        <h3 class="mt-1.5 text-base font-bold text-[#292929]">{{ __('Solusi Ramah Lingkungan') }}</h3>
-                        <p class="mt-2 text-xs sm:text-sm text-[#6F6A63] leading-relaxed">
-                            {{ __('Menerapkan solusi ramah lingkungan dan teknologi modern dalam setiap operasional.') }}
-                        </p>
-                    </article>
-
-                    <article class="rounded-2xl bg-[#FFFEFC] p-6 border border-[#E8E2D9] border-t-2 border-t-[#ac0c0c] shadow-[0_2px_10px_rgba(41,41,41,0.04)]">
-                        <span class="text-[11px] font-bold text-[#ac0c0c] tracking-widest uppercase">03</span>
-                        <h3 class="mt-1.5 text-base font-bold text-[#292929]">{{ __('Keselamatan & Kepuasan Prima') }}</h3>
-                        <p class="mt-2 text-xs sm:text-sm text-[#6F6A63] leading-relaxed">
-                            {{ __('Mengutamakan keselamatan kerja, ketepatan waktu, dan kepuasan pelanggan prima.') }}
-                        </p>
-                    </article>
+                    @foreach ($missions as $mission)
+                        <article class="group rounded-2xl bg-[#FFFEFC] p-6 sm:p-7 border border-[#E8E2D9] shadow-[0_2px_10px_rgba(41,41,41,0.03)] hover:-translate-y-1 hover:border-[#ac0c0c]/35 hover:shadow-[0_12px_28px_rgba(41,41,41,0.06)] transition-all duration-300">
+                            <div class="flex items-center justify-between">
+                                <span class="w-10 h-10 rounded-xl bg-[#FAF9F6] border border-[#E8E2D9] flex items-center justify-center text-xs font-extrabold text-[#ac0c0c] tracking-wider group-hover:bg-[#ac0c0c] group-hover:text-white group-hover:border-[#ac0c0c] group-hover:scale-105 transition-all duration-300">
+                                    {{ $mission['number'] }}
+                                </span>
+                                <span class="h-0.5 w-6 rounded-full bg-[#E8E2D9] group-hover:w-12 group-hover:bg-[#ac0c0c] transition-all duration-300"></span>
+                            </div>
+                            <h3 class="mt-5 text-base font-bold text-[#292929] group-hover:text-[#ac0c0c] transition-colors duration-300">
+                                {{ $mission['title'] }}
+                            </h3>
+                            <p class="mt-2 text-xs sm:text-sm text-[#6F6A63] leading-relaxed">
+                                {{ $mission['description'] }}
+                            </p>
+                        </article>
+                    @endforeach
                 </div>
             </div>
 
@@ -146,10 +159,15 @@
 
                 <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
                     @foreach ($whyUsItems as $item)
-                        <article class="rounded-2xl bg-[#FFFEFC] border border-[#E8E2D9] p-6 space-y-2.5 hover:bg-[#EFEBE3] hover:shadow-sm transition-all">
-                            <span class="text-xs font-bold text-[#ac0c0c] tracking-wider block">{{ $item['number'] }}</span>
-                            <h3 class="text-base font-bold text-[#292929] leading-snug">{{ $item['title'] }}</h3>
-                            <p class="text-xs sm:text-sm text-[#6F6A63] leading-relaxed">{{ $item['description'] }}</p>
+                        <article class="group rounded-2xl bg-[#FFFEFC] border border-[#E8E2D9] p-6 shadow-[0_2px_10px_rgba(41,41,41,0.03)] hover:-translate-y-1 hover:border-[#ac0c0c]/35 hover:shadow-[0_12px_28px_rgba(41,41,41,0.06)] transition-all duration-300">
+                            <div class="flex items-center justify-between">
+                                <span class="w-10 h-10 rounded-xl bg-[#FAF9F6] border border-[#E8E2D9] flex items-center justify-center text-xs font-extrabold text-[#ac0c0c] tracking-wider group-hover:bg-[#ac0c0c] group-hover:text-white group-hover:border-[#ac0c0c] group-hover:scale-105 transition-all duration-300">
+                                    {{ $item['number'] }}
+                                </span>
+                                <span class="h-0.5 w-6 rounded-full bg-[#E8E2D9] group-hover:w-12 group-hover:bg-[#ac0c0c] transition-all duration-300"></span>
+                            </div>
+                            <h3 class="mt-4 text-base font-bold text-[#292929] leading-snug group-hover:text-[#ac0c0c] transition-colors duration-300">{{ $item['title'] }}</h3>
+                            <p class="mt-2 text-xs sm:text-sm text-[#6F6A63] leading-relaxed">{{ $item['description'] }}</p>
                         </article>
                     @endforeach
                 </div>
