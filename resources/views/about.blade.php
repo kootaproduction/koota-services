@@ -4,7 +4,7 @@
 
 @section('content')
     <!-- 1. Hero Section (Clean Light Editorial) -->
-    <section class="relative bg-white border-b border-[#EAE3D9] overflow-hidden">
+    <section class="relative bg-white border-b border-[#EFE9DF] overflow-hidden">
         <div class="relative isolate min-h-[280px] sm:min-h-[340px] w-full flex items-center justify-center" aria-labelledby="about-hero-title">
             <video class="absolute inset-0 h-full w-full object-cover opacity-35" autoplay muted loop playsinline aria-hidden="true" tabindex="-1">
                 <source src="{{ asset('images/koota.mp4') }}" type="video/mp4">
@@ -24,11 +24,11 @@
     </section>
 
     <!-- 2. Visi, Misi & Rekam Jejak -->
-    <section id="vision-mission" class="py-14 md:py-18 bg-[#FAF7F2] border-b border-[#EAE3D9]" aria-labelledby="vision-mission-title">
+    <section id="vision-mission" class="py-14 md:py-18 bg-white border-b border-[#EFE9DF]" aria-labelledby="vision-mission-title">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
 
             <!-- Vision + Stats Card (Clean Light Design) -->
-            <article class="rounded-2xl bg-white p-6 sm:p-10 border border-[#E8E1D6] shadow-2xs">
+            <article class="rounded-2xl bg-[#FAF6EE] p-6 sm:p-10 border border-[#EAE2D6] shadow-2xs">
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                     <div class="lg:col-span-7 space-y-3">
                         <span class="text-[11px] font-bold tracking-widest uppercase text-[#ac0c0c] block">
@@ -41,15 +41,15 @@
 
                     <div class="lg:col-span-5">
                         <dl class="grid grid-cols-3 gap-3 text-center">
-                            <div class="rounded-xl bg-[#FAF7F2] border border-[#EAE3D9] p-4">
+                            <div class="rounded-xl bg-[#FAF6EE] border border-[#EFE9DF] p-4">
                                 <dd class="text-xl sm:text-2xl font-extrabold text-slate-900">10+</dd>
                                 <dt class="mt-1 text-[11px] font-medium text-slate-500 uppercase tracking-wide">{{ __('Tahun Pengalaman') }}</dt>
                             </div>
-                            <div class="rounded-xl bg-[#FAF7F2] border border-[#EAE3D9] p-4">
+                            <div class="rounded-xl bg-[#FAF6EE] border border-[#EFE9DF] p-4">
                                 <dd class="text-xl sm:text-2xl font-extrabold text-slate-900">200+</dd>
                                 <dt class="mt-1 text-[11px] font-medium text-slate-500 uppercase tracking-wide">{{ __('Klien') }}</dt>
                             </div>
-                            <div class="rounded-xl bg-[#FAF7F2] border border-[#EAE3D9] p-4">
+                            <div class="rounded-xl bg-[#FAF6EE] border border-[#EFE9DF] p-4">
                                 <dd class="text-xl sm:text-2xl font-extrabold text-slate-900">50+</dd>
                                 <dt class="mt-1 text-[11px] font-medium text-slate-500 uppercase tracking-wide">{{ __('Gedung') }}</dt>
                             </div>
@@ -73,7 +73,7 @@
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-                    <article class="rounded-2xl bg-white p-6 border border-[#E8E1D6] border-t-2 border-t-[#ac0c0c] shadow-2xs">
+                    <article class="rounded-2xl bg-[#FAF6EE] p-6 border border-[#EAE2D6] border-t-2 border-t-[#ac0c0c] shadow-2xs">
                         <span class="text-[11px] font-bold text-[#ac0c0c] tracking-widest uppercase">01</span>
                         <h3 class="mt-1.5 text-base font-bold text-slate-900">{{ __('Standar Kualitas Tertinggi') }}</h3>
                         <p class="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -81,7 +81,7 @@
                         </p>
                     </article>
 
-                    <article class="rounded-2xl bg-white p-6 border border-[#E8E1D6] border-t-2 border-t-[#ac0c0c] shadow-2xs">
+                    <article class="rounded-2xl bg-[#FAF6EE] p-6 border border-[#EAE2D6] border-t-2 border-t-[#ac0c0c] shadow-2xs">
                         <span class="text-[11px] font-bold text-[#ac0c0c] tracking-widest uppercase">02</span>
                         <h3 class="mt-1.5 text-base font-bold text-slate-900">{{ __('Solusi Ramah Lingkungan') }}</h3>
                         <p class="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -89,7 +89,7 @@
                         </p>
                     </article>
 
-                    <article class="rounded-2xl bg-white p-6 border border-[#E8E1D6] border-t-2 border-t-[#ac0c0c] shadow-2xs">
+                    <article class="rounded-2xl bg-[#FAF6EE] p-6 border border-[#EAE2D6] border-t-2 border-t-[#ac0c0c] shadow-2xs">
                         <span class="text-[11px] font-bold text-[#ac0c0c] tracking-widest uppercase">03</span>
                         <h3 class="mt-1.5 text-base font-bold text-slate-900">{{ __('Keselamatan & Kepuasan Prima') }}</h3>
                         <p class="mt-2 text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -103,7 +103,7 @@
     </section>
 
     <!-- 3. Keunggulan Operasional & Tim -->
-    <section class="py-14 md:py-18 bg-white border-b border-[#EAE3D9]">
+    <section class="py-14 md:py-18 bg-white border-b border-[#EFE9DF]">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
 
@@ -114,7 +114,7 @@
                     <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
                         {{ __('Kami memadukan keahlian teknis, transparansi penuh, dan jaminan pengerjaan bergaransi untuk setiap hunian dan fasilitas di Surabaya, Sidoarjo, Gresik, Bali, dan Jakarta.') }}
                     </p>
-                    <div class="rounded-2xl overflow-hidden border border-[#E8E1D6] bg-[#FAF7F2] p-3">
+                    <div class="rounded-2xl overflow-hidden border border-[#EAE2D6] bg-[#FAF6EE] p-3">
                         <img src="{{ asset('images/tim2.png') }}" alt="Tim Teknisi Koota Services" class="h-auto w-full object-contain rounded-xl">
                     </div>
                 </div>
@@ -146,7 +146,7 @@
 
                 <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
                     @foreach ($whyUsItems as $item)
-                        <article class="rounded-2xl bg-[#FAF7F2] border border-[#E8E1D6] p-6 space-y-2.5 hover:bg-white hover:shadow-sm transition-all">
+                        <article class="rounded-2xl bg-[#FAF6EE] border border-[#EAE2D6] p-6 space-y-2.5 hover:bg-[#FAF6EE] hover:shadow-sm transition-all">
                             <span class="text-xs font-bold text-[#ac0c0c] tracking-wider block">{{ $item['number'] }}</span>
                             <h3 class="text-base font-bold text-slate-900 leading-snug">{{ $item['title'] }}</h3>
                             <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">{{ $item['description'] }}</p>
@@ -159,7 +159,7 @@
     </section>
 
     <!-- 4. Jangkauan Wilayah Layanan & Peta Interaktif -->
-    <section class="py-14 md:py-18 bg-[#FAF7F2] border-b border-[#EAE3D9]">
+    <section class="py-14 md:py-18 bg-white border-b border-[#EFE9DF]">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
 
@@ -172,7 +172,7 @@
                         {{ __('Dari kebersihan rutin hingga perawatan properti dan pengelolaan lingkungan, KOOTA SERVICES menyatukan berbagai kebutuhan fasilitas dalam satu mitra yang disesuaikan dengan kebutuhan tiap lokasi.') }}
                     </p>
 
-                    <div class="border-t border-[#E8E1D6] pt-5">
+                    <div class="border-t border-[#EAE2D6] pt-5">
                         <p class="text-xs font-bold uppercase tracking-wider text-slate-500">
                             {{ __('Area Operasional:') }}
                         </p>
@@ -206,7 +206,7 @@
 
                     <div
                         id="service-area-map"
-                        class="service-area-map relative z-0 w-full overflow-hidden rounded-2xl border border-[#E8E1D6] bg-[#F3EDE3] shadow-xs"
+                        class="service-area-map relative z-0 w-full overflow-hidden rounded-2xl border border-[#EAE2D6] bg-[#F2ECE1] shadow-xs"
                         role="region"
                         aria-label="{{ __('Peta area layanan KOOTA SERVICES') }}"
                         data-locations="{{ json_encode($serviceLocations, JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP | JSON_HEX_TAG) }}"
@@ -274,7 +274,7 @@
                             <!-- Question Bar (Hover Target) -->
                             <div 
                                 class="w-full flex items-center justify-between p-4 sm:p-5 rounded-2xl border transition-all duration-200 cursor-pointer select-none"
-                                :class="activeFaq === {{ $faq->id }} ? 'bg-red-50/70 border-red-200 shadow-md translate-x-1' : 'bg-white border-[#E8E1D6] hover:border-red-200 hover:bg-[#FAF7F2] shadow-2xs'"
+                                :class="activeFaq === {{ $faq->id }} ? 'bg-red-50/70 border-red-200 shadow-md translate-x-1' : 'bg-[#FAF6EE] border-[#EAE2D6] hover:border-red-200 hover:bg-[#F5EFE4] shadow-2xs'"
                             >
                                 <span 
                                     class="text-sm sm:text-base font-bold text-gray-900 transition-colors leading-relaxed pr-4"
@@ -286,7 +286,7 @@
 
                                 <div 
                                     class="w-7 h-7 rounded-full flex items-center justify-center shrink-0 transition-all duration-200"
-                                    :class="activeFaq === {{ $faq->id }} ? 'bg-[#ac0c0c] text-white rotate-90 shadow-2xs' : 'bg-[#F3EDE3] text-gray-400'"
+                                    :class="activeFaq === {{ $faq->id }} ? 'bg-[#ac0c0c] text-white rotate-90 shadow-2xs' : 'bg-[#F2ECE1] text-gray-400'"
                                 >
                                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/>

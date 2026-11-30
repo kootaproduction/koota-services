@@ -19,7 +19,7 @@
     @endphp
 
     <!-- Simple, Modern, Minimalist Photo Documentation -->
-    <section class="py-12 md:py-16 bg-[#FAF7F2]"
+    <section class="py-12 md:py-16 bg-white"
              x-data="{
                  lightbox: false,
                  photos: @js($photos),
@@ -52,7 +52,7 @@
             <!-- Clean Modern Photo Documentation Grid -->
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 @foreach($photos as $idx => $photo)
-                    <div class="h-80 sm:h-96 rounded-3xl overflow-hidden shadow-xs hover:shadow-xl border border-[#EFE9DF] bg-white group cursor-pointer relative"
+                    <div class="h-80 sm:h-96 rounded-3xl overflow-hidden shadow-xs hover:shadow-xl border border-[#EFE9DF] bg-[#FAF6EE] group cursor-pointer relative"
                          @click="open({{ $idx }})">
                         <img src="{{ $photo }}" alt="{{ $project->title }} - {{ $idx + 1 }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                         <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
