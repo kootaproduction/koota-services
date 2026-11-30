@@ -57,7 +57,7 @@
                     ["initials" => "CK", "name" => "Citra Kirana", "role" => "Home Deep Cleaning", "loc" => "Citraland, Surabaya", "text" => "I used to be skeptical of cleaning services after sloppy experiences. But with Koota Service, stubborn years-old bathroom scale was wiped clean! The team was polite, neat, and the fragrance lasted for days."],
                     ["initials" => "DP", "name" => "Dimas Pratama", "role" => "Post-Renovation Cleaning", "loc" => "Puri Surya Jaya, Sidoarjo", "text" => "Post-renovation cleaning was immensely helpful. Fine cement dust and paint splatters on the floor were removed completely without scratching the granite. Ready to move in right away!"],
                     ["initials" => "SL", "name" => "Sophia Latjuba", "role" => "Mattress & Sofa Vacuum", "loc" => "Pakuwon City, Surabaya", "text" => "The best investment for my child's dust allergy. The wastewater from the mattress and sofa mite extraction came out pitch black! Sleep quality improved noticeably."],
-                    ["initials" => "DR", "name" => "Denny R.", "role" => "Routine Daily Cleaning", "loc" => "Araya, Malang", "text" => "Very satisfied with the discipline of the Koota Services crew. Arrived on time with full gear. Even greasy kitchen and service areas were scrubbed clean down to every corner."],
+                    ["initials" => "DR", "name" => "Denny R.", "role" => "Routine Daily Cleaning", "loc" => "Pondok Jati, Sidoarjo", "text" => "Very satisfied with the discipline of the Koota Services crew. Arrived on time with full gear. Even greasy kitchen and service areas were scrubbed clean down to every corner."],
                     ["initials" => "HS", "name" => "Hani Syarifah", "role" => "Residential Deep Cleaning", "loc" => "Canggu, Bali", "text" => "I can focus completely on work knowing our home's cleanliness is handled flawlessly. Equipment is modern and the eco-friendly formula has no harsh odors."],
                     ["initials" => "RH", "name" => "Rian Hermawan", "role" => "Office & Home Cleaning", "loc" => "Kebayoran Baru, Jakarta", "text" => "The ideal choice for routine facility maintenance. The crew thoroughly inspects blind spots rarely reached. Their warranty and after-sales support are top tier!"]
                 ];
@@ -108,7 +108,7 @@
                     ["initials" => "CK", "name" => "Citra Kirana", "role" => "Pembersihan Menyeluruh Rumah", "loc" => "Citraland, Surabaya", "text" => "Sempat trauma dengan jasa cleaning lain yang hasilnya asal-asalan. Tapi di Koota Service, kerak kamar mandi yang membandel bertahun-tahun bisa kinclong kembali! Timnya sangat sopan, rapi, dan wanginya tahan lama."],
                     ["initials" => "DP", "name" => "Dimas Pratama", "role" => "Pembersihan Pasca Renovasi", "loc" => "Puri Surya Jaya, Sidoarjo", "text" => "Pembersihan pasca renovasi rumah saya sangat terbantu. Debu semen halus dan cipratan cat di lantai terangkat sempurna tanpa menggores granit. Rumah langsung siap dihuni tanpa perlu repot."],
                     ["initials" => "SL", "name" => "Sophia Latjuba", "role" => "Sedot Tungau Kasur & Sofa", "loc" => "Pakuwon City, Surabaya", "text" => "Investasi terbaik untuk kesehatan anak saya yang punya alergi debu. Air hasil sedot tungau kasur dan sofa sampai hitam pekat! Setelah dibersihkan Koota, tidur jadi jauh lebih pulas."],
-                    ["initials" => "DR", "name" => "Denny R.", "role" => "Pembersihan Harian Rutin", "loc" => "Araya, Malang", "text" => "Sangat puas dengan kedisiplinan tim Koota Services. Datang tepat waktu dengan peralatan lengkap. Dapur dan area service yang berminyak disikat bersih sampai ke sela-sela terkecil."],
+                    ["initials" => "DR", "name" => "Denny R.", "role" => "Pembersihan Harian Rutin", "loc" => "Pondok Jati, Sidoarjo", "text" => "Sangat puas dengan kedisiplinan tim Koota Services. Datang tepat waktu dengan peralatan lengkap. Dapur dan area service yang berminyak disikat bersih sampai ke sela-sela terkecil."],
                     ["initials" => "HS", "name" => "Hani Syarifah", "role" => "Pembersihan Mendalam Hunian", "loc" => "Canggu, Bali", "text" => "Fokus saya jadi bisa sepenuhnya untuk bekerja, karena urusan kebersihan rumah sudah di-handle sempurna oleh Koota. Peralatannya modern dan formulanya ramah lingkungan, tidak menyengat di hidung."],
                     ["initials" => "RH", "name" => "Rian Hermawan", "role" => "Pembersihan Kantor & Rumah", "loc" => "Kebayoran Baru, Jakarta", "text" => "Pilihan tepat untuk perawatan berkala properti kami. Timnya sangat detail memeriksa sudut-sudut mati yang jarang terjangkau. Pelayanan after-sales dan garansinya terbukti nyata!"]
                 ];
@@ -161,7 +161,7 @@
                     ["initials" => "CK", "name" => "Citra Kirana", "role" => "Leaking Pipe Repair", "loc" => "Darmo Permai, Surabaya", "text" => "In-wall pipe leak was soaking through into the bedroom. Koota's technician came quickly, diagnosed the exact spot, and the wall chipping was exceptionally tidy. Smooth finish!"],
                     ["initials" => "DP", "name" => "Dimas Pratama", "role" => "Electrical Wiring & Lighting", "loc" => "Graha Family, Surabaya", "text" => "Breakers kept tripping whenever the AC and oven were on. Koota's electrician redistributed the MCB circuit loads. Power is stable and wiring is neatly encased."],
                     ["initials" => "SL", "name" => "Sophia Latjuba", "role" => "Ceiling & Roof Renovation", "loc" => "Bumi Serpong Damai, Tangerang", "text" => "Gypsum ceiling collapsed due to leaking gutters. The crew replaced rusty zinc gutters with anti-corrosion materials and installed fresh ceiling panels without leaving a mess."],
-                    ["initials" => "DR", "name" => "Denny R.", "role" => "Residential Repainting", "loc" => "Ijen Boulevard, Malang", "text" => "Complete interior and exterior painting of 350 m2 finished right on schedule in 5 days. Even coat, smooth putty, and leftover paint cleaned up neatly."],
+                    ["initials" => "DR", "name" => "Denny R.", "role" => "Residential Repainting", "loc" => "GKB, Gresik", "text" => "Complete interior and exterior painting of 350 m2 finished right on schedule in 5 days. Even coat, smooth putty, and leftover paint cleaned up neatly."],
                     ["initials" => "HS", "name" => "Hani Syarifah", "role" => "Home AC Service & Wash", "loc" => "Sanur, Bali", "text" => "Serviced 4 noisy and leaking AC units. Technicians were respectful, used neat protective tarps, and the air blew crisp and cold immediately. Excellent!"],
                     ["initials" => "RH", "name" => "Rian Hermawan", "role" => "Integrated Home Repair", "loc" => "Kelapa Gading, Jakarta", "text" => "The most reliable handyman service I have used. Having a workmanship guarantee removes all anxiety. Highly recommended for home renovations!"]
                 ];
@@ -212,7 +212,7 @@
                     ["initials" => "CK", "name" => "Citra Kirana", "role" => "Perbaikan Pipa Bocor", "loc" => "Darmo Permai, Surabaya", "text" => "Pipa air dalam dinding bocor bikin rembes ke kamar tidur. Tukang Koota datang cepat, diagnosanya tepat sasaran dan bobokan temboknya sangat rapi. Setelah diplester ulang hasilnya mulus!"],
                     ["initials" => "DP", "name" => "Dimas Pratama", "role" => "Instalasi Listrik & Lampu", "loc" => "Graha Family, Surabaya", "text" => "Sering jeglek saat AC dan oven dinyalakan. Teknisi kelistrikan Koota langsung menata ulang jalur pembagian beban MCB. Sekarang listrik rumah stabil dan kabel-kabel rapi terbungkus."],
                     ["initials" => "SL", "name" => "Sophia Latjuba", "role" => "Renovasi Plafon & Atap", "loc" => "Bumi Serpong Damai, Tangerang", "text" => "Plafon gypsum jebol karena talang bocor. Tim Koota mengganti talang seng dengan material anti karat dan memasang plafon baru. Pengerjaannya cepat dan tidak berantakan."],
-                    ["initials" => "DR", "name" => "Denny R.", "role" => "Pengecatan Ulang Hunian", "loc" => "Ijen Boulevard, Malang", "text" => "Pengecatan dinding luar dan dalam seluas 350 m2 selesai sesuai jadwal 5 hari. Warnanya rata, plamirnya halus, dan sisa cat dibersihkan tuntas. Sangat profesional!"],
+                    ["initials" => "DR", "name" => "Denny R.", "role" => "Pengecatan Ulang Hunian", "loc" => "GKB, Gresik", "text" => "Pengecatan dinding luar dan dalam seluas 350 m2 selesai sesuai jadwal 5 hari. Warnanya rata, plamirnya halus, dan sisa cat dibersihkan tuntas. Sangat profesional!"],
                     ["initials" => "HS", "name" => "Hani Syarifah", "role" => "Servis & Cuci AC Rumah", "loc" => "Sanur, Bali", "text" => "Servis 4 unit AC rumah yang bocor air dan berisik. Teknisi bekerja sopan, pakai pelindung terpal rapi, dan udara AC langsung dingin menggigit. Mantap!"],
                     ["initials" => "RH", "name" => "Rian Hermawan", "role" => "Perbaikan Rumah Terpadu", "loc" => "Kelapa Gading, Jakarta", "text" => "Layanan tukang paling terpercaya yang pernah saya gunakan. Ada garansi pengerjaannya jadi kita tidak was-was. Sangat recomended untuk urusan renovasi rumah!"]
                 ];
@@ -266,7 +266,7 @@
                     ["initials" => "CK", "name" => "Citra Kirana", "role" => "Cafe Waste Removal", "loc" => "Gubeng, Surabaya", "text" => "For our coffee shop operations, wet coffee grounds and food waste must be collected every morning. Koota's crew is punctual and very polite. The bin area is always swept clean!"],
                     ["initials" => "DP", "name" => "Dimas Pratama", "role" => "Residential Cluster Hauling", "loc" => "Klaster Harmoni, Sidoarjo", "text" => "Managing waste for 150 households is seamless with Koota Services. Enclosed trucks mean zero unpleasant leaks or smell across complex roads."],
                     ["initials" => "SL", "name" => "Sophia Latjuba", "role" => "Renovation Debris Evacuation", "loc" => "Kebayoran Baru, Jakarta", "text" => "Two dump trucks of wall rubble and broken tiles hauled away in half a day. The crew swept thoroughly down to the last grain of dust."],
-                    ["initials" => "DR", "name" => "Denny R.", "role" => "Bulky Furniture Disposal", "loc" => "Soekarno Hatta, Malang", "text" => "Moving house and needed to dispose of an old sofa, damaged mattress, and weathered cabinets. Koota's on-demand service was extremely reasonable and helpful."],
+                    ["initials" => "DR", "name" => "Denny R.", "role" => "Bulky Furniture Disposal", "loc" => "Waru, Sidoarjo", "text" => "Moving house and needed to dispose of an old sofa, damaged mattress, and weathered cabinets. Koota's on-demand service was extremely reasonable and helpful."],
                     ["initials" => "HS", "name" => "Hani Syarifah", "role" => "Restaurant & Kitchen Waste", "loc" => "Seminyak, Bali", "text" => "Our restaurant demands pristine hygiene. Koota's scheduled hauling helps us maintain kitchen sanitation and pass periodic health audits effortlessly."],
                     ["initials" => "RH", "name" => "Rian Hermawan", "role" => "Routine Weekly Pickup", "loc" => "Rungkut, Surabaya", "text" => "Professional service, dependable trucks, and responsive customer service when extra holiday pickups are needed. Highly recommended vendor!"]
                 ];
@@ -317,7 +317,7 @@
                     ["initials" => "CK", "name" => "Citra Kirana", "role" => "Pengangkutan Sampah Kafe", "loc" => "Gubeng, Surabaya", "text" => "Untuk operasional coffee shop, sampah basah ampas kopi dan sisa makanan harus diangkut setiap pagi. Armada Koota sangat disiplin waktu dan petugasnya sangat sopan. Tempat sampah selalu disapu bersih!"],
                     ["initials" => "DP", "name" => "Dimas Pratama", "role" => "Pengangkutan Klaster Perumahan", "loc" => "Klaster Harmoni, Sidoarjo", "text" => "Sebagai pengurus RT klaster perumahan 150 KK, koordinasi dengan vendor sampah Koota Services sangat mudah. Armada truknya tertutup dan tidak bau menetes di jalan komplek."],
                     ["initials" => "SL", "name" => "Sophia Latjuba", "role" => "Evakuasi Puing Renovasi", "loc" => "Kebayoran Baru, Jakarta", "text" => "Sisa puing bongkaran tembok dan genteng sebanyak 2 dump truck langsung ludes terangkut dalam setengah hari. Petugasnya sigap mengangkut sampai ke sapuan terakhir."],
-                    ["initials" => "DR", "name" => "Denny R.", "role" => "Pembuangan Barang Bekas Besar", "loc" => "Soekarno Hatta, Malang", "text" => "Pindahan rumah mau membuang sofa tua, kasur busa rusak, dan lemari kayu lapuk. Sangat terbantu dengan layanan on-demand Koota Services, harganya sangat masuk akal."],
+                    ["initials" => "DR", "name" => "Denny R.", "role" => "Pembuangan Barang Bekas Besar", "loc" => "Waru, Sidoarjo", "text" => "Pindahan rumah mau membuang sofa tua, kasur busa rusak, dan lemari kayu lapuk. Sangat terbantu dengan layanan on-demand Koota Services, harganya sangat masuk akal."],
                     ["initials" => "HS", "name" => "Hani Syarifah", "role" => "Sampah Restoran & Dapur", "loc" => "Seminyak, Bali", "text" => "Restoran kami membutuhkan higienitas tinggi. Sistem pengangkutan terjadwal Koota Services membantu kami menjaga kebersihan dapur dan lolos audit sanitasi berkala."],
                     ["initials" => "RH", "name" => "Rian Hermawan", "role" => "Pengangkutan Rutin Mingguan", "loc" => "Rungkut, Surabaya", "text" => "Pelayanan profesional, armada siap sedia, dan customer service sangat tanggap saat kami butuh jadwal pengangkutan tambahan di hari libur. Recomended vendor!"]
                 ];
@@ -439,221 +439,41 @@
         </div>
     </section>
 
-    <!-- 3. CORE PHILOSOPHY & 4 VALUE PILLARS (STACKED CALENDAR DECK) -->
-    <section id="pillar-section" class="py-20 bg-slate-50 border-b border-gray-100 overflow-hidden">
-        <div 
-            class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-10"
-            x-data="{
-                isSpread: false,
-                scrolledIn: false,
-                init() {
-                    if ('IntersectionObserver' in window) {
-                        const observer = new IntersectionObserver((entries) => {
-                            entries.forEach(entry => {
-                                if (entry.isIntersecting) {
-                                    this.scrolledIn = true;
-                                    this.isSpread = true;
-                                }
-                            });
-                        }, { threshold: 0.25 });
-                        observer.observe(this.$el);
-                    }
-                }
-            }"
-            @mouseenter="isSpread = true"
-            @mouseleave="if (!scrolledIn) isSpread = false"
-        >
-            <div class="text-center max-w-3xl mx-auto space-y-3">
-                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#0f172a] tracking-tight">
+    <!-- 3. STANDAR LAYANAN UTAMA (CLEAN & ELEGANT 4-COLUMN GRID) -->
+    <section id="pillar-section" class="py-16 sm:py-20 bg-slate-50/70 border-b border-slate-200/70">
+        <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+            <div class="max-w-2xl space-y-2">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
                     {{ $philTitle }}
                 </h2>
-                <p class="text-xs sm:text-sm text-gray-500">
+                <p class="text-xs sm:text-sm text-slate-500 leading-relaxed">
                     {{ __('Nilai-nilai fundamental yang kami pegang teguh dalam setiap pengerjaan layanan.') }}
                 </p>
             </div>
 
-            <!-- Calendar Cards Container with Deck Stack Animation -->
-            <div 
-                class="calendar-deck-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 pt-4 pb-2"
-                :class="{ 'is-spread': isSpread }"
-            >
-                @php
-                    $pillarsList = [
-                        ['num' => '01', 'sub' => __('Standar Mutu'), 'data' => $pillar1],
-                        ['num' => '02', 'sub' => __('Eksekusi Aman'), 'data' => $pillar2],
-                        ['num' => '03', 'sub' => __('Tim Ahli SOP'), 'data' => $pillar3],
-                        ['num' => '04', 'sub' => __('Hasil Bergaransi'), 'data' => $pillar4],
-                    ];
-                @endphp
+            @php
+                $pillarsList = [
+                    ['num' => '01', 'sub' => __('Standar Mutu'), 'data' => $pillar1],
+                    ['num' => '02', 'sub' => __('Eksekusi Aman'), 'data' => $pillar2],
+                    ['num' => '03', 'sub' => __('Tim Ahli SOP'), 'data' => $pillar3],
+                    ['num' => '04', 'sub' => __('Hasil Bergaransi'), 'data' => $pillar4],
+                ];
+            @endphp
 
-                @foreach($pillarsList as $idx => $p)
-                    <div 
-                        class="calendar-deck-card flex flex-col group cursor-pointer select-none active:scale-[0.98] transition-transform"
-                        @click="isSpread = !isSpread"
-                        title="{{ __('Klik untuk menumpuk / menyebarkan kartu') }}"
-                    >
-                        <!-- Clean Calendar Sheet -->
-                        <div class="bg-white rounded-2xl sm:rounded-3xl border border-gray-200/90 shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-xl transition-all duration-300 flex flex-col justify-between flex-1 overflow-hidden group-hover:border-[#ac0c0c]/40">
-                            
-                            <!-- Clean Crimson Header Bar -->
-                            <div class="bg-[#ac0c0c] text-white px-5 py-2.5 flex items-center justify-between">
-                                <span class="text-[11px] font-black uppercase tracking-widest">
-                                    {{ __('PILAR') }} {{ $p['num'] }}
-                                </span>
-                                <span class="text-[10px] text-red-200 font-semibold uppercase tracking-wider">
-                                    {{ $p['sub'] }}
-                                </span>
-                            </div>
-
-                            <!-- Clean Sheet Body -->
-                            <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-4">
-                                <div class="space-y-3">
-                                    <span class="text-3xl sm:text-4xl font-black text-[#ac0c0c] block leading-none">
-                                        {{ $p['num'] }}
-                                    </span>
-                                    <h3 class="text-base sm:text-lg font-bold text-gray-900 leading-snug group-hover:text-[#ac0c0c] transition-colors">
-                                        {{ $p['data']['title'] }}
-                                    </h3>
-                                    <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                                        {{ $p['data']['desc'] }}
-                                    </p>
-                                </div>
-
-                                <div class="pt-3 border-t border-gray-100 flex items-center justify-between text-[11px] text-gray-400">
-                                    <span class="font-medium text-gray-500">{{ __('SOP Terstandarisasi') }}</span>
-                                    <svg class="w-4 h-4 text-[#ac0c0c]" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
-                                </div>
-                            </div>
-                        </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                @foreach($pillarsList as $p)
+                    <div class="bg-white rounded-2xl border border-slate-200/80 border-t-2 border-t-[#ac0c0c] p-6 space-y-3 shadow-2xs hover:shadow-md transition-shadow">
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-[#ac0c0c] block">
+                            {{ $p['num'] }} · {{ $p['sub'] }}
+                        </span>
+                        <h3 class="text-base font-bold text-slate-900 leading-snug">
+                            {{ $p['data']['title'] }}
+                        </h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            {{ $p['data']['desc'] }}
+                        </p>
                     </div>
                 @endforeach
-            </div>
-        </div>
-
-        <style>
-            .calendar-deck-grid {
-                position: relative;
-            }
-
-            .calendar-deck-card {
-                transition: transform 700ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 400ms ease, opacity 400ms ease;
-                will-change: transform;
-            }
-
-            @media (min-width: 1024px) {
-                .calendar-deck-grid:not(.is-spread) .calendar-deck-card:nth-child(1) {
-                    transform: translateX(calc(150% + 2.25rem)) translateY(12px) rotate(-8deg) scale(0.95);
-                    z-index: 10;
-                }
-                .calendar-deck-grid:not(.is-spread) .calendar-deck-card:nth-child(2) {
-                    transform: translateX(calc(50% + 0.75rem)) translateY(6px) rotate(-3deg) scale(0.97);
-                    z-index: 20;
-                }
-                .calendar-deck-grid:not(.is-spread) .calendar-deck-card:nth-child(3) {
-                    transform: translateX(calc(-50% - 0.75rem)) translateY(2px) rotate(3deg) scale(0.99);
-                    z-index: 30;
-                }
-                .calendar-deck-grid:not(.is-spread) .calendar-deck-card:nth-child(4) {
-                    transform: translateX(calc(-150% - 2.25rem)) translateY(0px) rotate(7deg) scale(1.0);
-                    z-index: 40;
-                }
-
-                .calendar-deck-grid.is-spread .calendar-deck-card {
-                    transform: translateX(0) translateY(0) rotate(0deg) scale(1);
-                    z-index: 1;
-                }
-            }
-
-            @media (min-width: 640px) and (max-width: 1023px) {
-                .calendar-deck-grid:not(.is-spread) .calendar-deck-card:nth-child(1) {
-                    transform: translateX(calc(50% + 0.75rem)) translateY(10px) rotate(-5deg) scale(0.95);
-                    z-index: 10;
-                }
-                .calendar-deck-grid:not(.is-spread) .calendar-deck-card:nth-child(2) {
-                    transform: translateX(calc(-50% - 0.75rem)) translateY(6px) rotate(-2deg) scale(0.97);
-                    z-index: 20;
-                }
-                .calendar-deck-grid:not(.is-spread) .calendar-deck-card:nth-child(3) {
-                    transform: translateX(calc(50% + 0.75rem)) translateY(-100%) rotate(2deg) scale(0.99);
-                    z-index: 30;
-                }
-                .calendar-deck-grid:not(.is-spread) .calendar-deck-card:nth-child(4) {
-                    transform: translateX(calc(-50% - 0.75rem)) translateY(-100%) rotate(5deg) scale(1.0);
-                    z-index: 40;
-                }
-
-                .calendar-deck-grid.is-spread .calendar-deck-card {
-                    transform: translateX(0) translateY(0) rotate(0deg) scale(1);
-                    z-index: 1;
-                }
-            }
-
-            @media (max-width: 639px) {
-                .calendar-deck-grid:not(.is-spread) .calendar-deck-card:nth-child(1) {
-                    transform: translateY(16px) rotate(-4deg) scale(0.94);
-                    z-index: 10;
-                }
-                .calendar-deck-grid:not(.is-spread) .calendar-deck-card:nth-child(2) {
-                    transform: translateY(10px) rotate(-2deg) scale(0.96);
-                    z-index: 20;
-                }
-                .calendar-deck-grid:not(.is-spread) .calendar-deck-card:nth-child(3) {
-                    transform: translateY(5px) rotate(2deg) scale(0.98);
-                    z-index: 30;
-                }
-                .calendar-deck-grid:not(.is-spread) .calendar-deck-card:nth-child(4) {
-                    transform: translateY(0px) rotate(4deg) scale(1.0);
-                    z-index: 40;
-                }
-
-                .calendar-deck-grid.is-spread .calendar-deck-card {
-                    transform: translateY(0) rotate(0deg) scale(1);
-                    z-index: 1;
-                }
-            }
-        </style>
-    </section>
-
-    <!-- 4. KENAPA KLIEN MEMILIH KOOTA SERVICE (6 BENEFIT CARDS) -->
-    <section class="py-20 bg-white border-b border-gray-100">
-        <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
-            <div class="text-center max-w-3xl mx-auto space-y-3">
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0f172a] tracking-tight">
-                    {{ __('Kenapa Klien Memilih KOOTA SERVICE?') }}
-                </h2>
-                <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                    {{ $whyLead }}
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                @foreach($whyCards as $idx => $card)
-                    <div class="bg-slate-50 p-8 rounded-3xl border border-gray-200/80 shadow-2xs hover:shadow-md hover:border-[#ac0c0c]/30 transition-all space-y-3">
-                        <span class="text-2xl font-black text-[#ac0c0c] block tracking-tight">0{{ $idx + 1 }}</span>
-                        <h3 class="text-lg font-bold text-gray-900">{{ $card['title'] }}</h3>
-                        <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">{{ $card['desc'] }}</p>
-                    </div>
-                @endforeach
-            </div>
-        </div>
-    </section>
-
-    <!-- 5. NARRATIVE EXCELLENCE / CRAFTSMANSHIP -->
-    <section class="py-20 bg-slate-50 border-b border-gray-100">
-        <div class="max-w-[1000px] mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
-            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0f172a] tracking-tight leading-tight">
-                {{ $narrativeHeading }}
-            </h2>
-            <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
-                {{ $narrativeP1 }}
-            </p>
-            <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
-                {{ $narrativeP2 }}
-            </p>
-            <div class="p-6 sm:p-7 rounded-2xl bg-white border border-gray-200/90 shadow-2xs border-l-4 border-l-[#ac0c0c] text-left max-w-3xl mx-auto">
-                <p class="text-xs sm:text-sm font-semibold text-gray-800 leading-relaxed italic">
-                    "{{ $narrativeP3 }}"
-                </p>
             </div>
         </div>
     </section>
@@ -830,90 +650,138 @@
         </section>
     @endif
 
-    <!-- 9. TESTIMONIAL PELANGGAN (6 AUTHENTIC REVIEWS) -->
-    <section class="py-20 bg-slate-50 border-b border-gray-100">
-        <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-            <div class="text-center max-w-3xl mx-auto space-y-3">
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0f172a] tracking-tight">
-                    {{ __('Cerita Nyata Dari Klien Kami') }}
+    <!-- 9. ULASAN KLIEN & FORM INPUT ULASAN -->
+    @php
+        $combinedReviews = collect();
+        if (isset($dbTestimonials)) {
+            foreach ($dbTestimonials as $dbt) {
+                $combinedReviews->push([
+                    'name' => $dbt->client_name,
+                    'role' => $dbt->client_title ?: __($service->title),
+                    'loc' => $dbt->location ?: 'Surabaya',
+                    'rating' => $dbt->rating ?? 5,
+                    'text' => $dbt->content,
+                ]);
+            }
+        }
+        foreach ($testimonials as $t) {
+            if ($combinedReviews->count() >= 4) break;
+            $combinedReviews->push([
+                'name' => $t['name'],
+                'role' => $t['role'],
+                'loc' => $t['loc'],
+                'rating' => 5,
+                'text' => $t['text'],
+            ]);
+        }
+    @endphp
+    <section id="ulasan" class="py-16 sm:py-20 bg-slate-50/70 border-b border-slate-200/70 scroll-mt-20">
+        <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+            <div class="max-w-2xl space-y-2">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+                    {{ __('Ulasan Pelanggan') }}
                 </h2>
-                <p class="text-xs sm:text-sm text-gray-500">
-                    {{ __('Bukan hanya menyelesaikan pekerjaan, tapi juga menciptakan kenyamanan dan standar higienis yang bermakna.') }}
+                <p class="text-xs sm:text-sm text-slate-500">
+                    {{ __('Pengalaman nyata klien yang telah menggunakan layanan kami, serta ruang bagi Anda untuk membagikan ulasan.') }}
                 </p>
             </div>
 
-            <!-- Testimonial Cards Grid with SVG Star Ratings -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                @foreach($testimonials as $testi)
-                    <div class="bg-white p-7 rounded-3xl border border-gray-200/80 shadow-2xs hover:shadow-lg hover:border-[#ac0c0c]/20 transition-all flex flex-col justify-between space-y-5">
-                        <div class="space-y-3">
-                            <!-- 5-Star Clean SVG Rating -->
-                            <div class="flex items-center gap-1 text-amber-400">
-                                @for($i = 1; $i <= 5; $i++)
-                                    <svg class="w-4 h-4 fill-amber-400 text-amber-400" viewBox="0 0 20 20" fill="currentColor">
-                                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-                                    </svg>
-                                @endfor
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Left: Clean Editorial Review Cards -->
+                <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    @foreach($combinedReviews as $rev)
+                        <article class="bg-white rounded-2xl border border-slate-200/80 p-6 flex flex-col justify-between space-y-4 shadow-2xs">
+                            <div class="space-y-3">
+                                <div class="flex items-center justify-between">
+                                    <span class="text-xs font-bold text-amber-500 tracking-wide">
+                                        @for($i = 1; $i <= 5; $i++)
+                                            {{ $i <= ($rev['rating'] ?? 5) ? '★' : '☆' }}
+                                        @endfor
+                                    </span>
+                                    <span class="text-[11px] font-medium text-slate-400">{{ $rev['loc'] }}</span>
+                                </div>
+                                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                                    "{{ $rev['text'] }}"
+                                </p>
                             </div>
+                            <div class="pt-3 border-t border-slate-100">
+                                <h4 class="text-xs font-bold text-slate-900">{{ $rev['name'] }}</h4>
+                                <p class="text-[11px] text-slate-500">{{ $rev['role'] }}</p>
+                            </div>
+                        </article>
+                    @endforeach
+                </div>
 
-                            <p class="text-xs sm:text-sm text-gray-700 leading-relaxed italic">
-                                "{{ $testi['text'] }}"
-                            </p>
-                        </div>
-
-                        <div class="flex items-center gap-3 pt-3 border-t border-gray-100">
-                            <div class="w-10 h-10 rounded-full bg-red-50 text-[#ac0c0c] font-black text-xs flex items-center justify-center shrink-0 border border-red-100">
-                                {{ $testi['initials'] }}
-                            </div>
-                            <div>
-                                <h4 class="text-xs font-bold text-gray-900 leading-tight">{{ $testi['name'] }}</h4>
-                                <p class="text-[11px] text-gray-500 font-medium">{{ $testi['role'] }} • <span class="text-gray-400">{{ $testi['loc'] }}</span></p>
-                            </div>
-                        </div>
+                <!-- Right: Form Input Ulasan -->
+                <div class="lg:col-span-5 bg-white rounded-2xl border border-slate-200/90 p-6 sm:p-7 shadow-xs space-y-5">
+                    <div class="space-y-1">
+                        <h3 class="text-lg font-bold text-slate-900">{{ __('Tulis Ulasan Anda') }}</h3>
+                        <p class="text-xs text-slate-500">{{ __('Sudah pernah memakai layanan kami? Bagikan pengalaman Anda di sini.') }}</p>
                     </div>
-                @endforeach
-            </div>
-        </div>
-    </section>
 
-    <!-- 10. PROSES TERTATA UNTUK HASIL SEMPURNA (3 TAHAPAN) -->
-    <section class="py-20 bg-white border-b border-gray-100">
-        <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-            <div class="text-center max-w-3xl mx-auto space-y-3">
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0f172a] tracking-tight">
-                    {{ __('Proses Tertata Untuk Hasil Sempurna') }}
-                </h2>
-                <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                    {{ __('Setiap tahapan dirancang untuk menjamin kesempurnaan dan kepuasan pelanggan secara transparan.') }}
-                </p>
-            </div>
+                    @if(session('review_success'))
+                        <div class="p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-semibold">
+                            {{ session('review_success') }}
+                        </div>
+                    @endif
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Step 1 -->
-                <div class="bg-slate-50 p-8 rounded-3xl border border-gray-200/80 shadow-2xs hover:shadow-md hover:border-[#ac0c0c]/30 transition-all space-y-3 relative group">
-                    <span class="text-3xl font-black text-[#ac0c0c] block tracking-tight">01</span>
-                    <h3 class="text-lg font-bold text-gray-900 group-hover:text-[#ac0c0c] transition-colors">{{ __('Konsultasi & Penjadwalan Cepat') }}</h3>
-                    <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                        {{ __('Diskusikan kebutuhan spesifik Anda bersama Customer Care kami via WhatsApp. Kami berikan estimasi transparan dan jadwalkan kunjungan tepat waktu.') }}
-                    </p>
-                </div>
+                    @if($errors->any())
+                        <div class="p-3.5 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs space-y-1">
+                            @foreach($errors->all() as $err)
+                                <p>{{ $err }}</p>
+                            @endforeach
+                        </div>
+                    @endif
 
-                <!-- Step 2 -->
-                <div class="bg-slate-50 p-8 rounded-3xl border border-gray-200/80 shadow-2xs hover:shadow-md hover:border-[#ac0c0c]/30 transition-all space-y-3 relative group">
-                    <span class="text-3xl font-black text-[#ac0c0c] block tracking-tight">02</span>
-                    <h3 class="text-lg font-bold text-gray-900 group-hover:text-[#ac0c0c] transition-colors">{{ __('Eksekusi Profesional Berstandar SOP') }}</h3>
-                    <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                        {{ __('Tenaga kerja ahli pilihan kami hadir on-site dengan peralatan lengkap dan material terstandar, bekerja disiplin mengikuti SOP ketat.') }}
-                    </p>
-                </div>
+                    <form action="{{ route('reviews.store') }}" method="POST" class="space-y-4" x-data="{ rating: {{ old('rating', 5) }} }">
+                        @csrf
+                        <input type="hidden" name="service_id" value="{{ $service->id }}">
+                        <input type="hidden" name="rating" :value="rating">
 
-                <!-- Step 3 -->
-                <div class="bg-slate-50 p-8 rounded-3xl border border-gray-200/80 shadow-2xs hover:shadow-md hover:border-[#ac0c0c]/30 transition-all space-y-3 relative group">
-                    <span class="text-3xl font-black text-[#ac0c0c] block tracking-tight">03</span>
-                    <h3 class="text-lg font-bold text-gray-900 group-hover:text-[#ac0c0c] transition-colors">{{ __('Quality Control & Aktivasi Garansi') }}</h3>
-                    <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
-                        {{ __('Pemeriksaan hasil akhir bersama klien untuk memastikan kepuasan menyeluruh. Jika ada yang belum sesuai, kami perbaiki tuntas bergaransi.') }}
-                    </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                            <div class="space-y-1">
+                                <label class="block text-xs font-semibold text-slate-700">{{ __('Nama Lengkap') }} <span class="text-red-500">*</span></label>
+                                <input type="text" name="client_name" value="{{ old('client_name') }}" required placeholder="Contoh: Budi Santoso" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs text-slate-900 focus:border-[#ac0c0c] focus:ring-2 focus:ring-[#ac0c0c]/10 outline-none">
+                            </div>
+
+                            <div class="space-y-1">
+                                <label class="block text-xs font-semibold text-slate-700">{{ __('Kota') }} <span class="text-red-500">*</span></label>
+                                <select name="location" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs text-slate-900 bg-white focus:border-[#ac0c0c] focus:ring-2 focus:ring-[#ac0c0c]/10 outline-none">
+                                    <option value="Surabaya" {{ old('location') === 'Surabaya' ? 'selected' : '' }}>Surabaya</option>
+                                    <option value="Sidoarjo" {{ old('location') === 'Sidoarjo' ? 'selected' : '' }}>Sidoarjo</option>
+                                    <option value="Gresik" {{ old('location') === 'Gresik' ? 'selected' : '' }}>Gresik</option>
+                                    <option value="Bali" {{ old('location') === 'Bali' ? 'selected' : '' }}>Bali</option>
+                                    <option value="Jakarta" {{ old('location') === 'Jakarta' ? 'selected' : '' }}>Jakarta</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 items-center">
+                            <div class="space-y-1">
+                                <label class="block text-xs font-semibold text-slate-700">{{ __('Pekerjaan / Layanan') }}</label>
+                                <input type="text" name="client_title" value="{{ old('client_title') }}" placeholder="Contoh: Deep Cleaning Rumah" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs text-slate-900 focus:border-[#ac0c0c] focus:ring-2 focus:ring-[#ac0c0c]/10 outline-none">
+                            </div>
+
+                            <div class="space-y-1">
+                                <label class="block text-xs font-semibold text-slate-700">{{ __('Penilaian') }}</label>
+                                <div class="flex items-center gap-1.5 py-1.5">
+                                    <template x-for="star in 5" :key="star">
+                                        <button type="button" @click="rating = star" class="text-xl leading-none cursor-pointer transition-transform hover:scale-110" :class="star <= rating ? 'text-amber-400' : 'text-slate-300'" x-text="'★'"></button>
+                                    </template>
+                                    <span class="text-xs font-semibold text-slate-600 ml-1" x-text="rating + '/5'"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="space-y-1">
+                            <label class="block text-xs font-semibold text-slate-700">{{ __('Ulasan Anda') }} <span class="text-red-500">*</span></label>
+                            <textarea name="content" rows="3" required minlength="10" placeholder="Ceritakan hasil pengerjaan dan pelayanan tim kami..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs text-slate-900 focus:border-[#ac0c0c] focus:ring-2 focus:ring-[#ac0c0c]/10 outline-none resize-none">{{ old('content') }}</textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-3 rounded-xl bg-[#ac0c0c] hover:bg-[#8f0a0a] text-white font-bold text-xs sm:text-sm transition-colors shadow-xs cursor-pointer">
+                            {{ __('Kirim Ulasan') }}
+                        </button>
+                    </form>
                 </div>
             </div>
         </div>

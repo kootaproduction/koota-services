@@ -33,6 +33,7 @@ Route::get('/locale/{lang}', function ($lang) {
 Route::get('/', [HomeController::class, 'index'])->name('home');
 Route::get('/layanan', [ServiceController::class, 'index'])->name('services.index');
 Route::get('/layanan/{slug}', [ServiceController::class, 'show'])->name('services.show');
+Route::post('/ulasan', [ServiceController::class, 'storeReview'])->name('reviews.store');
 Route::get('/konsultasi', [ConsultationController::class, 'index'])->name('consultation.index');
 Route::post('/konsultasi', [ConsultationController::class, 'store'])->name('consultation.store');
 Route::get('/blog', [BlogController::class, 'index'])->name('blog.index');
