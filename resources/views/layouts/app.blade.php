@@ -77,13 +77,6 @@
                                 <p class="text-xs text-[#6F6A63] leading-relaxed">{{ __('Pengangkutan rutin terjadwal, sampah komersial/kafe, dan evakuasi puing bangunan.') }}</p>
                             </a>
                         </div>
-
-                        <!-- Bottom Link -->
-                        <div class="mt-6 pt-5 border-t border-[#E8E2D9]">
-                            <a href="{{ route('services.index') }}" class="inline-flex items-center gap-1.5 text-xs font-bold text-[#ac0c0c] hover:underline">
-                                <span>{{ __('Lihat Semua Layanan') }}</span>
-                            </a>
-                        </div>
                     </div>
                 </div>
 
@@ -209,9 +202,9 @@
                     <!-- Layanan Accordion Header & Items (Image 1) -->
                     <div class="border-b border-[#E8E2D9] pb-4">
                         <div class="flex items-center justify-between py-2 text-base font-bold text-[#ac0c0c]">
-                            <a href="{{ route('services.index') }}" @click="sideDrawer = false" class="hover:underline">
+                            <button type="button" @click="openLayananMenu = !openLayananMenu" class="text-left hover:underline focus:outline-none">
                                 {{ __('Layanan') }}
-                            </a>
+                            </button>
                             <button type="button" @click="openLayananMenu = !openLayananMenu" class="p-1 text-[#ac0c0c] focus:outline-none">
                                 <svg class="w-4 h-4 transition-transform duration-200" :class="{ 'rotate-180': !openLayananMenu }" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 15l7-7 7 7"/>

@@ -186,11 +186,6 @@
                         </div>
                     </div>
 
-                    <div class="pt-2 flex flex-wrap gap-3">
-                        <a href="{{ route('services.index') }}" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#ac0c0c] hover:bg-[#8f0a0a] text-white text-xs font-bold transition-colors">
-                            <span>{{ __('Lihat Layanan Kami') }}</span>
-                        </a>
-                    </div>
                 </div>
 
                 <div class="lg:col-span-7 min-w-0">

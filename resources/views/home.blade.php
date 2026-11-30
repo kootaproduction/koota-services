@@ -16,11 +16,6 @@
                     <p class="text-base sm:text-lg text-[#6F6A63] leading-relaxed max-w-xl">
                         {{ __('Solusi terintegrasi perawatan rumah dan fasilitas properti Anda. Dari pembersihan rumah profesional, perbaikan & renovasi terpercaya, hingga pengelolaan dan pengangkutan sampah terjadwal.') }}
                     </p>
-                    <div class="pt-2 flex flex-wrap gap-4 items-center">
-                        <a href="{{ route('services.index') }}" class="px-7 py-3.5 rounded-xl bg-[#ac0c0c] hover:bg-[#8f0a0a] text-white font-bold text-sm sm:text-base transition-colors shadow-sm">
-                            {{ __('Lihat Layanan') }}
-                        </a>
-                    </div>
                 </div>
 
                 <!-- Right Column: Hero Image with Floating Badge (Indonesian Facility / Architecture) -->
