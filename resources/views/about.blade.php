@@ -6,17 +6,17 @@
     <!-- 1. Hero Section (Clean Light Editorial) -->
     <section class="relative bg-white border-b border-[#E8E2D9] overflow-hidden">
         <div class="relative isolate min-h-[280px] sm:min-h-[340px] w-full flex items-center justify-center" aria-labelledby="about-hero-title">
-            <video class="absolute inset-0 h-full w-full object-cover opacity-35" autoplay muted loop playsinline aria-hidden="true" tabindex="-1">
+            <video class="absolute inset-0 h-full w-full object-cover" autoplay muted loop playsinline aria-hidden="true" tabindex="-1">
                 <source src="{{ asset('images/koota.mp4') }}" type="video/mp4">
             </video>
 
-            <div class="absolute inset-0 bg-white/88"></div>
+            <div class="absolute inset-0 bg-white/55"></div>
 
             <div class="relative z-10 max-w-[1000px] mx-auto px-5 py-16 sm:py-20 text-center space-y-4">
-                <h1 id="about-hero-title" class="text-3xl sm:text-5xl font-extrabold tracking-tight text-[#292929] leading-[1.15]">
+                <h1 id="about-hero-title" class="text-3xl sm:text-5xl font-extrabold tracking-tight text-[#292929] leading-[1.15] drop-shadow-[0_1px_2px_rgba(255,255,255,0.9)]">
                     {{ __('Tentang') }} <span class="text-[#ac0c0c]">KOOTA Services</span>
                 </h1>
-                <p class="mx-auto max-w-2xl text-sm sm:text-base text-[#6F6A63] leading-relaxed">
+                <p class="mx-auto max-w-2xl text-sm sm:text-base font-medium text-[#3F3B36] leading-relaxed drop-shadow-[0_1px_2px_rgba(255,255,255,0.9)]">
                     {{ __('Mitra terpercaya untuk layanan fasilitas komersial, industri, dan perumahan di Surabaya, Sidoarjo, Gresik, Bali, dan Jakarta. Kami mendedikasikan diri untuk menciptakan lingkungan yang bersih, aman, dan berkelanjutan.') }}
                 </p>
             </div>
