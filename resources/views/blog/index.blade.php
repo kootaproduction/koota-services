@@ -4,7 +4,7 @@
 
 @section('content')
     <!-- 1. Urutan Pertama: Slider Artikel Hits & Terbaru (Desain Sama Persis dengan Konten Kedua, Ukuran Lebih Besar, Hover Animation) -->
-    <section class="py-12 sm:py-16 bg-white overflow-hidden border-b border-[#EFE9DF] relative"
+    <section class="py-12 sm:py-16 bg-[#FAF9F6] overflow-hidden border-b border-[#E8E2D9] relative"
              x-data="{
                 isDown: false,
                 startX: 0,
@@ -35,10 +35,10 @@
         
         <!-- Header Rata Tengah (Tanpa Badge) -->
         <div class="max-w-3xl mx-auto px-4 sm:px-6 text-center mb-8 sm:mb-12 space-y-3">
-            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#0f172a] leading-tight">
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#292929] leading-tight">
                 {{ __('Blog yang Lagi Hits & Terbaru') }}
             </h1>
-            <p class="text-xs sm:text-sm md:text-base text-gray-600 max-w-xl mx-auto leading-relaxed">
+            <p class="text-xs sm:text-sm md:text-base text-[#6F6A63] max-w-xl mx-auto leading-relaxed">
                 {{ __('Kumpulan artikel pilihan seputar kebersihan, perbaikan hunian, dan tata kelola fasilitas yang paling banyak dibaca.') }}
             </p>
         </div>
@@ -132,26 +132,26 @@
             <!-- Section Header (Rata Tengah, Tanpa Label Merah Kecil) & Filter Tabs -->
             <div class="space-y-6">
                 <div class="text-center max-w-2xl mx-auto space-y-2">
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0f172a] tracking-tight">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-[#292929] tracking-tight">
                         {{ __('Eksplorasi Artikel & Panduan') }}
                     </h2>
-                    <p class="text-xs sm:text-sm text-gray-600">
+                    <p class="text-xs sm:text-sm text-[#6F6A63]">
                         {{ __('Arahkan kursor pada kartu artikel untuk melihat cuplikan ringkas dan membaca selengkapnya.') }}
                     </p>
                 </div>
 
                 <!-- Category Filter Tabs -->
                 <div class="flex flex-wrap justify-center gap-2.5 pt-2">
-                    <button @click="currentFilter = 'All'" :class="currentFilter === 'All' || currentFilter === 'Semua' ? 'bg-[#ac0c0c] text-white shadow-md' : 'bg-white text-gray-700 border border-[#E5DAC7] hover:bg-[#F3EBDD]'" class="px-6 py-2.5 rounded-full text-xs font-bold transition-all">
+                    <button @click="currentFilter = 'All'" :class="currentFilter === 'All' || currentFilter === 'Semua' ? 'bg-[#ac0c0c] text-white shadow-md' : 'bg-white text-[#292929] border border-[#E8E2D9] hover:bg-[#EFEBE3]'" class="px-6 py-2.5 rounded-full text-xs font-bold transition-all">
                         {{ __('Semua Kategori') }}
                     </button>
-                    <button @click="currentFilter = 'Pembersihan Rumah'" :class="currentFilter === 'Pembersihan Rumah' || currentFilter === 'Home Cleaning' || currentFilter === 'Cleaning Service' ? 'bg-[#ac0c0c] text-white shadow-md' : 'bg-white text-gray-700 border border-[#E5DAC7] hover:bg-[#F3EBDD]'" class="px-6 py-2.5 rounded-full text-xs font-bold transition-all">
+                    <button @click="currentFilter = 'Pembersihan Rumah'" :class="currentFilter === 'Pembersihan Rumah' || currentFilter === 'Home Cleaning' || currentFilter === 'Cleaning Service' ? 'bg-[#ac0c0c] text-white shadow-md' : 'bg-white text-[#292929] border border-[#E8E2D9] hover:bg-[#EFEBE3]'" class="px-6 py-2.5 rounded-full text-xs font-bold transition-all">
                         {{ __('Pembersihan Rumah') }}
                     </button>
-                    <button @click="currentFilter = 'Perbaikan Rumah'" :class="currentFilter === 'Perbaikan Rumah' || currentFilter === 'Jasa Tukang & Renovasi' ? 'bg-[#ac0c0c] text-white shadow-md' : 'bg-white text-gray-700 border border-[#E5DAC7] hover:bg-[#F3EBDD]'" class="px-6 py-2.5 rounded-full text-xs font-bold transition-all">
+                    <button @click="currentFilter = 'Perbaikan Rumah'" :class="currentFilter === 'Perbaikan Rumah' || currentFilter === 'Jasa Tukang & Renovasi' ? 'bg-[#ac0c0c] text-white shadow-md' : 'bg-white text-[#292929] border border-[#E8E2D9] hover:bg-[#EFEBE3]'" class="px-6 py-2.5 rounded-full text-xs font-bold transition-all">
                         {{ __('Perbaikan Rumah') }}
                     </button>
-                    <button @click="currentFilter = 'Pengangkutan Sampah'" :class="currentFilter === 'Pengangkutan Sampah' ? 'bg-[#ac0c0c] text-white shadow-md' : 'bg-white text-gray-700 border border-[#E5DAC7] hover:bg-[#F3EBDD]'" class="px-6 py-2.5 rounded-full text-xs font-bold transition-all">
+                    <button @click="currentFilter = 'Pengangkutan Sampah'" :class="currentFilter === 'Pengangkutan Sampah' ? 'bg-[#ac0c0c] text-white shadow-md' : 'bg-white text-[#292929] border border-[#E8E2D9] hover:bg-[#EFEBE3]'" class="px-6 py-2.5 rounded-full text-xs font-bold transition-all">
                         {{ __('Pengangkutan Sampah') }}
                     </button>
                 </div>
@@ -222,9 +222,9 @@
                         <a href="{{ route('blog.show', $post->slug) }}" class="absolute inset-0 z-30 focus:outline-none focus:ring-2 focus:ring-[#ac0c0c] rounded-3xl" aria-label="{{ __($post->title) }}"></a>
                     </div>
                 @empty
-                    <div class="col-span-full py-16 text-center bg-[#F3EBDD] rounded-3xl border border-dashed border-[#E5DAC7] space-y-3">
-                        <p class="text-sm font-bold text-gray-700">{{ __('Artikel Belum Tersedia') }}</p>
-                        <p class="text-xs text-gray-500 max-w-md mx-auto">{{ __('Konten artikel dan tips bermanfaat seputar fasilitas akan segera diperbarui.') }}</p>
+                    <div class="col-span-full py-16 text-center bg-[#FFFEFC] rounded-3xl border border-dashed border-[#E8E2D9] space-y-3">
+                        <p class="text-sm font-bold text-[#292929]">{{ __('Artikel Belum Tersedia') }}</p>
+                        <p class="text-xs text-[#6F6A63] max-w-md mx-auto">{{ __('Konten artikel dan tips bermanfaat seputar fasilitas akan segera diperbarui.') }}</p>
                     </div>
                 @endforelse
             </div>

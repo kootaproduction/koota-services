@@ -4,16 +4,16 @@
 
 @section('content')
     <!-- Hero Section -->
-    <section class="relative bg-white py-16 md:py-24 overflow-hidden border-b border-[#EFE9DF]">
+    <section class="relative bg-[#FAF9F6] py-16 md:py-24 overflow-hidden border-b border-[#E8E2D9]">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 <!-- Left Column -->
                 <div class="lg:col-span-6 space-y-6">
-                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#0f172a] tracking-tight leading-[1.1]">
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#292929] tracking-tight leading-[1.1]">
                         {{ __('Kita Wujudkan') }} <br>
                         <span class="text-[#ac0c0c]">{{ __('Kota Bersih') }}</span>
                     </h1>
-                    <p class="text-base sm:text-lg text-gray-600 leading-relaxed max-w-xl">
+                    <p class="text-base sm:text-lg text-[#6F6A63] leading-relaxed max-w-xl">
                         {{ __('Solusi terintegrasi perawatan rumah dan fasilitas properti Anda. Dari pembersihan rumah profesional, perbaikan & renovasi terpercaya, hingga pengelolaan dan pengangkutan sampah terjadwal.') }}
                     </p>
                     <div class="pt-2 flex flex-wrap gap-4 items-center">
@@ -50,13 +50,13 @@
     </section>
 
     <!-- Section 2: Layanan Utama Kami (3 Services Only) -->
-    <section id="layanan-utama" class="py-20 bg-white border-b border-[#EFE9DF]">
+    <section id="layanan-utama" class="py-20 bg-[#F4F1EA] border-b border-[#E8E2D9]">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
             <div class="text-center max-w-3xl mx-auto space-y-3">
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0f172a] tracking-tight">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-[#292929] tracking-tight">
                     {{ __('Layanan Utama Kami') }}
                 </h2>
-                <p class="text-sm sm:text-base text-gray-600">
+                <p class="text-sm sm:text-base text-[#6F6A63]">
                     {{ __('Solusi terpadu dan terpercaya untuk kebersihan hunian, perbaikan rumah, serta pengelolaan sampah yang higienis.') }}
                 </p>
             </div>
@@ -94,7 +94,7 @@
 
                                     <div class="service-card-anim-item service-card-anim-item-delay mt-4 pt-3.5 border-t border-white/20 flex items-center justify-between">
                                         <!-- Primary Detail Button -->
-                                        <span class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white text-[#ac0c0c] hover:bg-[#EDE5D8] font-bold text-xs sm:text-sm shadow-md transition-all">
+                                        <span class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white text-[#ac0c0c] hover:bg-[#EFEBE3] font-bold text-xs sm:text-sm shadow-md transition-all">
                                             <span>{{ __('Pelajari Layanan') }}</span>
                                             <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
@@ -114,16 +114,16 @@
     </section>
 
     <!-- Section 3: Bagian Why Us (Official 4 Points from User) -->
-    <section class="py-20 bg-white border-b border-[#EFE9DF]">
+    <section class="py-20 bg-[#FAF9F6] border-b border-[#E8E2D9]">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 <!-- Left: Local Indonesian Team Photo -->
                 <div class="lg:col-span-5">
-                    <div class="rounded-3xl overflow-hidden shadow-xl border border-[#EFE9DF] bg-[#F3EBDD] relative">
+                    <div class="rounded-3xl overflow-hidden shadow-xl border border-[#E8E2D9] bg-[#FFFEFC] relative">
                         <img src="/images/tim.png" alt="Tim Profesional Lokal KOOTA SERVICE" class="w-full h-[450px] object-cover">
-                        <div class="absolute bottom-4 left-4 right-4 bg-[#F3EBDD]/95 backdrop-blur-md p-4 rounded-2xl border border-[#EFE9DF] shadow-lg">
+                        <div class="absolute bottom-4 left-4 right-4 bg-[#FFFEFC]/95 backdrop-blur-md p-4 rounded-2xl border border-[#E8E2D9] shadow-lg">
                             <p class="text-xs font-bold text-[#ac0c0c] uppercase tracking-wider">{{ __('Kualitas Terjamin') }}</p>
-                            <p class="text-sm font-extrabold text-gray-900">{{ __('SDM Profesional & Berpengalaman') }}</p>
+                            <p class="text-sm font-extrabold text-[#292929]">{{ __('SDM Profesional & Berpengalaman') }}</p>
                         </div>
                     </div>
                 </div>
@@ -131,7 +131,7 @@
                 <!-- Right: Official 4 Poin Why Us -->
                 <div class="lg:col-span-7 space-y-6">
                     <div>
-                        <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0f172a] tracking-tight leading-snug">
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-[#292929] tracking-tight leading-snug">
                             {{ __('Standar Terbaik untuk Perawatan Rumah Anda') }}
                         </h2>
                     </div>
@@ -139,60 +139,60 @@
                     <!-- 4 Points Cards -->
                     <div class="space-y-4">
                         <!-- Point 1 -->
-                        <div class="relative overflow-hidden bg-[#F3EBDD] rounded-2xl border border-[#EFE9DF] shadow-2xs">
+                        <div class="relative overflow-hidden bg-[#FFFEFC] rounded-2xl border border-[#E8E2D9] shadow-[0_2px_10px_rgba(41,41,41,0.04)]">
                             <div class="absolute top-0 right-0 w-14 h-12 sm:w-16 sm:h-14 bg-[#ac0c0c] text-white rounded-bl-2xl flex items-center justify-center font-extrabold text-sm">
                                 01
                             </div>
                             <div class="p-5 pr-20 space-y-1">
-                                <h3 class="text-sm sm:text-base font-bold text-gray-900">
+                                <h3 class="text-sm sm:text-base font-bold text-[#292929]">
                                     {{ __('Didukung SDM Ahli & Berpengalaman') }}
                                 </h3>
-                                <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                                <p class="text-xs sm:text-sm text-[#6F6A63] leading-relaxed">
                                     {{ __('Kami hanya mengirimkan tenaga kerja pilihan yang telah memiliki jam terbang tinggi di bidangnya, memastikan setiap sudut rumah Anda ditangani oleh tangan-tangan profesional yang terampil.') }}
                                 </p>
                             </div>
                         </div>
 
                         <!-- Point 2 -->
-                        <div class="relative overflow-hidden bg-[#F3EBDD] rounded-2xl border border-[#EFE9DF] shadow-2xs">
+                        <div class="relative overflow-hidden bg-[#FFFEFC] rounded-2xl border border-[#E8E2D9] shadow-[0_2px_10px_rgba(41,41,41,0.04)]">
                             <div class="absolute top-0 right-0 w-14 h-12 sm:w-16 sm:h-14 bg-[#ac0c0c] text-white rounded-bl-2xl flex items-center justify-center font-extrabold text-sm">
                                 02
                             </div>
                             <div class="p-5 pr-20 space-y-1">
-                                <h3 class="text-sm sm:text-base font-bold text-gray-900">
+                                <h3 class="text-sm sm:text-base font-bold text-[#292929]">
                                     {{ __('Jaminan Kualitas Hasil Kerja (Garansi)') }}
                                 </h3>
-                                <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                                <p class="text-xs sm:text-sm text-[#6F6A63] leading-relaxed">
                                     {{ __('Kenyamanan Anda adalah prioritas utama. Kami memberikan garansi penuh atas setiap layanan—jika hasil pekerjaan belum sesuai standar, kami siap memperbaikinya untuk Anda.') }}
                                 </p>
                             </div>
                         </div>
 
                         <!-- Point 3 -->
-                        <div class="relative overflow-hidden bg-[#F3EBDD] rounded-2xl border border-[#EFE9DF] shadow-2xs">
+                        <div class="relative overflow-hidden bg-[#FFFEFC] rounded-2xl border border-[#E8E2D9] shadow-[0_2px_10px_rgba(41,41,41,0.04)]">
                             <div class="absolute top-0 right-0 w-14 h-12 sm:w-16 sm:h-14 bg-[#ac0c0c] text-white rounded-bl-2xl flex items-center justify-center font-extrabold text-sm">
                                 03
                             </div>
                             <div class="p-5 pr-20 space-y-1">
-                                <h3 class="text-sm sm:text-base font-bold text-gray-900">
+                                <h3 class="text-sm sm:text-base font-bold text-[#292929]">
                                     {{ __('Dukungan Layanan Pelanggan 24/7') }}
                                 </h3>
-                                <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                                <p class="text-xs sm:text-sm text-[#6F6A63] leading-relaxed">
                                     {{ __('Tim Customer Service kami aktif dan siap sedia setiap saat untuk membantu kebutuhan mendesak Anda, lengkap dengan layanan purnajual (after-sales) yang responsif.') }}
                                 </p>
                             </div>
                         </div>
 
                         <!-- Point 4 -->
-                        <div class="relative overflow-hidden bg-[#F3EBDD] rounded-2xl border border-[#EFE9DF] shadow-2xs">
+                        <div class="relative overflow-hidden bg-[#FFFEFC] rounded-2xl border border-[#E8E2D9] shadow-[0_2px_10px_rgba(41,41,41,0.04)]">
                             <div class="absolute top-0 right-0 w-14 h-12 sm:w-16 sm:h-14 bg-[#ac0c0c] text-white rounded-bl-2xl flex items-center justify-center font-extrabold text-sm">
                                 04
                             </div>
                             <div class="p-5 pr-20 space-y-1">
-                                <h3 class="text-sm sm:text-base font-bold text-gray-900">
+                                <h3 class="text-sm sm:text-base font-bold text-[#292929]">
                                     {{ __('Solusi Perawatan Rumah Terintegrasi') }}
                                 </h3>
-                                <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                                <p class="text-xs sm:text-sm text-[#6F6A63] leading-relaxed">
                                     {{ __('Mulai dari pembersihan total, perawatan AC, perbaikan listrik/air, hingga jasa tukang harian—semua kebutuhan perawatan properti Anda tersedia dalam satu layanan praktis.') }}
                                 </p>
                             </div>
@@ -205,14 +205,14 @@
 
     <!-- Section: Transformasi Before & After -->
     @if(isset($transformations) && $transformations->isNotEmpty())
-        <section class="py-20 bg-white border-b border-[#EFE9DF]">
+        <section class="py-20 bg-white border-b border-[#E8E2D9]">
             <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
                 <!-- Section Header -->
                 <div class="text-center max-w-3xl mx-auto space-y-3">
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0f172a] tracking-tight">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-[#292929] tracking-tight">
                         {{ __('Transformasi Before & After') }}
                     </h2>
-                    <p class="text-xs sm:text-sm text-gray-600 leading-relaxed max-w-xl mx-auto">
+                    <p class="text-xs sm:text-sm text-[#6F6A63] leading-relaxed max-w-xl mx-auto">
                         {{ __('Bukti komitmen kualitas kami dalam merawat kebersihan tandon, mengatasi kebocoran bangunan, hingga evakuasi puing properti Anda.') }}
                     </p>
                 </div>
@@ -220,7 +220,7 @@
                 <!-- Grid Cards -->
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                     @foreach($transformations as $item)
-                        <div class="bg-[#F3EBDD] rounded-3xl border border-[#E5DAC7] overflow-hidden shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+                        <div class="bg-[#FFFEFC] rounded-3xl border border-[#E8E2D9] overflow-hidden shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
                             <!-- Before & After Comparison Frame -->
                             <div class="grid grid-cols-2 h-56 sm:h-64 relative bg-gray-900 overflow-hidden">
                                 <div class="relative group">
@@ -244,26 +244,26 @@
                                         {{ $item->category }}
                                     </span>
                                     @if($item->location)
-                                        <span class="text-xs font-medium text-gray-500">
+                                        <span class="text-xs font-medium text-[#6F6A63]">
                                             {{ $item->location }}
                                         </span>
                                     @endif
                                 </div>
 
-                                <h3 class="text-lg font-bold text-gray-900 leading-snug">
+                                <h3 class="text-lg font-bold text-[#292929] leading-snug">
                                     {{ __($item->title) }}
                                 </h3>
 
                                 @if($item->description)
-                                    <p class="text-xs sm:text-sm text-gray-600 leading-relaxed line-clamp-2">
+                                    <p class="text-xs sm:text-sm text-[#6F6A63] leading-relaxed line-clamp-2">
                                         {{ __($item->description) }}
                                     </p>
                                 @endif
 
                                 @if($item->duration)
-                                    <div class="pt-2 border-t border-[#E5DAC7]/60 flex items-center justify-between text-xs text-gray-500">
+                                    <div class="pt-2 border-t border-[#E8E2D9] flex items-center justify-between text-xs text-[#6F6A63]">
                                         <span>{{ __('Estimasi Waktu') }}</span>
-                                        <span class="font-bold text-gray-900">{{ __($item->duration) }}</span>
+                                        <span class="font-bold text-[#292929]">{{ __($item->duration) }}</span>
                                     </div>
                                 @endif
                             </div>
@@ -276,14 +276,14 @@
 
     <!-- Section: Ulasan & Testimonial Pelanggan -->
     @if(isset($testimonials) && $testimonials->isNotEmpty())
-        <section class="py-20 bg-white border-b border-[#EFE9DF]">
+        <section class="py-20 bg-[#FAF9F6] border-b border-[#E8E2D9]">
             <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
                 <!-- Section Header -->
                 <div class="text-center max-w-3xl mx-auto space-y-3">
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0f172a] tracking-tight">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-[#292929] tracking-tight">
                         {{ __('Apa Kata Mereka Tentang KOOTA?') }}
                     </h2>
-                    <p class="text-xs sm:text-sm text-gray-600 leading-relaxed max-w-xl mx-auto">
+                    <p class="text-xs sm:text-sm text-[#6F6A63] leading-relaxed max-w-xl mx-auto">
                         {{ __('Kepercayaan pelanggan residensial, pemilik kafe, dan pengelola gedung adalah pencapaian terbaik kami.') }}
                     </p>
                 </div>
@@ -291,7 +291,7 @@
                 <!-- Grid Testimonials -->
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                     @foreach($testimonials as $testi)
-                        <div class="bg-[#F3EBDD] rounded-3xl p-6 border border-[#E5DAC7] shadow-2xs hover:shadow-lg transition-all duration-300 flex flex-col justify-between space-y-4">
+                        <div class="bg-[#FFFEFC] rounded-3xl p-6 border border-[#E8E2D9] shadow-[0_2px_10px_rgba(41,41,41,0.04)] hover:shadow-lg transition-all duration-300 flex flex-col justify-between space-y-4">
                             <div class="space-y-3">
                                 <!-- Star Rating -->
                                 <div class="flex items-center gap-1 text-amber-400">
@@ -303,17 +303,17 @@
                                 </div>
 
                                 <!-- Content Quote -->
-                                <p class="text-xs sm:text-sm text-gray-700 leading-relaxed italic">
+                                <p class="text-xs sm:text-sm text-[#292929] leading-relaxed italic">
                                     "{{ __($testi->content) }}"
                                 </p>
                             </div>
 
-                            <div class="pt-4 border-t border-[#EFE9DF] space-y-0.5">
-                                <p class="font-bold text-sm text-gray-900 leading-tight">
+                            <div class="pt-4 border-t border-[#E8E2D9] space-y-0.5">
+                                <p class="font-bold text-sm text-[#292929] leading-tight">
                                     {{ $testi->client_name }}
                                 </p>
                                 @if($testi->client_title)
-                                    <p class="text-[11px] text-gray-500 leading-tight">
+                                    <p class="text-[11px] text-[#6F6A63] leading-tight">
                                         {{ __($testi->client_title) }}
                                     </p>
                                 @endif
@@ -334,10 +334,10 @@
     <section class="py-16 sm:py-20 bg-white">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-10 sm:space-y-12">
             <div class="text-center max-w-3xl mx-auto space-y-3">
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0f172a] tracking-tight">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-[#292929] tracking-tight">
                     {{ __('Temukan Jawabannya di Sini!') }}
                 </h2>
-                <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                <p class="text-xs sm:text-sm text-[#6F6A63] leading-relaxed">
                     {{ __('Pertanyaan yang sering diajukan seputar layanan terpadu Koota Services di berbagai kota operasional kami.') }}
                 </p>
             </div>
@@ -347,14 +347,14 @@
                 x-data="{ activeFaq: null, pinnedFaq: null }"
                 @click.away="pinnedFaq = null; activeFaq = null"
             >
-                <div class="mb-4 flex items-center justify-between text-xs text-gray-500 px-2">
+                <div class="mb-4 flex items-center justify-between text-xs text-[#6F6A63] px-2">
                     <span class="flex items-center gap-2 font-medium">
                         <svg class="w-4 h-4 text-[#ac0c0c] animate-pulse" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122"/>
                         </svg>
                         {{ __('Arahkan kursor ke pertanyaan untuk melihat jawaban') }}
                     </span>
-                    <span class="text-[11px] text-gray-400 hidden sm:inline">{{ __('Hover / Sentuh') }}</span>
+                    <span class="text-[11px] text-[#6F6A63] hidden sm:inline">{{ __('Hover / Sentuh') }}</span>
                 </div>
 
                 @foreach($faqs->take(4) as $faq)
@@ -367,10 +367,10 @@
                         <!-- Question Bar (Hover Target) -->
                         <div 
                             class="w-full flex items-center justify-between p-4 sm:p-5 rounded-2xl border transition-all duration-200 cursor-pointer select-none"
-                            :class="activeFaq === {{ $faq->id }} ? 'bg-red-50/70 border-red-200 shadow-md translate-x-1' : 'bg-[#F3EBDD] border-[#E5DAC7] hover:border-red-200 hover:bg-[#EBE1D0] shadow-2xs'"
+                            :class="activeFaq === {{ $faq->id }} ? 'bg-[#EFEBE3] border-[#ac0c0c]/30 shadow-xs translate-x-1' : 'bg-[#FFFEFC] border-[#E8E2D9] hover:border-red-200 hover:bg-[#EFEBE3] shadow-[0_2px_10px_rgba(41,41,41,0.04)]'"
                         >
                             <span 
-                                class="text-sm sm:text-base font-bold text-gray-900 transition-colors leading-relaxed pr-4"
+                                class="text-sm sm:text-base font-bold text-[#292929] transition-colors leading-relaxed pr-4"
                                 :class="{ 'text-[#ac0c0c]': activeFaq === {{ $faq->id }} }"
                             >
                                 <span class="text-xs font-black text-[#ac0c0c] mr-2">0{{ $loop->iteration }}</span>
@@ -379,7 +379,7 @@
 
                             <div 
                                 class="w-7 h-7 rounded-full flex items-center justify-center shrink-0 transition-all duration-200"
-                                :class="activeFaq === {{ $faq->id }} ? 'bg-[#ac0c0c] text-white rotate-90 shadow-2xs' : 'bg-[#EDE5D8] text-gray-400'"
+                                :class="activeFaq === {{ $faq->id }} ? 'bg-[#ac0c0c] text-white rotate-90 shadow-[0_2px_10px_rgba(41,41,41,0.04)]' : 'bg-[#EFEBE3] text-[#6F6A63]'"
                             >
                                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/>
@@ -397,18 +397,18 @@
                             x-transition:leave="transition ease-in duration-150"
                             x-transition:leave-start="opacity-100 translate-y-0 scale-100"
                             x-transition:leave-end="opacity-0 translate-y-2 scale-95"
-                            class="absolute bottom-full left-0 right-0 mb-3 z-30 p-5 sm:p-6 rounded-2xl bg-white text-gray-800 border border-red-100 shadow-[0_20px_45px_rgba(172,12,12,0.12)] pointer-events-none"
+                            class="absolute bottom-full left-0 right-0 mb-3 z-30 p-5 sm:p-6 rounded-2xl bg-white text-[#292929] border border-red-100 shadow-[0_20px_45px_rgba(172,12,12,0.12)] pointer-events-none"
                         >
                             <div class="space-y-2">
-                                <div class="flex items-center justify-between pb-2 border-b border-[#EFE9DF]">
+                                <div class="flex items-center justify-between pb-2 border-b border-[#E8E2D9]">
                                     <span class="text-xs font-bold text-[#ac0c0c] uppercase tracking-wider flex items-center gap-1.5">
                                         <span class="w-1.5 h-1.5 rounded-full bg-[#ac0c0c]"></span>
                                         {{ __('Jawaban') }}
                                     </span>
-                                    <span class="text-[11px] text-gray-400 font-semibold tracking-wider">KOOTA FAQ</span>
+                                    <span class="text-[11px] text-[#6F6A63] font-semibold tracking-wider">KOOTA FAQ</span>
                                 </div>
 
-                                <p class="text-xs sm:text-sm text-gray-700 leading-relaxed font-normal">
+                                <p class="text-xs sm:text-sm text-[#292929] leading-relaxed font-normal">
                                     {{ __($faq->answer) }}
                                 </p>
                             </div>

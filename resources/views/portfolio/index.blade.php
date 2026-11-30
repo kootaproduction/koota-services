@@ -4,7 +4,7 @@
 
 @section('content')
     @if(file_exists(public_path('images/portfolio-banner.png')))
-        <section aria-label="{{ __('Banner portofolio') }}" class="border-b border-[#EFE9DF] bg-white">
+        <section aria-label="{{ __('Banner portofolio') }}" class="border-b border-[#E8E2D9] bg-[#FAF9F6]">
             <img
                 src="{{ asset('images/portfolio-banner.png') }}"
                 alt="{{ __('Banner portofolio KOOTA SERVICES') }}"
@@ -14,20 +14,20 @@
     @endif
 
     <!-- Main Portfolio Grid & Filter Section -->
-    <section class="py-16 bg-white" x-data="{ currentFilter: '{{ $category ?? 'All' }}' }">
+    <section class="py-16 bg-[#F4F1EA]" x-data="{ currentFilter: '{{ $category ?? 'All' }}' }">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
             <!-- Filter Pills -->
             <div class="flex flex-wrap justify-center gap-2.5">
-                <button @click="currentFilter = 'All'" :class="currentFilter === 'All' || currentFilter === 'Semua' ? 'bg-[#ac0c0c] text-white shadow-md' : 'bg-white text-gray-700 border border-[#E5DAC7] hover:bg-[#F3EBDD]'" class="px-6 py-2.5 rounded-full text-xs font-bold transition-all">
+                <button @click="currentFilter = 'All'" :class="currentFilter === 'All' || currentFilter === 'Semua' ? 'bg-[#ac0c0c] text-white shadow-md' : 'bg-white text-[#292929] border border-[#E8E2D9] hover:bg-[#EFEBE3]'" class="px-6 py-2.5 rounded-full text-xs font-bold transition-all">
                     {{ __('All') }}
                 </button>
-                <button @click="currentFilter = 'Pembersihan Rumah'" :class="currentFilter === 'Pembersihan Rumah' || currentFilter === 'Home Cleaning' || currentFilter === 'Cleaning Service' ? 'bg-[#ac0c0c] text-white shadow-md' : 'bg-white text-gray-700 border border-[#E5DAC7] hover:bg-[#F3EBDD]'" class="px-6 py-2.5 rounded-full text-xs font-bold transition-all">
+                <button @click="currentFilter = 'Pembersihan Rumah'" :class="currentFilter === 'Pembersihan Rumah' || currentFilter === 'Home Cleaning' || currentFilter === 'Cleaning Service' ? 'bg-[#ac0c0c] text-white shadow-md' : 'bg-white text-[#292929] border border-[#E8E2D9] hover:bg-[#EFEBE3]'" class="px-6 py-2.5 rounded-full text-xs font-bold transition-all">
                     {{ __('Pembersihan Rumah') }}
                 </button>
-                <button @click="currentFilter = 'Perbaikan Rumah'" :class="currentFilter === 'Perbaikan Rumah' || currentFilter === 'Jasa Tukang & Renovasi' ? 'bg-[#ac0c0c] text-white shadow-md' : 'bg-white text-gray-700 border border-[#E5DAC7] hover:bg-[#F3EBDD]'" class="px-6 py-2.5 rounded-full text-xs font-bold transition-all">
+                <button @click="currentFilter = 'Perbaikan Rumah'" :class="currentFilter === 'Perbaikan Rumah' || currentFilter === 'Jasa Tukang & Renovasi' ? 'bg-[#ac0c0c] text-white shadow-md' : 'bg-white text-[#292929] border border-[#E8E2D9] hover:bg-[#EFEBE3]'" class="px-6 py-2.5 rounded-full text-xs font-bold transition-all">
                     {{ __('Perbaikan Rumah') }}
                 </button>
-                <button @click="currentFilter = 'Pengangkutan Sampah'" :class="currentFilter === 'Pengangkutan Sampah' ? 'bg-[#ac0c0c] text-white shadow-md' : 'bg-white text-gray-700 border border-[#E5DAC7] hover:bg-[#F3EBDD]'" class="px-6 py-2.5 rounded-full text-xs font-bold transition-all">
+                <button @click="currentFilter = 'Pengangkutan Sampah'" :class="currentFilter === 'Pengangkutan Sampah' ? 'bg-[#ac0c0c] text-white shadow-md' : 'bg-white text-[#292929] border border-[#E8E2D9] hover:bg-[#EFEBE3]'" class="px-6 py-2.5 rounded-full text-xs font-bold transition-all">
                     {{ __('Pengangkutan Sampah') }}
                 </button>
             </div>
@@ -48,11 +48,11 @@
                          @focusout="if (!$el.contains($event.relatedTarget)) galleryOpen = false"
                          x-show="currentFilter === 'All' || currentFilter === 'Semua' || currentFilter === '{{ $project->category_name }}' || '{{ $project->service->title ?? '' }}'.includes(currentFilter) || (currentFilter === 'Pembersihan Rumah' && ({{ $project->service_id }} === {{ $services->where('slug', 'home-cleaning')->first()->id ?? 28 }} || '{{ $project->category_name }}'.includes('Pembersihan') || '{{ $project->category_name }}'.includes('Cleaning') || '{{ $project->category_name }}'.includes('Residensial') || '{{ $project->category_name }}'.includes('Apartemen') || '{{ $project->category_name }}'.includes('Tungau') || '{{ $project->category_name }}'.includes('Renovasi'))) || (currentFilter === 'Perbaikan Rumah' && ({{ $project->service_id }} === {{ $services->where('slug', 'perbaikan-rumah')->first()->id ?? 29 }} || '{{ $project->category_name }}'.includes('Perbaikan') || '{{ $project->category_name }}'.includes('Tukang') || '{{ $project->category_name }}'.includes('Listrik') || '{{ $project->category_name }}'.includes('Pipa') || '{{ $project->category_name }}'.includes('Atap') || '{{ $project->category_name }}'.includes('AC') || '{{ $project->category_name }}'.includes('Plafon'))) || (currentFilter === 'Pengangkutan Sampah' && ({{ $project->service_id }} === {{ $services->where('slug', 'pengangkutan-sampah')->first()->id ?? 30 }} || '{{ $project->category_name }}'.includes('Sampah') || '{{ $project->category_name }}'.includes('Puing') || '{{ $project->category_name }}'.includes('Barang Bekas')))"
                          x-transition 
-                         class="relative bg-[#F3EBDD] rounded-3xl border border-[#EFE9DF] shadow-xs hover:shadow-xl transition-all duration-300 group flex flex-col justify-between hover:-translate-y-1 hover:z-20 focus-within:z-20">
+                         class="relative bg-[#FFFEFC] rounded-3xl border border-[#E8E2D9] shadow-xs hover:shadow-xl transition-all duration-300 group flex flex-col justify-between hover:-translate-y-1 hover:z-20 focus-within:z-20">
 
                         <div>
                             <!-- Card Image -->
-                            <div class="h-60 overflow-hidden relative bg-[#F2ECE1]">
+                            <div class="h-60 overflow-hidden relative bg-[#EFEBE3]">
                                 <img src="{{ $project->image }}" alt="{{ $project->title }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                                 @if(count($previewPhotos) > 1)
                                     <button type="button"
@@ -105,18 +105,18 @@
                             <!-- Content -->
                             <div class="p-6 space-y-3">
                                 @if($project->location)
-                                    <p class="text-[11px] font-semibold text-gray-400">
+                                    <p class="text-[11px] font-semibold text-[#6F6A63]">
                                         {{ $project->location }}
                                     </p>
                                 @endif
 
-                                <h3 class="text-lg font-bold text-gray-900 group-hover:text-[#ac0c0c] transition-colors leading-snug">
+                                <h3 class="text-lg font-bold text-[#292929] group-hover:text-[#ac0c0c] transition-colors leading-snug">
                                     <a href="{{ route('portfolio.show', $project->id) }}">
                                         {{ __($project->title) }}
                                     </a>
                                 </h3>
 
-                                <p class="text-xs text-gray-600 leading-relaxed line-clamp-3">
+                                <p class="text-xs text-[#6F6A63] leading-relaxed line-clamp-3">
                                     {{ __($project->description) }}
                                 </p>
                             </div>
@@ -130,20 +130,20 @@
                         </div>
                     </div>
                 @empty
-                    <div class="col-span-full py-16 text-center bg-[#F3EBDD] rounded-3xl border border-dashed border-[#E5DAC7] space-y-3">
-                        <p class="text-sm font-bold text-gray-700">{{ __('Portofolio Belum Tersedia') }}</p>
-                        <p class="text-xs text-gray-500 max-w-md mx-auto">{{ __('Dokumentasi portofolio proyek akan segera diperbarui secara berkala.') }}</p>
+                    <div class="col-span-full py-16 text-center bg-[#FFFEFC] rounded-3xl border border-dashed border-[#E8E2D9] space-y-3">
+                        <p class="text-sm font-bold text-[#292929]">{{ __('Portofolio Belum Tersedia') }}</p>
+                        <p class="text-xs text-[#6F6A63] max-w-md mx-auto">{{ __('Dokumentasi portofolio proyek akan segera diperbarui secara berkala.') }}</p>
                     </div>
                 @endforelse
             </div>
 
             <!-- FAQ Section -->
-            <div class="bg-[#F3EBDD] p-8 sm:p-12 rounded-3xl border border-[#EFE9DF] shadow-xs space-y-12">
+            <div class="bg-[#FFFEFC] p-8 sm:p-12 rounded-3xl border border-[#E8E2D9] shadow-xs space-y-12">
                 <div class="text-center max-w-3xl mx-auto space-y-3">
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0f172a] tracking-tight">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-[#292929] tracking-tight">
                         {{ __('Temukan Jawabannya di Sini!') }}
                     </h2>
-                    <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                    <p class="text-xs sm:text-sm text-[#6F6A63] leading-relaxed">
                         {{ __('Pertanyaan yang sering diajukan seputar pelaksanaan proyek dan jaminan standar kualitas Koota Services.') }}
                     </p>
                 </div>
@@ -154,14 +154,14 @@
                         x-data="{ activeFaq: null, pinnedFaq: null }"
                         @click.away="pinnedFaq = null; activeFaq = null"
                     >
-                        <div class="mb-4 flex items-center justify-between text-xs text-gray-500 px-2">
+                        <div class="mb-4 flex items-center justify-between text-xs text-[#6F6A63] px-2">
                             <span class="flex items-center gap-2 font-medium">
                                 <svg class="w-4 h-4 text-[#ac0c0c] animate-pulse" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122"/>
                                 </svg>
                                 {{ __('Arahkan kursor ke pertanyaan untuk melihat jawaban') }}
                             </span>
-                            <span class="text-[11px] text-gray-400 hidden sm:inline">{{ __('Hover / Sentuh') }}</span>
+                            <span class="text-[11px] text-[#6F6A63] hidden sm:inline">{{ __('Hover / Sentuh') }}</span>
                         </div>
 
                         @foreach($faqs as $faq)
@@ -174,10 +174,10 @@
                                 <!-- Question Bar (Hover Target) -->
                                 <div 
                                     class="w-full flex items-center justify-between p-4 sm:p-5 rounded-2xl border transition-all duration-200 cursor-pointer select-none"
-                                    :class="activeFaq === {{ $faq->id }} ? 'bg-red-50/70 border-red-200 shadow-md translate-x-1' : 'bg-[#F3EBDD] border-[#E5DAC7] hover:border-red-200 hover:bg-[#EBE1D0] shadow-2xs'"
+                                    :class="activeFaq === {{ $faq->id }} ? 'bg-[#EFEBE3] border-[#ac0c0c]/30 shadow-xs translate-x-1' : 'bg-[#FFFEFC] border-[#E8E2D9] hover:border-red-200 hover:bg-[#EFEBE3] shadow-[0_2px_10px_rgba(41,41,41,0.04)]'"
                                 >
                                     <span 
-                                        class="text-sm sm:text-base font-bold text-gray-900 transition-colors leading-relaxed pr-4"
+                                        class="text-sm sm:text-base font-bold text-[#292929] transition-colors leading-relaxed pr-4"
                                         :class="{ 'text-[#ac0c0c]': activeFaq === {{ $faq->id }} }"
                                     >
                                         <span class="text-xs font-black text-[#ac0c0c] mr-2">0{{ $loop->iteration }}</span>
@@ -186,7 +186,7 @@
 
                                     <div 
                                         class="w-7 h-7 rounded-full flex items-center justify-center shrink-0 transition-all duration-200"
-                                        :class="activeFaq === {{ $faq->id }} ? 'bg-[#ac0c0c] text-white rotate-90 shadow-2xs' : 'bg-[#F2ECE1] text-gray-400'"
+                                        :class="activeFaq === {{ $faq->id }} ? 'bg-[#ac0c0c] text-white rotate-90 shadow-[0_2px_10px_rgba(41,41,41,0.04)]' : 'bg-[#EFEBE3] text-[#6F6A63]'"
                                     >
                                         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/>
@@ -204,18 +204,18 @@
                                     x-transition:leave="transition ease-in duration-150"
                                     x-transition:leave-start="opacity-100 translate-y-0 scale-100"
                                     x-transition:leave-end="opacity-0 translate-y-2 scale-95"
-                                    class="absolute bottom-full left-0 right-0 mb-3 z-30 p-5 sm:p-6 rounded-2xl bg-white text-gray-800 border border-red-100 shadow-[0_20px_45px_rgba(172,12,12,0.14)] pointer-events-none"
+                                    class="absolute bottom-full left-0 right-0 mb-3 z-30 p-5 sm:p-6 rounded-2xl bg-white text-[#292929] border border-red-100 shadow-[0_20px_45px_rgba(172,12,12,0.14)] pointer-events-none"
                                 >
                                     <div class="space-y-2">
-                                        <div class="flex items-center justify-between pb-2 border-b border-[#EFE9DF]">
+                                        <div class="flex items-center justify-between pb-2 border-b border-[#E8E2D9]">
                                             <span class="text-xs font-bold text-[#ac0c0c] uppercase tracking-wider flex items-center gap-1.5">
                                                 <span class="w-1.5 h-1.5 rounded-full bg-[#ac0c0c]"></span>
                                                 {{ __('Jawaban') }}
                                             </span>
-                                            <span class="text-[11px] text-gray-400 font-semibold tracking-wider">KOOTA FAQ</span>
+                                            <span class="text-[11px] text-[#6F6A63] font-semibold tracking-wider">KOOTA FAQ</span>
                                         </div>
 
-                                        <p class="text-xs sm:text-sm text-gray-700 leading-relaxed font-normal">
+                                        <p class="text-xs sm:text-sm text-[#292929] leading-relaxed font-normal">
                                             {{ __($faq->answer) }}
                                         </p>
                                     </div>

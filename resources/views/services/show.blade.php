@@ -4,13 +4,13 @@
 
 @section('content')
     <!-- Breadcrumb -->
-    <div class="bg-white border-b border-[#EFE9DF] py-3 text-xs text-gray-500">
+    <div class="bg-white border-b border-[#E8E2D9] py-3 text-xs text-[#6F6A63]">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center space-x-2">
             <a href="{{ route('home') }}" class="hover:text-[#ac0c0c] transition-colors">{{ __('Home') }}</a>
             <span class="text-gray-300">/</span>
             <a href="{{ route('services.index') }}" class="hover:text-[#ac0c0c] transition-colors">{{ __('Layanan') }}</a>
             <span class="text-gray-300">/</span>
-            <span class="font-bold text-gray-900">{{ __($service->title) }}</span>
+            <span class="font-bold text-[#292929]">{{ __($service->title) }}</span>
         </div>
     </div>
 
@@ -346,25 +346,25 @@
     @endphp
 
     <!-- 1. HERO SECTION (Clean Light Aesthetic) -->
-    <section class="relative bg-gradient-to-b from-slate-50 via-white to-white text-slate-900 py-20 md:py-28 overflow-hidden border-b border-[#EFE9DF]">
+    <section class="relative bg-[#FAF9F6] text-[#292929] py-20 md:py-28 overflow-hidden border-b border-[#E8E2D9]">
         <!-- Subtle Light Background Texture & Soft Ambient Accents -->
         <div class="absolute inset-0 z-0">
             <img src="{{ $service->hero_image }}" alt="{{ __($service->title) }}" class="w-full h-full object-cover opacity-12 scale-105">
-            <div class="absolute inset-0 bg-gradient-to-b from-white/90 via-white/85 to-white"></div>
-            <div aria-hidden="true" class="absolute -top-24 left-1/2 -translate-x-1/2 w-[640px] h-[320px] bg-red-100/45 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute inset-0 bg-[#FAF9F6]/90"></div>
+            
         </div>
 
         <div class="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
 
             <!-- Main Heading Hook -->
-            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 leading-[1.15] max-w-4xl mx-auto">
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#292929] leading-[1.15] max-w-4xl mx-auto">
                 {{ $heroHook }}
             </h1>
 
             <!-- Sub Scope Pills -->
             <div class="flex flex-wrap justify-center items-center gap-2 max-w-3xl mx-auto pt-1">
                 @foreach(explode(', ', $heroSubPills) as $pill)
-                    <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-slate-700 border border-[#E5DAC7] shadow-2xs">
+                    <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-[#292929] border border-[#E8E2D9] shadow-[0_2px_10px_rgba(41,41,41,0.04)]">
                         {{ $pill }}
                     </span>
                 @endforeach
@@ -372,7 +372,7 @@
 
             <!-- CTA -->
             <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3.5">
-                <a href="#detail-layanan" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-white hover:bg-[#F3EBDD] text-slate-800 hover:text-[#ac0c0c] font-semibold text-sm sm:text-base border border-slate-300 hover:border-[#ac0c0c] shadow-xs transition-all">
+                <a href="#detail-layanan" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-white hover:bg-[#EFEBE3] text-[#292929] hover:text-[#ac0c0c] font-semibold text-sm sm:text-base border border-[#E8E2D9] hover:border-[#ac0c0c] shadow-xs transition-all">
                     <span>{{ __('Pelajari Lingkup Layanan') }}</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
                 </a>
@@ -381,35 +381,35 @@
     </section>
 
     <!-- 2. VENDOR CREDIBILITY & VALUE INTRO SECTION -->
-    <section id="detail-layanan" class="py-20 bg-white border-b border-[#EFE9DF] scroll-mt-20">
+    <section id="detail-layanan" class="py-20 bg-[#F4F1EA] border-b border-[#E8E2D9] scroll-mt-20">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 <div class="lg:col-span-7 space-y-6">
-                    <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#0f172a] tracking-tight leading-snug">
+                    <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#292929] tracking-tight leading-snug">
                         {{ $credTitle }}
                     </h2>
-                    <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
+                    <p class="text-sm sm:text-base text-[#6F6A63] leading-relaxed">
                         {{ $credP1 }}
                     </p>
-                    <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
+                    <p class="text-sm sm:text-base text-[#6F6A63] leading-relaxed">
                         {{ $credP2 }}
                     </p>
                 </div>
 
                 <div class="lg:col-span-5">
-                    <div class="rounded-2xl overflow-hidden shadow-sm border border-[#E5DAC7] bg-[#F3EBDD] group">
+                    <div class="rounded-2xl overflow-hidden shadow-sm border border-[#E8E2D9] bg-[#FFFEFC] group">
                         <div class="overflow-hidden">
                             <img src="{{ $service->hero_image }}" alt="{{ __($service->title) }}" class="w-full h-[320px] sm:h-[350px] object-cover group-hover:scale-105 transition-transform duration-700">
                         </div>
-                        <div class="p-5 sm:p-6 border-t border-slate-100 space-y-3 bg-white">
-                            <p class="border-l-2 border-[#ac0c0c] pl-3 text-sm font-bold text-slate-900 leading-snug">
+                        <div class="p-5 sm:p-6 border-t border-[#EFEBE3] space-y-3 bg-white">
+                            <p class="border-l-2 border-[#ac0c0c] pl-3 text-sm font-bold text-[#292929] leading-snug">
                                 {{ __('Garansi Kualitas & SOP Pengerjaan Ketat') }}
                             </p>
-                            <div class="pt-2 border-t border-slate-100 flex flex-col gap-0.5">
-                                <span class="text-[11px] font-medium uppercase tracking-wider text-slate-400">
+                            <div class="pt-2 border-t border-[#EFEBE3] flex flex-col gap-0.5">
+                                <span class="text-[11px] font-medium uppercase tracking-wider text-[#6F6A63]">
                                     {{ __('Wilayah Layanan Resmi') }}
                                 </span>
-                                <span class="text-xs font-semibold text-slate-700">
+                                <span class="text-xs font-semibold text-[#292929]">
                                     {{ __('Surabaya • Sidoarjo • Gresik • Bali • Jakarta') }}
                                 </span>
                             </div>
@@ -421,13 +421,13 @@
     </section>
 
     <!-- 3. STANDAR LAYANAN UTAMA (CLEAN & ELEGANT 4-COLUMN GRID) -->
-    <section id="pillar-section" class="py-16 sm:py-20 bg-white border-b border-[#EFE9DF]">
+    <section id="pillar-section" class="py-16 sm:py-20 bg-[#FAF9F6] border-b border-[#E8E2D9]">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
             <div class="max-w-2xl space-y-2">
-                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-[#292929] tracking-tight">
                     {{ $philTitle }}
                 </h2>
-                <p class="text-xs sm:text-sm text-slate-500 leading-relaxed">
+                <p class="text-xs sm:text-sm text-[#6F6A63] leading-relaxed">
                     {{ __('Nilai-nilai fundamental yang kami pegang teguh dalam setiap pengerjaan layanan.') }}
                 </p>
             </div>
@@ -443,14 +443,14 @@
 
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
                 @foreach($pillarsList as $p)
-                    <div class="bg-[#F3EBDD] rounded-2xl border border-[#E5DAC7] border-t-2 border-t-[#ac0c0c] p-6 space-y-3 shadow-2xs hover:shadow-md transition-shadow">
+                    <div class="bg-[#FFFEFC] rounded-2xl border border-[#E8E2D9] border-t-2 border-t-[#ac0c0c] p-6 space-y-3 shadow-[0_2px_10px_rgba(41,41,41,0.04)] hover:shadow-md transition-shadow">
                         <span class="text-[11px] font-bold uppercase tracking-wider text-[#ac0c0c] block">
                             {{ $p['num'] }} · {{ $p['sub'] }}
                         </span>
-                        <h3 class="text-base font-bold text-slate-900 leading-snug">
+                        <h3 class="text-base font-bold text-[#292929] leading-snug">
                             {{ $p['data']['title'] }}
                         </h3>
-                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        <p class="text-xs sm:text-sm text-[#6F6A63] leading-relaxed">
                             {{ $p['data']['desc'] }}
                         </p>
                     </div>
@@ -460,17 +460,17 @@
     </section>
 
     <!-- 6. SOCIAL PROOF & PROJECT GALLERY (INTERACTIVE CATEGORY FILTER) -->
-    <section class="py-20 bg-white border-b border-[#EFE9DF]" 
+    <section class="py-20 bg-[#F4F1EA] border-b border-[#E8E2D9]" 
              x-data="{ 
                 activeIdx: 0, 
                 categoryNames: {{ json_encode($categories) }} 
              }">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-8">
             <div class="space-y-3">
-                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#0f172a] tracking-tight">
+                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#292929] tracking-tight">
                     {{ __('Telah Dipercaya Ratusan Klien di Berbagai Sektor') }}
                 </h2>
-                <p class="text-xs sm:text-sm text-gray-500 max-w-2xl mx-auto leading-relaxed">
+                <p class="text-xs sm:text-sm text-[#6F6A63] max-w-2xl mx-auto leading-relaxed">
                     {{ __('Hunian Pribadi, Apartemen, Kantor Bisnis, Kafe & Resto, hingga Fasilitas Komersial.') }}
                 </p>
             </div>
@@ -480,7 +480,7 @@
                 @foreach($categories as $idx => $cat)
                     <button type="button" 
                             @click="activeIdx = {{ $idx }}" 
-                            :class="activeIdx === {{ $idx }} ? 'bg-[#ac0c0c] text-white shadow-xs font-bold' : 'bg-white text-gray-700 border border-[#E5DAC7] hover:border-gray-300 font-medium'"
+                            :class="activeIdx === {{ $idx }} ? 'bg-[#ac0c0c] text-white shadow-xs font-bold' : 'bg-white text-[#292929] border border-[#E8E2D9] hover:border-[#E8E2D9] font-medium'"
                             class="px-5 py-2 rounded-full text-xs sm:text-sm transition-all cursor-pointer">
                         {{ $cat }}
                     </button>
@@ -489,7 +489,7 @@
 
             <!-- Dynamic Sub-header: Project <activeCategory> -->
             <div class="pt-2 pb-1">
-                <p class="text-xs sm:text-sm font-medium text-gray-500">
+                <p class="text-xs sm:text-sm font-medium text-[#6F6A63]">
                     {{ __('Kategori:') }} <span x-text="categoryNames[activeIdx]" class="font-bold text-[#ac0c0c]"></span>
                 </p>
             </div>
@@ -515,7 +515,7 @@
                              x-transition:enter="transition ease-out duration-300"
                              x-transition:enter-start="opacity-0 scale-95"
                              x-transition:enter-end="opacity-100 scale-100"
-                             class="rounded-3xl overflow-hidden shadow-2xs hover:shadow-lg transition-all duration-300 border border-[#E5DAC7] bg-[#F3EBDD] group aspect-[4/3] relative">
+                             class="rounded-3xl overflow-hidden shadow-[0_2px_10px_rgba(41,41,41,0.04)] hover:shadow-lg transition-all duration-300 border border-[#E8E2D9] bg-[#FFFEFC] group aspect-[4/3] relative">
                             <img src="{{ $dp->image }}" alt="{{ __($dp->title) }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                             <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent flex flex-col justify-end p-5">
                                 @if($dp->location)
@@ -530,7 +530,7 @@
 
             <!-- See All Portfolio Button -->
             <div class="pt-4">
-                <a href="{{ route('portfolio.index') }}" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl border border-gray-300 hover:border-[#ac0c0c] bg-white text-gray-800 hover:text-[#ac0c0c] text-xs sm:text-sm font-bold transition-all shadow-2xs hover:shadow-sm">
+                <a href="{{ route('portfolio.index') }}" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl border border-[#E8E2D9] hover:border-[#ac0c0c] bg-white text-[#292929] hover:text-[#ac0c0c] text-xs sm:text-sm font-bold transition-all shadow-[0_2px_10px_rgba(41,41,41,0.04)] hover:shadow-sm">
                     <span>{{ __('Lihat Seluruh Portofolio Proyek') }}</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
                 </a>
@@ -540,13 +540,13 @@
 
     <!-- 8. VIDEO HIGHLIGHT (LIHAT HASIL PROJECT KAMI) -->
     @if(isset($videoProjects) && $videoProjects->isNotEmpty())
-        <section class="py-16 sm:py-20 bg-white border-b border-[#EFE9DF]" x-data="{ videoModal: false, currentVideoUrl: '' }" @keydown.escape.window="videoModal = false; currentVideoUrl = ''">
+        <section class="py-16 sm:py-20 bg-[#FAF9F6] border-b border-[#E8E2D9]" x-data="{ videoModal: false, currentVideoUrl: '' }" @keydown.escape.window="videoModal = false; currentVideoUrl = ''">
             <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-8 sm:space-y-10">
                 <div class="text-center max-w-2xl mx-auto space-y-2">
-                    <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#0f172a] tracking-tight">
+                    <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#292929] tracking-tight">
                         {{ __('Lihat Hasil Project Kami') }}
                     </h2>
-                    <p class="text-xs sm:text-sm text-gray-500 leading-relaxed">
+                    <p class="text-xs sm:text-sm text-[#6F6A63] leading-relaxed">
                         {{ __('Simak dokumentasi video singkat dari beberapa project yang telah kami kerjakan, langsung dari sudut pandang klien kami.') }}
                     </p>
                 </div>
@@ -572,10 +572,10 @@
 
                         <!-- Clean Caption Below -->
                         <div class="text-center max-w-2xl mx-auto space-y-1 pt-1">
-                            <h3 class="text-base sm:text-lg font-bold text-gray-900">
+                            <h3 class="text-base sm:text-lg font-bold text-[#292929]">
                                 {{ __($vProj->title) }}
                             </h3>
-                            <p class="text-xs sm:text-sm text-gray-500 leading-relaxed">
+                            <p class="text-xs sm:text-sm text-[#6F6A63] leading-relaxed">
                                 {{ __($vProj->description) }}
                             </p>
                         </div>
@@ -597,8 +597,8 @@
                                     </div>
                                 </div>
                                 <div class="text-center space-y-1">
-                                    <h4 class="text-sm sm:text-base font-bold text-gray-900">{{ __($vProj->title) }}</h4>
-                                    <p class="text-xs text-gray-500 leading-relaxed">{{ __($vProj->description) }}</p>
+                                    <h4 class="text-sm sm:text-base font-bold text-[#292929]">{{ __($vProj->title) }}</h4>
+                                    <p class="text-xs text-[#6F6A63] leading-relaxed">{{ __($vProj->description) }}</p>
                                 </div>
                             </div>
                         @endforeach
@@ -656,13 +656,13 @@
             ]);
         }
     @endphp
-    <section id="ulasan" class="py-16 sm:py-20 bg-white border-b border-[#EFE9DF] scroll-mt-20">
+    <section id="ulasan" class="py-16 sm:py-20 bg-[#F4F1EA] border-b border-[#E8E2D9] scroll-mt-20">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
             <div class="max-w-2xl space-y-2">
-                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-[#292929] tracking-tight">
                     {{ __('Ulasan Pelanggan') }}
                 </h2>
-                <p class="text-xs sm:text-sm text-slate-500">
+                <p class="text-xs sm:text-sm text-[#6F6A63]">
                     {{ __('Pengalaman nyata klien yang telah menggunakan layanan kami, serta ruang bagi Anda untuk membagikan ulasan.') }}
                 </p>
             </div>
@@ -671,7 +671,7 @@
                 <!-- Left: Clean Editorial Review Cards -->
                 <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
                     @foreach($combinedReviews as $rev)
-                        <article class="bg-[#F3EBDD] rounded-2xl border border-[#E5DAC7] p-6 flex flex-col justify-between space-y-4 shadow-2xs">
+                        <article class="bg-[#FFFEFC] rounded-2xl border border-[#E8E2D9] p-6 flex flex-col justify-between space-y-4 shadow-[0_2px_10px_rgba(41,41,41,0.04)]">
                             <div class="space-y-3">
                                 <div class="flex items-center justify-between">
                                     <span class="text-xs font-bold text-amber-500 tracking-wide">
@@ -679,25 +679,25 @@
                                             {{ $i <= ($rev['rating'] ?? 5) ? '★' : '☆' }}
                                         @endfor
                                     </span>
-                                    <span class="text-[11px] font-medium text-slate-400">{{ $rev['loc'] }}</span>
+                                    <span class="text-[11px] font-medium text-[#6F6A63]">{{ $rev['loc'] }}</span>
                                 </div>
-                                <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                                <p class="text-xs sm:text-sm text-[#292929] leading-relaxed">
                                     "{{ $rev['text'] }}"
                                 </p>
                             </div>
-                            <div class="pt-3 border-t border-slate-100">
-                                <h4 class="text-xs font-bold text-slate-900">{{ $rev['name'] }}</h4>
-                                <p class="text-[11px] text-slate-500">{{ $rev['role'] }}</p>
+                            <div class="pt-3 border-t border-[#EFEBE3]">
+                                <h4 class="text-xs font-bold text-[#292929]">{{ $rev['name'] }}</h4>
+                                <p class="text-[11px] text-[#6F6A63]">{{ $rev['role'] }}</p>
                             </div>
                         </article>
                     @endforeach
                 </div>
 
                 <!-- Right: Form Input Ulasan -->
-                <div class="lg:col-span-5 bg-[#F3EBDD] rounded-2xl border border-[#E5DAC7] p-6 sm:p-7 shadow-xs space-y-5">
+                <div class="lg:col-span-5 bg-[#FFFEFC] rounded-2xl border border-[#E8E2D9] p-6 sm:p-7 shadow-xs space-y-5">
                     <div class="space-y-1">
-                        <h3 class="text-lg font-bold text-slate-900">{{ __('Tulis Ulasan Anda') }}</h3>
-                        <p class="text-xs text-slate-500">{{ __('Sudah pernah memakai layanan kami? Bagikan pengalaman Anda di sini.') }}</p>
+                        <h3 class="text-lg font-bold text-[#292929]">{{ __('Tulis Ulasan Anda') }}</h3>
+                        <p class="text-xs text-[#6F6A63]">{{ __('Sudah pernah memakai layanan kami? Bagikan pengalaman Anda di sini.') }}</p>
                     </div>
 
                     @if(session('review_success'))
@@ -721,13 +721,13 @@
 
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                             <div class="space-y-1">
-                                <label class="block text-xs font-semibold text-slate-700">{{ __('Nama Lengkap') }} <span class="text-red-500">*</span></label>
-                                <input type="text" name="client_name" value="{{ old('client_name') }}" required placeholder="Contoh: Budi Santoso" class="w-full px-3.5 py-2.5 rounded-xl border border-[#E5DAC7] text-xs text-slate-900 focus:border-[#ac0c0c] focus:ring-2 focus:ring-[#ac0c0c]/10 outline-none">
+                                <label class="block text-xs font-semibold text-[#292929]">{{ __('Nama Lengkap') }} <span class="text-red-500">*</span></label>
+                                <input type="text" name="client_name" value="{{ old('client_name') }}" required placeholder="Contoh: Budi Santoso" class="w-full px-3.5 py-2.5 rounded-xl border border-[#E8E2D9] text-xs text-[#292929] focus:border-[#ac0c0c] focus:ring-2 focus:ring-[#ac0c0c]/10 outline-none">
                             </div>
 
                             <div class="space-y-1">
-                                <label class="block text-xs font-semibold text-slate-700">{{ __('Kota') }} <span class="text-red-500">*</span></label>
-                                <select name="location" required class="w-full px-3.5 py-2.5 rounded-xl border border-[#E5DAC7] text-xs text-slate-900 bg-white focus:border-[#ac0c0c] focus:ring-2 focus:ring-[#ac0c0c]/10 outline-none">
+                                <label class="block text-xs font-semibold text-[#292929]">{{ __('Kota') }} <span class="text-red-500">*</span></label>
+                                <select name="location" required class="w-full px-3.5 py-2.5 rounded-xl border border-[#E8E2D9] text-xs text-[#292929] bg-white focus:border-[#ac0c0c] focus:ring-2 focus:ring-[#ac0c0c]/10 outline-none">
                                     <option value="Surabaya" {{ old('location') === 'Surabaya' ? 'selected' : '' }}>Surabaya</option>
                                     <option value="Sidoarjo" {{ old('location') === 'Sidoarjo' ? 'selected' : '' }}>Sidoarjo</option>
                                     <option value="Gresik" {{ old('location') === 'Gresik' ? 'selected' : '' }}>Gresik</option>
@@ -739,24 +739,24 @@
 
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 items-center">
                             <div class="space-y-1">
-                                <label class="block text-xs font-semibold text-slate-700">{{ __('Pekerjaan / Layanan') }}</label>
-                                <input type="text" name="client_title" value="{{ old('client_title') }}" placeholder="Contoh: Deep Cleaning Rumah" class="w-full px-3.5 py-2.5 rounded-xl border border-[#E5DAC7] text-xs text-slate-900 focus:border-[#ac0c0c] focus:ring-2 focus:ring-[#ac0c0c]/10 outline-none">
+                                <label class="block text-xs font-semibold text-[#292929]">{{ __('Pekerjaan / Layanan') }}</label>
+                                <input type="text" name="client_title" value="{{ old('client_title') }}" placeholder="Contoh: Deep Cleaning Rumah" class="w-full px-3.5 py-2.5 rounded-xl border border-[#E8E2D9] text-xs text-[#292929] focus:border-[#ac0c0c] focus:ring-2 focus:ring-[#ac0c0c]/10 outline-none">
                             </div>
 
                             <div class="space-y-1">
-                                <label class="block text-xs font-semibold text-slate-700">{{ __('Penilaian') }}</label>
+                                <label class="block text-xs font-semibold text-[#292929]">{{ __('Penilaian') }}</label>
                                 <div class="flex items-center gap-1.5 py-1.5">
                                     <template x-for="star in 5" :key="star">
                                         <button type="button" @click="rating = star" class="text-xl leading-none cursor-pointer transition-transform hover:scale-110" :class="star <= rating ? 'text-amber-400' : 'text-slate-300'" x-text="'★'"></button>
                                     </template>
-                                    <span class="text-xs font-semibold text-slate-600 ml-1" x-text="rating + '/5'"></span>
+                                    <span class="text-xs font-semibold text-[#6F6A63] ml-1" x-text="rating + '/5'"></span>
                                 </div>
                             </div>
                         </div>
 
                         <div class="space-y-1">
-                            <label class="block text-xs font-semibold text-slate-700">{{ __('Ulasan Anda') }} <span class="text-red-500">*</span></label>
-                            <textarea name="content" rows="3" required minlength="10" placeholder="Ceritakan hasil pengerjaan dan pelayanan tim kami..." class="w-full px-3.5 py-2.5 rounded-xl border border-[#E5DAC7] text-xs text-slate-900 focus:border-[#ac0c0c] focus:ring-2 focus:ring-[#ac0c0c]/10 outline-none resize-none">{{ old('content') }}</textarea>
+                            <label class="block text-xs font-semibold text-[#292929]">{{ __('Ulasan Anda') }} <span class="text-red-500">*</span></label>
+                            <textarea name="content" rows="3" required minlength="10" placeholder="Ceritakan hasil pengerjaan dan pelayanan tim kami..." class="w-full px-3.5 py-2.5 rounded-xl border border-[#E8E2D9] text-xs text-[#292929] focus:border-[#ac0c0c] focus:ring-2 focus:ring-[#ac0c0c]/10 outline-none resize-none">{{ old('content') }}</textarea>
                         </div>
 
                         <button type="submit" class="w-full py-3 rounded-xl bg-[#ac0c0c] hover:bg-[#8f0a0a] text-white font-bold text-xs sm:text-sm transition-colors shadow-xs cursor-pointer">
@@ -769,13 +769,13 @@
     </section>
 
     <!-- 12. PERTANYAAN YANG SERING DITANYAKAN (7 FAQ ITEMS) -->
-    <section class="py-20 bg-white">
+    <section class="py-20 bg-[#FAF9F6]">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
             <div class="text-center max-w-3xl mx-auto space-y-2">
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-[#0f172a] tracking-tight">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-[#292929] tracking-tight">
                     {{ __('Pertanyaan yang Sering Ditanyakan') }}
                 </h2>
-                <p class="text-xs sm:text-sm text-gray-500">
+                <p class="text-xs sm:text-sm text-[#6F6A63]">
                     {{ __('Kami rangkum info penting agar Anda lebih yakin dan mudah dalam mengambil keputusan.') }}
                 </p>
             </div>
@@ -787,14 +787,14 @@
                     x-data="{ activeFaq: null, pinnedFaq: null }"
                     @click.away="pinnedFaq = null; activeFaq = null"
                 >
-                    <div class="mb-4 flex items-center justify-between text-xs text-gray-500 px-2">
+                    <div class="mb-4 flex items-center justify-between text-xs text-[#6F6A63] px-2">
                         <span class="flex items-center gap-2 font-medium">
                             <svg class="w-4 h-4 text-[#ac0c0c] animate-pulse" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122"/>
                             </svg>
                             {{ __('Arahkan kursor ke pertanyaan untuk melihat jawaban') }}
                         </span>
-                        <span class="text-[11px] text-gray-400 hidden sm:inline">{{ __('Hover / Sentuh') }}</span>
+                        <span class="text-[11px] text-[#6F6A63] hidden sm:inline">{{ __('Hover / Sentuh') }}</span>
                     </div>
 
                     @foreach($faqsList as $idx => $f)
@@ -807,10 +807,10 @@
                             <!-- Question Bar (Hover Target) -->
                             <div 
                                 class="w-full flex items-center justify-between p-4 sm:p-5 rounded-2xl border transition-all duration-200 cursor-pointer select-none"
-                                :class="activeFaq === {{ $idx + 1 }} ? 'bg-red-50/70 border-red-200 shadow-md translate-x-1' : 'bg-[#F3EBDD] border-[#E5DAC7] hover:border-red-200 hover:bg-[#EBE1D0] shadow-2xs'"
+                                :class="activeFaq === {{ $idx + 1 }} ? 'bg-[#EFEBE3] border-[#ac0c0c]/30 shadow-xs translate-x-1' : 'bg-[#FFFEFC] border-[#E8E2D9] hover:border-red-200 hover:bg-[#EFEBE3] shadow-[0_2px_10px_rgba(41,41,41,0.04)]'"
                             >
                                 <span 
-                                    class="text-sm sm:text-base font-bold text-gray-900 transition-colors leading-relaxed pr-4"
+                                    class="text-sm sm:text-base font-bold text-[#292929] transition-colors leading-relaxed pr-4"
                                     :class="{ 'text-[#ac0c0c]': activeFaq === {{ $idx + 1 }} }"
                                 >
                                     <span class="text-xs font-black text-[#ac0c0c] mr-2">0{{ $idx + 1 }}</span>
@@ -819,7 +819,7 @@
 
                                 <div 
                                     class="w-7 h-7 rounded-full flex items-center justify-center shrink-0 transition-all duration-200"
-                                    :class="activeFaq === {{ $idx + 1 }} ? 'bg-[#ac0c0c] text-white rotate-90 shadow-2xs' : 'bg-[#F2ECE1] text-gray-400'"
+                                    :class="activeFaq === {{ $idx + 1 }} ? 'bg-[#ac0c0c] text-white rotate-90 shadow-[0_2px_10px_rgba(41,41,41,0.04)]' : 'bg-[#EFEBE3] text-[#6F6A63]'"
                                 >
                                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/>
@@ -837,18 +837,18 @@
                                 x-transition:leave="transition ease-in duration-150"
                                 x-transition:leave-start="opacity-100 translate-y-0 scale-100"
                                 x-transition:leave-end="opacity-0 translate-y-2 scale-95"
-                                class="absolute bottom-full left-0 right-0 mb-3 z-30 p-5 sm:p-6 rounded-2xl bg-white text-gray-800 border border-red-100 shadow-[0_20px_45px_rgba(172,12,12,0.14)] pointer-events-none"
+                                class="absolute bottom-full left-0 right-0 mb-3 z-30 p-5 sm:p-6 rounded-2xl bg-white text-[#292929] border border-red-100 shadow-[0_20px_45px_rgba(172,12,12,0.14)] pointer-events-none"
                             >
                                 <div class="space-y-2">
-                                    <div class="flex items-center justify-between pb-2 border-b border-[#EFE9DF]">
+                                    <div class="flex items-center justify-between pb-2 border-b border-[#E8E2D9]">
                                         <span class="text-xs font-bold text-[#ac0c0c] uppercase tracking-wider flex items-center gap-1.5">
                                             <span class="w-1.5 h-1.5 rounded-full bg-[#ac0c0c]"></span>
                                             {{ __('Jawaban') }}
                                         </span>
-                                        <span class="text-[11px] text-gray-400 font-semibold tracking-wider">KOOTA FAQ</span>
+                                        <span class="text-[11px] text-[#6F6A63] font-semibold tracking-wider">KOOTA FAQ</span>
                                     </div>
 
-                                    <p class="text-xs sm:text-sm text-gray-700 leading-relaxed font-normal">
+                                    <p class="text-xs sm:text-sm text-[#292929] leading-relaxed font-normal">
                                         {{ $f['a'] }}
                                     </p>
                                 </div>

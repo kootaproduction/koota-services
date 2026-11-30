@@ -4,13 +4,13 @@
 
 @section('content')
     <!-- Breadcrumb -->
-    <div class="bg-white border-b border-[#EFE9DF] py-3 text-xs text-gray-500">
+    <div class="bg-[#FFFEFC] border-b border-[#E8E2D9] py-3 text-xs text-[#6F6A63]">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center space-x-2">
             <a href="{{ route('home') }}" class="hover:text-[#ac0c0c] transition-colors">{{ __('Home') }}</a>
             <span>›</span>
             <a href="{{ route('portfolio.index') }}" class="hover:text-[#ac0c0c] transition-colors">{{ __('Portofolio') }}</a>
             <span>›</span>
-            <span class="font-bold text-gray-900 truncate max-w-xs">{{ __($project->title) }}</span>
+            <span class="font-bold text-[#292929] truncate max-w-xs">{{ __($project->title) }}</span>
         </div>
     </div>
 
@@ -19,7 +19,7 @@
     @endphp
 
     <!-- Simple, Modern, Minimalist Photo Documentation -->
-    <section class="py-12 md:py-16 bg-white"
+    <section class="py-12 md:py-16 bg-[#FAF9F6]"
              x-data="{
                  lightbox: false,
                  photos: @js($photos),
@@ -39,11 +39,11 @@
                 <span class="px-4 py-1.5 rounded-full bg-red-50 text-[#ac0c0c] text-xs font-bold border border-red-100 inline-block">
                     {{ __($project->category_name) }}
                 </span>
-                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0f172a] tracking-tight">
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#292929] tracking-tight">
                     {{ __($project->title) }}
                 </h1>
                 @if($project->location)
-                    <p class="text-xs sm:text-sm text-gray-500 font-medium">
+                    <p class="text-xs sm:text-sm text-[#6F6A63] font-medium">
                         {{ __($project->location) }}
                     </p>
                 @endif
@@ -52,11 +52,11 @@
             <!-- Clean Modern Photo Documentation Grid -->
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 @foreach($photos as $idx => $photo)
-                    <div class="h-80 sm:h-96 rounded-3xl overflow-hidden shadow-xs hover:shadow-xl border border-[#EFE9DF] bg-[#F3EBDD] group cursor-pointer relative"
+                    <div class="h-80 sm:h-96 rounded-3xl overflow-hidden shadow-xs hover:shadow-xl border border-[#E8E2D9] bg-[#FFFEFC] group cursor-pointer relative"
                          @click="open({{ $idx }})">
                         <img src="{{ $photo }}" alt="{{ $project->title }} - {{ $idx + 1 }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                         <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                            <span class="px-4 py-2 rounded-full bg-white/90 backdrop-blur-md text-xs font-bold text-gray-900 shadow-md flex items-center gap-1.5">
+                            <span class="px-4 py-2 rounded-full bg-white/90 backdrop-blur-md text-xs font-bold text-[#292929] shadow-md flex items-center gap-1.5">
                                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
                                 <span>{{ __('Perbesar Foto') }}</span>
                             </span>

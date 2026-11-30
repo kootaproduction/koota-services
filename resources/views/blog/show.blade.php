@@ -3,14 +3,14 @@
 @section('title', __($post->title) . ' - KOOTA SERVICES')
 
 @section('content')
-    <div class="bg-[#F3EBDD] min-h-screen pb-20" x-data="{ copied: false }">
+    <div class="bg-[#FFFEFC] min-h-screen pb-20" x-data="{ copied: false }">
 
         <!-- 1. Breadcrumbs & Top Navigation Bar -->
-        <div class="border-b border-[#EFE9DF] bg-white/70 backdrop-blur-md sticky top-0 z-30">
+        <div class="border-b border-[#E8E2D9] bg-white/70 backdrop-blur-md sticky top-0 z-30">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between gap-4">
                 <!-- Back Button -->
                 <a href="{{ route('blog.index') }}" 
-                   class="inline-flex items-center gap-2 text-xs font-bold text-gray-700 hover:text-[#ac0c0c] transition-colors py-1.5 px-3 rounded-xl hover:bg-[#EDE5D8]/80 active:scale-95">
+                   class="inline-flex items-center gap-2 text-xs font-bold text-[#292929] hover:text-[#ac0c0c] transition-colors py-1.5 px-3 rounded-xl hover:bg-[#EFEBE3]/80 active:scale-95">
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10 19l-7-7m0 0l7-7m-7 7h18"/>
                     </svg>
@@ -18,10 +18,10 @@
                 </a>
 
                 <!-- Breadcrumb Path -->
-                <nav class="hidden sm:flex items-center gap-2 text-xs text-gray-500 font-medium">
-                    <a href="{{ route('home') }}" class="hover:text-gray-900 transition-colors">{{ __('Beranda') }}</a>
+                <nav class="hidden sm:flex items-center gap-2 text-xs text-[#6F6A63] font-medium">
+                    <a href="{{ route('home') }}" class="hover:text-[#292929] transition-colors">{{ __('Beranda') }}</a>
                     <span>/</span>
-                    <a href="{{ route('blog.index') }}" class="hover:text-gray-900 transition-colors">{{ __('Blog') }}</a>
+                    <a href="{{ route('blog.index') }}" class="hover:text-[#292929] transition-colors">{{ __('Blog') }}</a>
                     <span>/</span>
                     <span class="text-[#ac0c0c] font-bold truncate max-w-[220px]">{{ __($post->category) }}</span>
                 </nav>
@@ -37,7 +37,7 @@
                 <div class="flex flex-wrap items-center gap-3 text-xs">
                     <!-- Category Tag -->
                     <a href="{{ route('blog.index', ['category' => $post->category]) }}" 
-                       class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-100/80 text-[#ac0c0c] font-extrabold uppercase tracking-wider text-[11px] border border-red-200 hover:bg-[#ac0c0c] hover:text-white transition-all shadow-2xs">
+                       class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-100/80 text-[#ac0c0c] font-extrabold uppercase tracking-wider text-[11px] border border-red-200 hover:bg-[#ac0c0c] hover:text-white transition-all shadow-[0_2px_10px_rgba(41,41,41,0.04)]">
                         <span class="w-1.5 h-1.5 rounded-full bg-[#ac0c0c] animate-pulse"></span>
                         <span>{{ __($post->category) }}</span>
                     </a>
@@ -45,8 +45,8 @@
                     <span class="text-gray-300">•</span>
 
                     <!-- Reading Time -->
-                    <span class="inline-flex items-center gap-1.5 text-gray-500 font-medium">
-                        <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <span class="inline-flex items-center gap-1.5 text-[#6F6A63] font-medium">
+                        <svg class="w-4 h-4 text-[#6F6A63]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
                         </svg>
                         <span>{{ $readingTime ?? 4 }} {{ __('menit baca') }}</span>
@@ -55,8 +55,8 @@
                     <span class="text-gray-300">•</span>
 
                     <!-- Date Published -->
-                    <span class="inline-flex items-center gap-1.5 text-gray-500 font-medium">
-                        <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <span class="inline-flex items-center gap-1.5 text-[#6F6A63] font-medium">
+                        <svg class="w-4 h-4 text-[#6F6A63]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
                         </svg>
                         <time datetime="{{ $post->published_at ? $post->published_at->format('Y-m-d') : date('Y-m-d') }}">
@@ -66,32 +66,32 @@
                 </div>
 
                 <!-- Headline -->
-                <h1 class="text-3xl sm:text-4xl md:text-5xl font-black text-[#0f172a] tracking-tight leading-[1.18] sm:leading-[1.15]">
+                <h1 class="text-3xl sm:text-4xl md:text-5xl font-black text-[#292929] tracking-tight leading-[1.18] sm:leading-[1.15]">
                     {{ __($post->title) }}
                 </h1>
 
                 <!-- Subtitle / Excerpt Lead -->
                 @if($post->excerpt)
-                    <p class="text-base sm:text-lg md:text-xl text-gray-600 leading-relaxed font-normal pt-1">
+                    <p class="text-base sm:text-lg md:text-xl text-[#6F6A63] leading-relaxed font-normal pt-1">
                         {{ __($post->excerpt) }}
                     </p>
                 @endif
 
                 <!-- Author & Quick Share Strip -->
-                <div class="pt-4 border-t border-[#E5DAC7] flex flex-wrap items-center justify-between gap-4">
+                <div class="pt-4 border-t border-[#E8E2D9] flex flex-wrap items-center justify-between gap-4">
                     <!-- Author Information -->
                     <div class="flex items-center gap-3">
-                        <div class="w-11 h-11 rounded-2xl bg-[#F3EBDD] border border-[#E5DAC7] flex items-center justify-center p-2 shadow-2xs shrink-0">
+                        <div class="w-11 h-11 rounded-2xl bg-[#FFFEFC] border border-[#E8E2D9] flex items-center justify-center p-2 shadow-[0_2px_10px_rgba(41,41,41,0.04)] shrink-0">
                             <img src="{{ asset('images/logo.svg') }}" alt="KOOTA SERVICES" class="w-full h-full object-contain">
                         </div>
                         <div>
                             <div class="flex items-center gap-1.5">
-                                <span class="text-xs sm:text-sm font-bold text-gray-900">{{ __('Tim Editorial KOOTA SERVICES') }}</span>
+                                <span class="text-xs sm:text-sm font-bold text-[#292929]">{{ __('Tim Editorial KOOTA SERVICES') }}</span>
                                 <svg class="w-4 h-4 text-[#ac0c0c] fill-current" viewBox="0 0 20 20">
                                     <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
                                 </svg>
                             </div>
-                            <p class="text-[11px] text-gray-500 font-medium">
+                            <p class="text-[11px] text-[#6F6A63] font-medium">
                                 {{ __('Ditinjau oleh Praktisi Sanitasi & Pengelolaan Fasilitas') }}
                             </p>
                         </div>
@@ -103,7 +103,7 @@
                         <a href="https://api.whatsapp.com/send?text={{ urlencode($post->title . ' - ' . url()->current()) }}" 
                            target="_blank"
                            rel="noopener noreferrer"
-                           class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#16a34a] hover:bg-[#15803d] text-white text-xs font-bold transition-all shadow-2xs hover:shadow-md active:scale-95"
+                           class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#16a34a] hover:bg-[#15803d] text-white text-xs font-bold transition-all shadow-[0_2px_10px_rgba(41,41,41,0.04)] hover:shadow-md active:scale-95"
                            title="Bagikan ke WhatsApp">
                             <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
                                 <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.699c.969.54 1.771.82 2.791.82 3.181 0 5.768-2.587 5.768-5.766.001-3.187-2.575-5.77-5.768-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86.173.086.275.073.376-.044.101-.116.433-.506.549-.68.116-.173.231-.145.39-.086s1.011.477 1.184.564.289.13.332.202c.043.073.043.419-.101.824z"/>
@@ -114,8 +114,8 @@
                         <!-- Copy Link -->
                         <button type="button" 
                                 @click="navigator.clipboard.writeText(window.location.href); copied = true; setTimeout(() => copied = false, 2500)"
-                                class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white hover:bg-[#F3EBDD] border border-[#E5DAC7] text-gray-700 text-xs font-semibold transition-all shadow-2xs active:scale-95">
-                            <svg class="w-4 h-4 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white hover:bg-[#EFEBE3] border border-[#E8E2D9] text-[#292929] text-xs font-semibold transition-all shadow-[0_2px_10px_rgba(41,41,41,0.04)] active:scale-95">
+                            <svg class="w-4 h-4 text-[#6F6A63]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
                             </svg>
                             <span x-text="copied ? '{{ __('Tersalin!') }}' : '{{ __('Salin Tautan') }}'"></span>
@@ -125,7 +125,7 @@
             </header>
 
             <!-- 3. Featured Image Showcase (High-End Frame) -->
-            <div class="mt-8 rounded-3xl overflow-hidden shadow-xl border border-[#E5DAC7] bg-gray-900 relative group">
+            <div class="mt-8 rounded-3xl overflow-hidden shadow-xl border border-[#E8E2D9] bg-gray-900 relative group">
                 <img src="{{ $post->image }}" 
                      alt="{{ $post->title }}" 
                      class="w-full h-[320px] sm:h-[440px] md:h-[500px] object-cover transition-transform duration-700 ease-out group-hover:scale-105">
@@ -151,7 +151,7 @@
 
 
                     <!-- Article Body Content with Editorial Typography -->
-                    <div class="bg-[#F3EBDD] p-7 sm:p-10 lg:p-12 rounded-3xl border border-[#E5DAC7] shadow-xs">
+                    <div class="bg-[#FFFEFC] p-7 sm:p-10 lg:p-12 rounded-3xl border border-[#E8E2D9] shadow-xs">
                         <div class="blog-rich-content">
                             @if(str_contains($post->content, '<p') || str_contains($post->content, '<h2'))
                                 {!! $post->content !!}
@@ -164,18 +164,18 @@
 
 
                         <!-- Article Tags & Share Strip -->
-                        <div class="pt-8 mt-8 border-t border-[#EFE9DF] flex flex-wrap items-center justify-between gap-4">
+                        <div class="pt-8 mt-8 border-t border-[#E8E2D9] flex flex-wrap items-center justify-between gap-4">
                             <!-- Tags -->
                             <div class="flex flex-wrap items-center gap-2">
-                                <span class="text-xs font-bold text-gray-400 uppercase tracking-wider">{{ __('Topik:') }}</span>
-                                <span class="px-3 py-1 rounded-lg bg-[#F2ECE1] text-gray-700 text-xs font-semibold">#{{ Str::slug($post->category) }}</span>
-                                <span class="px-3 py-1 rounded-lg bg-[#F2ECE1] text-gray-700 text-xs font-semibold">#KootaServices</span>
-                                <span class="px-3 py-1 rounded-lg bg-[#F2ECE1] text-gray-700 text-xs font-semibold">#SurabayaSidoarjoGresikBali</span>
+                                <span class="text-xs font-bold text-[#6F6A63] uppercase tracking-wider">{{ __('Topik:') }}</span>
+                                <span class="px-3 py-1 rounded-lg bg-[#EFEBE3] text-[#292929] text-xs font-semibold">#{{ Str::slug($post->category) }}</span>
+                                <span class="px-3 py-1 rounded-lg bg-[#EFEBE3] text-[#292929] text-xs font-semibold">#KootaServices</span>
+                                <span class="px-3 py-1 rounded-lg bg-[#EFEBE3] text-[#292929] text-xs font-semibold">#SurabayaSidoarjoGresikBali</span>
                             </div>
 
                             <!-- Bottom Share Button -->
                             <div class="flex items-center gap-2">
-                                <span class="text-xs text-gray-500 font-medium">{{ __('Suka artikel ini?') }}</span>
+                                <span class="text-xs text-[#6F6A63] font-medium">{{ __('Suka artikel ini?') }}</span>
                                 <a href="https://api.whatsapp.com/send?text={{ urlencode($post->title . ' - ' . url()->current()) }}" 
                                    target="_blank" 
                                    rel="noopener noreferrer"
@@ -187,15 +187,15 @@
                     </div>
 
                     <!-- Author Editorial Profile Card -->
-                    <div class="p-6 sm:p-8 rounded-3xl bg-[#F3EBDD] border border-[#E5DAC7] shadow-xs flex flex-col sm:flex-row items-center sm:items-start gap-5 text-center sm:text-left">
-                        <div class="w-14 h-14 rounded-2xl bg-[#F3EBDD] border border-[#E5DAC7] flex items-center justify-center p-2.5 shadow-xs shrink-0">
+                    <div class="p-6 sm:p-8 rounded-3xl bg-[#FFFEFC] border border-[#E8E2D9] shadow-xs flex flex-col sm:flex-row items-center sm:items-start gap-5 text-center sm:text-left">
+                        <div class="w-14 h-14 rounded-2xl bg-[#FFFEFC] border border-[#E8E2D9] flex items-center justify-center p-2.5 shadow-xs shrink-0">
                             <img src="{{ asset('images/logo.svg') }}" alt="KOOTA SERVICES" class="w-full h-full object-contain">
                         </div>
                         <div class="space-y-2">
                             <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-3">
-                                <h3 class="text-base font-bold text-gray-900">{{ __('Diterbitkan oleh KOOTA SERVICES') }}</h3>
+                                <h3 class="text-base font-bold text-[#292929]">{{ __('Diterbitkan oleh KOOTA SERVICES') }}</h3>
                             </div>
-                            <p class="text-xs text-gray-600 leading-relaxed">
+                            <p class="text-xs text-[#6F6A63] leading-relaxed">
                                 {{ __('KOOTA SERVICES adalah penyedia layanan terpadu profesional untuk Home Cleaning, Perbaikan Rumah, dan Pengangkutan Sampah berlisensi di Surabaya, Sidoarjo, Gresik, Bali, dan Jakarta. Seluruh artikel disusun berdasarkan pengalaman teknis nyata di lapangan.') }}
                             </p>
                         </div>
@@ -208,7 +208,7 @@
                     <div class="sticky top-20 space-y-6">
                         
                         <!-- 1. Consultation Direct Card (Branded & High Conversion) -->
-                        <div class="p-7 rounded-3xl bg-gradient-to-br from-[#ac0c0c] to-[#8f0a0a] text-white shadow-xl relative overflow-hidden space-y-5">
+                        <div class="p-7 rounded-3xl bg-[#ac0c0c] text-white shadow-sm relative overflow-hidden space-y-5">
                             <div class="absolute -right-10 -bottom-10 w-36 h-36 rounded-full bg-white/5 pointer-events-none"></div>
 
 
@@ -240,9 +240,9 @@
                         </div>
 
                         <!-- 2. Related Articles Card -->
-                        <div class="p-6 rounded-3xl bg-[#F3EBDD] border border-[#E5DAC7] shadow-xs space-y-4">
-                            <div class="flex items-center justify-between border-b border-[#EFE9DF] pb-3">
-                                <h3 class="text-sm font-bold text-gray-900">{{ __('Artikel Terkait Lainnya') }}</h3>
+                        <div class="p-6 rounded-3xl bg-[#FFFEFC] border border-[#E8E2D9] shadow-xs space-y-4">
+                            <div class="flex items-center justify-between border-b border-[#E8E2D9] pb-3">
+                                <h3 class="text-sm font-bold text-[#292929]">{{ __('Artikel Terkait Lainnya') }}</h3>
                                 <a href="{{ route('blog.index') }}" class="text-[11px] font-bold text-[#ac0c0c] hover:underline">
                                     {{ __('Lihat Semua') }} &rarr;
                                 </a>
@@ -251,37 +251,37 @@
                             <div class="space-y-4">
                                 @forelse($relatedPosts as $rel)
                                     <a href="{{ route('blog.show', $rel->slug) }}" class="group flex gap-3.5 items-start">
-                                        <div class="w-16 h-16 rounded-xl overflow-hidden bg-[#F2ECE1] shrink-0 border border-[#E5DAC7] relative">
+                                        <div class="w-16 h-16 rounded-xl overflow-hidden bg-[#EFEBE3] shrink-0 border border-[#E8E2D9] relative">
                                             <img src="{{ $rel->image }}" alt="{{ $rel->title }}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300">
                                         </div>
                                         <div class="space-y-1 min-w-0">
                                             <span class="text-[10px] font-extrabold text-[#ac0c0c] uppercase tracking-wider block">
                                                 {{ __($rel->category) }}
                                             </span>
-                                            <h4 class="text-xs font-bold text-gray-800 group-hover:text-[#ac0c0c] transition-colors line-clamp-2 leading-snug">
+                                            <h4 class="text-xs font-bold text-[#292929] group-hover:text-[#ac0c0c] transition-colors line-clamp-2 leading-snug">
                                                 {{ __($rel->title) }}
                                             </h4>
-                                            <p class="text-[10px] text-gray-400">
+                                            <p class="text-[10px] text-[#6F6A63]">
                                                 {{ $rel->published_at ? $rel->published_at->format('d M Y') : date('d M Y') }}
                                             </p>
                                         </div>
                                     </a>
                                 @empty
-                                    <p class="text-xs text-gray-400 py-3">{{ __('Belum ada artikel terkait lainnya.') }}</p>
+                                    <p class="text-xs text-[#6F6A63] py-3">{{ __('Belum ada artikel terkait lainnya.') }}</p>
                                 @endforelse
                             </div>
                         </div>
 
                         <!-- 3. Coverage Area Widget -->
-                        <div class="p-5 rounded-2xl bg-[#F3EBDD] border border-[#EFE9DF] text-xs text-gray-600 space-y-2">
-                            <div class="flex items-center gap-2 font-bold text-gray-900">
+                        <div class="p-5 rounded-2xl bg-[#FFFEFC] border border-[#E8E2D9] text-xs text-[#6F6A63] space-y-2">
+                            <div class="flex items-center gap-2 font-bold text-[#292929]">
                                 <svg class="w-4 h-4 text-[#ac0c0c]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
                                 </svg>
                                 <span>{{ __('Jangkauan Area Layanan') }}</span>
                             </div>
-                            <p class="text-[11px] leading-relaxed text-gray-500">
+                            <p class="text-[11px] leading-relaxed text-[#6F6A63]">
                                 Surabaya, Sidoarjo, Gresik, Bali (Denpasar & sekitarnya), dan DKI Jakarta.
                             </p>
                         </div>
@@ -292,13 +292,13 @@
             </div>
 
             <!-- 5. Bottom Section: More Articles Slider / Grid (Interactive Style) -->
-            <section class="mt-20 pt-12 border-t border-[#E5DAC7] space-y-8">
+            <section class="mt-20 pt-12 border-t border-[#E8E2D9] space-y-8">
                 <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
                     <div>
                         <span class="text-xs font-bold text-[#ac0c0c] uppercase tracking-wider block mb-1">
                             {{ __('Rekomendasi Bacaan') }}
                         </span>
-                        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0f172a] tracking-tight">
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#292929] tracking-tight">
                             {{ __('Jelajahi Artikel Lainnya') }}
                         </h2>
                     </div>

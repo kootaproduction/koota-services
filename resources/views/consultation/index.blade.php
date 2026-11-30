@@ -3,7 +3,7 @@
 @section('title', __('Konsultasi & Reservasi Layanan') . ' - KOOTA SERVICES')
 
 @section('content')
-    <div class="relative bg-white min-h-screen pb-24 pt-4 sm:pt-8" 
+    <div class="relative bg-[#FAF9F6] min-h-screen pb-24 pt-4 sm:pt-8" 
          x-data="{ 
             selectedService: '{{ old('service_type', $selectedService ?? 'Pembersihan Rumah') }}',
             scheduleChoice: 'Fleksibel',
@@ -27,13 +27,13 @@
          }">
         
         <!-- Subtle Top Ambient Glow -->
-        <div class="absolute inset-x-0 top-0 h-96 bg-gradient-to-b from-[#fef2f2]/60 via-[#f8fafc]/30 to-transparent pointer-events-none"></div>
+        
 
         <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
 
             <!-- Success State Toast / Banner -->
             @if(session('success'))
-                <div class="overflow-hidden rounded-3xl border border-emerald-300 bg-gradient-to-r from-emerald-50 via-teal-50/70 to-emerald-50 p-6 sm:p-8 shadow-xl shadow-emerald-900/5">
+                <div class="overflow-hidden rounded-3xl border border-[#E8E2D9] bg-[#F4F1EA] p-6 sm:p-8 shadow-xl shadow-emerald-900/5">
                     <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
                         <div class="space-y-1">
                             <h3 class="text-lg font-black text-emerald-950">{{ __('Permintaan Konsultasi Berhasil Terkirim!') }}</h3>
@@ -53,13 +53,13 @@
             @endif
 
             <!-- 1. Refined Editorial Header (Modern, Concise, Zero AI Fluff) -->
-            <div class="pt-2 sm:pt-4 pb-2 border-b border-[#E5DAC7]">
+            <div class="pt-2 sm:pt-4 pb-2 border-b border-[#E8E2D9]">
                 <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-6">
                     <div class="space-y-2 max-w-2xl">
-                        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0f172a] tracking-tight leading-tight">
+                        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#292929] tracking-tight leading-tight">
                             {{ __('Konsultasi & Reservasi') }}
                         </h1>
-                        <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
+                        <p class="text-sm sm:text-base text-[#6F6A63] leading-relaxed">
                             {{ __('Sampaikan kebutuhan perawatan properti Anda untuk mendapatkan estimasi biaya transparan dan jadwal survei gratis.') }}
                         </p>
                     </div>
@@ -75,7 +75,7 @@
                             </svg>
                             <span>{{ __('Konsultasi Cepat WhatsApp') }}</span>
                         </a>
-                        <span class="text-[11px] text-gray-500 font-medium lg:text-right">
+                        <span class="text-[11px] text-[#6F6A63] font-medium lg:text-right">
                             {{ __('Respon dalam hitungan menit • 0812-1759-7109') }}
                         </span>
                     </div>
@@ -91,11 +91,11 @@
                 <aside class="lg:col-span-4 space-y-6">
                     
                     <!-- Card 1: Live Support Consultant Card -->
-                    <div class="rounded-3xl border border-[#E5DAC7] bg-[#F3EBDD] p-6 sm:p-7 shadow-xs space-y-5">
+                    <div class="rounded-3xl border border-[#E8E2D9] bg-[#FFFEFC] p-6 sm:p-7 shadow-xs space-y-5">
                         
                         <!-- Consultant Header with Live Indicator -->
-                        <div class="pb-3 border-b border-[#EFE9DF]">
-                            <h3 class="text-base font-extrabold text-gray-900 leading-tight">
+                        <div class="pb-3 border-b border-[#E8E2D9]">
+                            <h3 class="text-base font-extrabold text-[#292929] leading-tight">
                                 {{ __('Konsultan Siaga KOOTA') }}
                             </h3>
                             <p class="text-[11px] font-bold text-emerald-600 mt-1">
@@ -103,7 +103,7 @@
                             </p>
                         </div>
 
-                        <p class="text-xs text-gray-600 leading-relaxed">
+                        <p class="text-xs text-[#6F6A63] leading-relaxed">
                             {{ __('Butuh konsultasi mendesak atau penawaran kontrak perusahaan? Tim konsultan kami siap merespon langsung.') }}
                         </p>
 
@@ -123,35 +123,35 @@
 
                         <!-- Email Direct -->
                         <a href="mailto:kootaproduction@gmail.com?subject=Konsultasi%20Layanan%20KOOTA%20SERVICES" 
-                           class="flex items-center justify-between gap-3 p-3.5 rounded-2xl bg-[#F3EBDD] border border-[#E5DAC7] hover:bg-[#EDE5D8] transition-all text-gray-700">
+                           class="flex items-center justify-between gap-3 p-3.5 rounded-2xl bg-[#FFFEFC] border border-[#E8E2D9] hover:bg-[#EFEBE3] transition-all text-[#292929]">
                             <div class="min-w-0">
-                                <span class="block text-[10px] font-bold uppercase tracking-wider text-gray-500">{{ __('Email Resmi') }}</span>
-                                <span class="block text-xs font-bold text-gray-900 truncate">kootaproduction@gmail.com</span>
+                                <span class="block text-[10px] font-bold uppercase tracking-wider text-[#6F6A63]">{{ __('Email Resmi') }}</span>
+                                <span class="block text-xs font-bold text-[#292929] truncate">kootaproduction@gmail.com</span>
                             </div>
-                            <span class="text-xs font-bold text-gray-500">&rarr;</span>
+                            <span class="text-xs font-bold text-[#6F6A63]">&rarr;</span>
                         </a>
 
                         <!-- Operating Hours Badge -->
-                        <div class="pt-3 border-t border-[#EFE9DF] flex items-center justify-between text-[11px] text-gray-500 font-medium">
+                        <div class="pt-3 border-t border-[#E8E2D9] flex items-center justify-between text-[11px] text-[#6F6A63] font-medium">
                             <span>{{ __('Jam Kerja Tim Survei:') }}</span>
-                            <span class="font-bold text-gray-800">07.30 – 21.00 WIB</span>
+                            <span class="font-bold text-[#292929]">07.30 – 21.00 WIB</span>
                         </div>
                     </div>
 
                     <!-- Card 2: 3 Core Guarantees & Why KOOTA -->
-                    <div class="rounded-3xl border border-[#E5DAC7] bg-[#F3EBDD] p-6 sm:p-7 shadow-xs space-y-4">
+                    <div class="rounded-3xl border border-[#E8E2D9] bg-[#FFFEFC] p-6 sm:p-7 shadow-xs space-y-4">
                         <h3 class="text-xs font-black uppercase tracking-wider text-[#ac0c0c]">
                             {{ __('Jaminan Layanan KOOTA') }}
                         </h3>
 
-                        <ul class="space-y-3.5 text-xs text-gray-700">
+                        <ul class="space-y-3.5 text-xs text-[#292929]">
                             <li class="flex items-start gap-3">
                                 <div class="w-6 h-6 rounded-lg bg-red-50 text-[#ac0c0c] flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">
                                     1
                                 </div>
                                 <div>
-                                    <span class="font-bold text-gray-900 block">{{ __('Estimasi Transparan & Terukur') }}</span>
-                                    <span class="text-gray-500 leading-relaxed">{{ __('Rincian material, volume pekerjaan, dan durasi kerja disepakati di awal tanpa biaya siluman.') }}</span>
+                                    <span class="font-bold text-[#292929] block">{{ __('Estimasi Transparan & Terukur') }}</span>
+                                    <span class="text-[#6F6A63] leading-relaxed">{{ __('Rincian material, volume pekerjaan, dan durasi kerja disepakati di awal tanpa biaya siluman.') }}</span>
                                 </div>
                             </li>
 
@@ -160,8 +160,8 @@
                                     2
                                 </div>
                                 <div>
-                                    <span class="font-bold text-gray-900 block">{{ __('Teknisi Terlatih & Berasuransi') }}</span>
-                                    <span class="text-gray-500 leading-relaxed">{{ __('Kru berseragam resmi dengan verifikasi identitas, SOP sanitasi ketat, dan perlengkapan safety.') }}</span>
+                                    <span class="font-bold text-[#292929] block">{{ __('Teknisi Terlatih & Berasuransi') }}</span>
+                                    <span class="text-[#6F6A63] leading-relaxed">{{ __('Kru berseragam resmi dengan verifikasi identitas, SOP sanitasi ketat, dan perlengkapan safety.') }}</span>
                                 </div>
                             </li>
 
@@ -170,15 +170,15 @@
                                     3
                                 </div>
                                 <div>
-                                    <span class="font-bold text-gray-900 block">{{ __('Garansi Hasil Rapi & Bersih') }}</span>
-                                    <span class="text-gray-500 leading-relaxed">{{ __('Pengerjaan ulang tanpa biaya tambahan bila hasil akhir belum memenuhi checklist kepuasan Anda.') }}</span>
+                                    <span class="font-bold text-[#292929] block">{{ __('Garansi Hasil Rapi & Bersih') }}</span>
+                                    <span class="text-[#6F6A63] leading-relaxed">{{ __('Pengerjaan ulang tanpa biaya tambahan bila hasil akhir belum memenuhi checklist kepuasan Anda.') }}</span>
                                 </div>
                             </li>
                         </ul>
                     </div>
 
                     <!-- Card 3: Coverage Area Strip -->
-                    <div class="rounded-3xl border border-[#E5DAC7] bg-gradient-to-br from-neutral-900 to-neutral-800 text-white p-6 shadow-md space-y-2">
+                    <div class="rounded-3xl border border-[#E8E2D9] bg-[#292929] text-white p-6 shadow-md space-y-2">
                         <span class="text-xs font-bold text-red-300 uppercase tracking-wider block">
                             {{ __('Wilayah Layanan Aktif') }}
                         </span>
@@ -188,28 +188,28 @@
                     </div>
 
                     <!-- Card 4: Quick Mini FAQ Accordion -->
-                    <div class="rounded-3xl border border-[#E5DAC7] bg-[#F3EBDD] p-6 shadow-xs space-y-3">
-                        <h4 class="text-xs font-black uppercase tracking-wider text-gray-800">
+                    <div class="rounded-3xl border border-[#E8E2D9] bg-[#FFFEFC] p-6 shadow-xs space-y-3">
+                        <h4 class="text-xs font-black uppercase tracking-wider text-[#292929]">
                             {{ __('Pertanyaan Umum (FAQ)') }}
                         </h4>
 
                         <div class="space-y-2 text-xs">
-                            <div class="border border-[#EFE9DF] rounded-xl overflow-hidden">
-                                <button type="button" @click="activeFaq = activeFaq === 1 ? null : 1" class="w-full p-3 text-left font-bold text-gray-800 flex items-center justify-between bg-[#F3EBDD] hover:bg-[#EDE5D8] transition-colors">
+                            <div class="border border-[#E8E2D9] rounded-xl overflow-hidden">
+                                <button type="button" @click="activeFaq = activeFaq === 1 ? null : 1" class="w-full p-3 text-left font-bold text-[#292929] flex items-center justify-between bg-[#FFFEFC] hover:bg-[#EFEBE3] transition-colors">
                                     <span>{{ __('Berapa lama estimasi biaya keluar?') }}</span>
-                                    <span class="text-gray-400 font-mono text-sm" x-text="activeFaq === 1 ? '−' : '+'"></span>
+                                    <span class="text-[#6F6A63] font-mono text-sm" x-text="activeFaq === 1 ? '−' : '+'"></span>
                                 </button>
-                                <div x-show="activeFaq === 1" x-collapse class="p-3 text-gray-600 leading-relaxed bg-white border-t border-[#EFE9DF]">
+                                <div x-show="activeFaq === 1" x-collapse class="p-3 text-[#6F6A63] leading-relaxed bg-white border-t border-[#E8E2D9]">
                                     {{ __('Untuk layanan standar, tim kami memberikan estimasi dalam waktu 15–30 menit via WhatsApp setelah spesifikasi properti diterima.') }}
                                 </div>
                             </div>
 
-                            <div class="border border-[#EFE9DF] rounded-xl overflow-hidden">
-                                <button type="button" @click="activeFaq = activeFaq === 2 ? null : 2" class="w-full p-3 text-left font-bold text-gray-800 flex items-center justify-between bg-[#F3EBDD] hover:bg-[#EDE5D8] transition-colors">
+                            <div class="border border-[#E8E2D9] rounded-xl overflow-hidden">
+                                <button type="button" @click="activeFaq = activeFaq === 2 ? null : 2" class="w-full p-3 text-left font-bold text-[#292929] flex items-center justify-between bg-[#FFFEFC] hover:bg-[#EFEBE3] transition-colors">
                                     <span>{{ __('Apakah survei lokasi berbayar?') }}</span>
-                                    <span class="text-gray-400 font-mono text-sm" x-text="activeFaq === 2 ? '−' : '+'"></span>
+                                    <span class="text-[#6F6A63] font-mono text-sm" x-text="activeFaq === 2 ? '−' : '+'"></span>
                                 </button>
-                                <div x-show="activeFaq === 2" x-collapse class="p-3 text-gray-600 leading-relaxed bg-white border-t border-[#EFE9DF]">
+                                <div x-show="activeFaq === 2" x-collapse class="p-3 text-[#6F6A63] leading-relaxed bg-white border-t border-[#E8E2D9]">
                                     {{ __('Survei lokasi 100% GRATIS dan tanpa ikatan komitmen untuk seluruh wilayah operasional utama kami.') }}
                                 </div>
                             </div>
@@ -224,21 +224,21 @@
                     <form action="{{ route('consultation.store') }}" 
                           method="POST" 
                           enctype="multipart/form-data" 
-                          class="rounded-3xl border border-[#E5DAC7] bg-[#F3EBDD] shadow-xl shadow-gray-200/50 overflow-hidden">
+                          class="rounded-3xl border border-[#E8E2D9] bg-[#FFFEFC] shadow-xl shadow-gray-200/50 overflow-hidden">
                         @csrf
 
                         <!-- Form Header Banner -->
-                        <div class="p-6 sm:p-8 bg-gradient-to-r from-red-50/50 via-[#f8fafc] to-white border-b border-[#EFE9DF] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div class="p-6 sm:p-8 bg-[#F4F1EA] border-b border-[#E8E2D9] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                             <div>
-                                <h2 class="text-xl sm:text-2xl font-black text-gray-900 tracking-tight">
+                                <h2 class="text-xl sm:text-2xl font-black text-[#292929] tracking-tight">
                                     {{ __('Formulir Pemesanan & Survei') }}
                                 </h2>
-                                <p class="text-xs sm:text-sm text-gray-500 mt-1">
+                                <p class="text-xs sm:text-sm text-[#6F6A63] mt-1">
                                     {{ __('Isi formulir di bawah ini untuk pencatatan jadwal tim dan penawaran estimasi biaya.') }}
                                 </p>
                             </div>
 
-                            <span class="text-[11px] font-bold text-gray-400 self-start sm:self-auto">
+                            <span class="text-[11px] font-bold text-[#6F6A63] self-start sm:self-auto">
                                 {{ __('Terenkripsi & Terlindungi') }}
                             </span>
                         </div>
@@ -252,11 +252,11 @@
                                 <div class="flex items-center justify-between">
                                     <div class="flex items-center gap-2">
                                         <span class="w-6 h-6 rounded-full bg-[#ac0c0c] text-white text-xs font-black flex items-center justify-center">1</span>
-                                        <h3 class="text-xs sm:text-sm font-black uppercase tracking-wider text-gray-900">
+                                        <h3 class="text-xs sm:text-sm font-black uppercase tracking-wider text-[#292929]">
                                             {{ __('Pilih Jenis Layanan Utama') }} <span class="text-red-500">*</span>
                                         </h3>
                                     </div>
-                                    <span class="text-[11px] text-gray-400 font-medium">{{ __('Klik salah satu opsi') }}</span>
+                                    <span class="text-[11px] text-[#6F6A63] font-medium">{{ __('Klik salah satu opsi') }}</span>
                                 </div>
 
                                 <input type="hidden" name="service_type" x-model="selectedService">
@@ -267,8 +267,8 @@
                                     <!-- 1. Home Cleaning Card (Clean Minimal, No Icon Box) -->
                                     <div @click="selectedService = 'Pembersihan Rumah'"
                                          :class="selectedService === 'Pembersihan Rumah' || selectedService === 'Home Cleaning' || selectedService === 'Cleaning Service'
-                                            ? 'border-[#ac0c0c] bg-gradient-to-br from-red-50/70 via-white to-red-50/30 ring-2 ring-[#ac0c0c]/20 shadow-md -translate-y-1'
-                                            : 'border-[#E5DAC7] bg-[#F3EBDD] hover:border-gray-300 hover:bg-white'"
+                                            ? 'border-[#ac0c0c] bg-[#EFEBE3] ring-2 ring-[#ac0c0c]/20 shadow-md -translate-y-1'
+                                            : 'border-[#E8E2D9] bg-[#FFFEFC] hover:border-[#E8E2D9] hover:bg-white'"
                                          class="relative rounded-2xl border p-5 cursor-pointer transition-all duration-200 flex flex-col justify-between min-h-[140px] group">
                                         
                                         <div class="flex items-center justify-between mb-2">
@@ -276,16 +276,16 @@
                                                 {{ __('Facility Service') }}
                                             </span>
                                             <span class="w-5 h-5 rounded-full flex items-center justify-center transition-all"
-                                                  :class="selectedService === 'Pembersihan Rumah' || selectedService === 'Home Cleaning' || selectedService === 'Cleaning Service' ? 'bg-[#ac0c0c] text-white shadow-sm' : 'border border-gray-300 text-transparent'">
+                                                  :class="selectedService === 'Pembersihan Rumah' || selectedService === 'Home Cleaning' || selectedService === 'Cleaning Service' ? 'bg-[#ac0c0c] text-white shadow-sm' : 'border border-[#E8E2D9] text-transparent'">
                                                 <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
                                             </span>
                                         </div>
 
                                         <div>
-                                            <h4 class="text-base font-black text-gray-900 group-hover:text-[#ac0c0c] transition-colors">
+                                            <h4 class="text-base font-black text-[#292929] group-hover:text-[#ac0c0c] transition-colors">
                                                 {{ __('Pembersihan Rumah') }}
                                             </h4>
-                                            <p class="text-xs text-gray-500 mt-1 leading-snug">
+                                            <p class="text-xs text-[#6F6A63] mt-1 leading-snug">
                                                 {{ __('Deep cleaning, sedot tungau, sanitasi kamar mandi & pascarenovasi.') }}
                                             </p>
                                         </div>
@@ -294,8 +294,8 @@
                                     <!-- 2. Home Repair Card (Clean Minimal, No Icon Box) -->
                                     <div @click="selectedService = 'Perbaikan Rumah'"
                                          :class="selectedService === 'Perbaikan Rumah' || selectedService === 'Jasa Tukang & Renovasi'
-                                            ? 'border-[#ac0c0c] bg-gradient-to-br from-red-50/70 via-white to-red-50/30 ring-2 ring-[#ac0c0c]/20 shadow-md -translate-y-1'
-                                            : 'border-[#E5DAC7] bg-[#F3EBDD] hover:border-gray-300 hover:bg-white'"
+                                            ? 'border-[#ac0c0c] bg-[#EFEBE3] ring-2 ring-[#ac0c0c]/20 shadow-md -translate-y-1'
+                                            : 'border-[#E8E2D9] bg-[#FFFEFC] hover:border-[#E8E2D9] hover:bg-white'"
                                          class="relative rounded-2xl border p-5 cursor-pointer transition-all duration-200 flex flex-col justify-between min-h-[140px] group">
                                         
                                         <div class="flex items-center justify-between mb-2">
@@ -303,16 +303,16 @@
                                                 {{ __('Tukang & Renovasi') }}
                                             </span>
                                             <span class="w-5 h-5 rounded-full flex items-center justify-center transition-all"
-                                                  :class="selectedService === 'Perbaikan Rumah' || selectedService === 'Jasa Tukang & Renovasi' ? 'bg-[#ac0c0c] text-white shadow-sm' : 'border border-gray-300 text-transparent'">
+                                                  :class="selectedService === 'Perbaikan Rumah' || selectedService === 'Jasa Tukang & Renovasi' ? 'bg-[#ac0c0c] text-white shadow-sm' : 'border border-[#E8E2D9] text-transparent'">
                                                 <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
                                             </span>
                                         </div>
 
                                         <div>
-                                            <h4 class="text-base font-black text-gray-900 group-hover:text-[#ac0c0c] transition-colors">
+                                            <h4 class="text-base font-black text-[#292929] group-hover:text-[#ac0c0c] transition-colors">
                                                 {{ __('Perbaikan Rumah') }}
                                             </h4>
-                                            <p class="text-xs text-gray-500 mt-1 leading-snug">
+                                            <p class="text-xs text-[#6F6A63] mt-1 leading-snug">
                                                 {{ __('Pipa bocor, atap rembes, cat dinding, kelistrikan & kusen.') }}
                                             </p>
                                         </div>
@@ -321,8 +321,8 @@
                                     <!-- 3. Waste Management Card (Clean Minimal, No Icon Box) -->
                                     <div @click="selectedService = 'Pengangkutan Sampah'"
                                          :class="selectedService === 'Pengangkutan Sampah'
-                                            ? 'border-[#ac0c0c] bg-gradient-to-br from-red-50/70 via-white to-red-50/30 ring-2 ring-[#ac0c0c]/20 shadow-md -translate-y-1'
-                                            : 'border-[#E5DAC7] bg-[#F3EBDD] hover:border-gray-300 hover:bg-white'"
+                                            ? 'border-[#ac0c0c] bg-[#EFEBE3] ring-2 ring-[#ac0c0c]/20 shadow-md -translate-y-1'
+                                            : 'border-[#E8E2D9] bg-[#FFFEFC] hover:border-[#E8E2D9] hover:bg-white'"
                                          class="relative rounded-2xl border p-5 cursor-pointer transition-all duration-200 flex flex-col justify-between min-h-[140px] group">
                                         
                                         <div class="flex items-center justify-between mb-2">
@@ -330,16 +330,16 @@
                                                 {{ __('Limbah & Puing') }}
                                             </span>
                                             <span class="w-5 h-5 rounded-full flex items-center justify-center transition-all"
-                                                  :class="selectedService === 'Pengangkutan Sampah' ? 'bg-[#ac0c0c] text-white shadow-sm' : 'border border-gray-300 text-transparent'">
+                                                  :class="selectedService === 'Pengangkutan Sampah' ? 'bg-[#ac0c0c] text-white shadow-sm' : 'border border-[#E8E2D9] text-transparent'">
                                                 <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
                                             </span>
                                         </div>
 
                                         <div>
-                                            <h4 class="text-base font-black text-gray-900 group-hover:text-[#ac0c0c] transition-colors">
+                                            <h4 class="text-base font-black text-[#292929] group-hover:text-[#ac0c0c] transition-colors">
                                                 {{ __('Pengangkutan Sampah') }}
                                             </h4>
-                                            <p class="text-xs text-gray-500 mt-1 leading-snug">
+                                            <p class="text-xs text-[#6F6A63] mt-1 leading-snug">
                                                 {{ __('Sampah residensial, kafe/resto, puing semen & kayu sisa renovasi.') }}
                                             </p>
                                         </div>
@@ -351,10 +351,10 @@
                             <!-- ============================================== -->
                             <!-- STEP 2: LOKASI & JENIS PROPERTI               -->
                             <!-- ============================================== -->
-                            <div class="space-y-5 pt-8 border-t border-[#EFE9DF]">
+                            <div class="space-y-5 pt-8 border-t border-[#E8E2D9]">
                                 <div class="flex items-center gap-2">
                                     <span class="w-6 h-6 rounded-full bg-[#ac0c0c] text-white text-xs font-black flex items-center justify-center">2</span>
-                                    <h3 class="text-xs sm:text-sm font-black uppercase tracking-wider text-gray-900">
+                                    <h3 class="text-xs sm:text-sm font-black uppercase tracking-wider text-[#292929]">
                                         {{ __('Informasi Properti & Lokasi') }} <span class="text-red-500">*</span>
                                     </h3>
                                 </div>
@@ -362,10 +362,10 @@
                                 <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
                                     <!-- Lokasi Kota -->
                                     <div class="space-y-1.5">
-                                        <label class="block text-xs font-bold text-gray-800">
+                                        <label class="block text-xs font-bold text-[#292929]">
                                             {{ __('Kota Operasional') }} <span class="text-red-500">*</span>
                                         </label>
-                                        <select name="location" required class="w-full px-4 py-3 rounded-2xl border border-[#E5DAC7] bg-white text-xs sm:text-sm text-gray-900 font-medium focus:bg-[#F3EBDD] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none">
+                                        <select name="location" required class="w-full px-4 py-3 rounded-2xl border border-[#E8E2D9] bg-white text-xs sm:text-sm text-[#292929] font-medium focus:bg-[#FFFEFC] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none">
                                             <option value="Surabaya" {{ old('location') === 'Surabaya' ? 'selected' : '' }}>Surabaya</option>
                                             <option value="Sidoarjo" {{ old('location') === 'Sidoarjo' ? 'selected' : '' }}>Sidoarjo</option>
                                             <option value="Gresik" {{ old('location') === 'Gresik' ? 'selected' : '' }}>Gresik</option>
@@ -378,10 +378,10 @@
 
                                     <!-- Jenis Properti -->
                                     <div class="space-y-1.5">
-                                        <label class="block text-xs font-bold text-gray-800">
+                                        <label class="block text-xs font-bold text-[#292929]">
                                             {{ __('Tipe Properti / Bangunan') }} <span class="text-red-500">*</span>
                                         </label>
-                                        <select name="property_type" required class="w-full px-4 py-3 rounded-2xl border border-[#E5DAC7] bg-white text-xs sm:text-sm text-gray-900 font-medium focus:bg-[#F3EBDD] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none">
+                                        <select name="property_type" required class="w-full px-4 py-3 rounded-2xl border border-[#E8E2D9] bg-white text-xs sm:text-sm text-[#292929] font-medium focus:bg-[#FFFEFC] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none">
                                             <option value="Rumah Tinggal / Hunian" {{ old('property_type') === 'Rumah Tinggal / Hunian' ? 'selected' : '' }}>{{ __('Rumah Tinggal / Residensial') }}</option>
                                             <option value="Apartemen / Studio" {{ old('property_type') === 'Apartemen / Studio' ? 'selected' : '' }}>{{ __('Apartemen / Studio') }}</option>
                                             <option value="Ruko / Tempat Usaha" {{ old('property_type') === 'Ruko / Tempat Usaha' ? 'selected' : '' }}>{{ __('Ruko / Kantor Ruko') }}</option>
@@ -396,11 +396,11 @@
 
                                 <!-- Alamat Lengkap -->
                                 <div class="space-y-1.5">
-                                    <label class="block text-xs font-bold text-gray-800">
+                                    <label class="block text-xs font-bold text-[#292929]">
                                         {{ __('Alamat Lengkap Lokasi Properti') }}
-                                        <span class="text-gray-400 font-normal">({{ __('Nama jalan, nomor rumah/unit, RT/RW, kelurahan/kecamatan') }})</span>
+                                        <span class="text-[#6F6A63] font-normal">({{ __('Nama jalan, nomor rumah/unit, RT/RW, kelurahan/kecamatan') }})</span>
                                     </label>
-                                    <textarea name="address" rows="2" placeholder="Contoh: Jl. Mayjen Sungkono No. 45, Dukuh Pakis, Surabaya Barat (Dekat Bundaran Satelit)..." class="w-full px-4 py-3 rounded-2xl border border-[#E5DAC7] bg-white text-xs sm:text-sm text-gray-900 font-medium focus:bg-[#F3EBDD] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none leading-relaxed">{{ old('address') }}</textarea>
+                                    <textarea name="address" rows="2" placeholder="Contoh: Jl. Mayjen Sungkono No. 45, Dukuh Pakis, Surabaya Barat (Dekat Bundaran Satelit)..." class="w-full px-4 py-3 rounded-2xl border border-[#E8E2D9] bg-white text-xs sm:text-sm text-[#292929] font-medium focus:bg-[#FFFEFC] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none leading-relaxed">{{ old('address') }}</textarea>
                                     @error('address') <span class="text-[11px] text-red-600 block">{{ $message }}</span> @enderror
                                 </div>
                             </div>
@@ -408,10 +408,10 @@
                             <!-- ============================================== -->
                             <!-- STEP 3: DATA PEMOHON & ESTIMASI JADWAL         -->
                             <!-- ============================================== -->
-                            <div class="space-y-5 pt-8 border-t border-[#EFE9DF]">
+                            <div class="space-y-5 pt-8 border-t border-[#E8E2D9]">
                                 <div class="flex items-center gap-2">
                                     <span class="w-6 h-6 rounded-full bg-[#ac0c0c] text-white text-xs font-black flex items-center justify-center">3</span>
-                                    <h3 class="text-xs sm:text-sm font-black uppercase tracking-wider text-gray-900">
+                                    <h3 class="text-xs sm:text-sm font-black uppercase tracking-wider text-[#292929]">
                                         {{ __('Informasi Pemohon & Jadwal Survei') }} <span class="text-red-500">*</span>
                                     </h3>
                                 </div>
@@ -419,19 +419,19 @@
                                 <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
                                     <!-- Nama Pemohon -->
                                     <div class="space-y-1.5">
-                                        <label class="block text-xs font-bold text-gray-800">
+                                        <label class="block text-xs font-bold text-[#292929]">
                                             {{ __('Nama Lengkap / Instansi') }} <span class="text-red-500">*</span>
                                         </label>
-                                        <input type="text" name="name" value="{{ old('name') }}" required placeholder="Contoh: Bpk. Hendra Gunawan" class="w-full px-4 py-3 rounded-2xl border border-[#E5DAC7] bg-white text-xs sm:text-sm text-gray-900 font-medium focus:bg-[#F3EBDD] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none">
+                                        <input type="text" name="name" value="{{ old('name') }}" required placeholder="Contoh: Bpk. Hendra Gunawan" class="w-full px-4 py-3 rounded-2xl border border-[#E8E2D9] bg-white text-xs sm:text-sm text-[#292929] font-medium focus:bg-[#FFFEFC] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none">
                                         @error('name') <span class="text-[11px] text-red-600 block">{{ $message }}</span> @enderror
                                     </div>
 
                                     <!-- Nomor WhatsApp -->
                                     <div class="space-y-1.5">
-                                        <label class="block text-xs font-bold text-gray-800">
+                                        <label class="block text-xs font-bold text-[#292929]">
                                             {{ __('Nomor WhatsApp Aktif') }} <span class="text-red-500">*</span>
                                         </label>
-                                        <input type="tel" name="whatsapp" value="{{ old('whatsapp') }}" required placeholder="0812-xxxx-xxxx" class="w-full px-4 py-3 rounded-2xl border border-[#E5DAC7] bg-white text-xs sm:text-sm text-gray-900 font-medium focus:bg-[#F3EBDD] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none">
+                                        <input type="tel" name="whatsapp" value="{{ old('whatsapp') }}" required placeholder="0812-xxxx-xxxx" class="w-full px-4 py-3 rounded-2xl border border-[#E8E2D9] bg-white text-xs sm:text-sm text-[#292929] font-medium focus:bg-[#FFFEFC] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none">
                                         @error('whatsapp') <span class="text-[11px] text-red-600 block">{{ $message }}</span> @enderror
                                     </div>
                                 </div>
@@ -439,32 +439,32 @@
                                 <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
                                     <!-- Email -->
                                     <div class="space-y-1.5">
-                                        <label class="block text-xs font-bold text-gray-800">
+                                        <label class="block text-xs font-bold text-[#292929]">
                                             {{ __('Alamat Email') }} <span class="text-red-500">*</span>
                                         </label>
-                                        <input type="email" name="email" value="{{ old('email') }}" required placeholder="email@perusahaan.com" class="w-full px-4 py-3 rounded-2xl border border-[#E5DAC7] bg-white text-xs sm:text-sm text-gray-900 font-medium focus:bg-[#F3EBDD] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none">
+                                        <input type="email" name="email" value="{{ old('email') }}" required placeholder="email@perusahaan.com" class="w-full px-4 py-3 rounded-2xl border border-[#E8E2D9] bg-white text-xs sm:text-sm text-[#292929] font-medium focus:bg-[#FFFEFC] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none">
                                         @error('email') <span class="text-[11px] text-red-600 block">{{ $message }}</span> @enderror
                                     </div>
 
                                     <!-- Pilihan Preferensi Waktu Kunjungan (Clean Buttons, No Emojis) -->
                                     <div class="space-y-1.5">
-                                        <label class="block text-xs font-bold text-gray-800">
+                                        <label class="block text-xs font-bold text-[#292929]">
                                             {{ __('Preferensi Waktu Layanan / Survei') }}
                                         </label>
                                         
                                         <div class="grid grid-cols-3 gap-2">
                                             <button type="button" @click="scheduleChoice = 'Hari Ini'"
-                                                    :class="scheduleChoice === 'Hari Ini' ? 'bg-[#ac0c0c] text-white font-bold border-[#ac0c0c] shadow-xs' : 'bg-[#F3EBDD] text-gray-700 border-[#E5DAC7] hover:bg-[#EDE5D8]'"
+                                                    :class="scheduleChoice === 'Hari Ini' ? 'bg-[#ac0c0c] text-white font-bold border-[#ac0c0c] shadow-xs' : 'bg-[#FFFEFC] text-[#292929] border-[#E8E2D9] hover:bg-[#EFEBE3]'"
                                                     class="py-2.5 px-2 rounded-xl border text-xs text-center font-medium transition-all">
                                                 {{ __('Hari Ini') }}
                                             </button>
                                             <button type="button" @click="scheduleChoice = 'Besok'"
-                                                    :class="scheduleChoice === 'Besok' ? 'bg-[#ac0c0c] text-white font-bold border-[#ac0c0c] shadow-xs' : 'bg-[#F3EBDD] text-gray-700 border-[#E5DAC7] hover:bg-[#EDE5D8]'"
+                                                    :class="scheduleChoice === 'Besok' ? 'bg-[#ac0c0c] text-white font-bold border-[#ac0c0c] shadow-xs' : 'bg-[#FFFEFC] text-[#292929] border-[#E8E2D9] hover:bg-[#EFEBE3]'"
                                                     class="py-2.5 px-2 rounded-xl border text-xs text-center font-medium transition-all">
                                                 {{ __('Besok') }}
                                             </button>
                                             <button type="button" @click="scheduleChoice = 'Fleksibel'"
-                                                    :class="scheduleChoice === 'Fleksibel' ? 'bg-[#ac0c0c] text-white font-bold border-[#ac0c0c] shadow-xs' : 'bg-[#F3EBDD] text-gray-700 border-[#E5DAC7] hover:bg-[#EDE5D8]'"
+                                                    :class="scheduleChoice === 'Fleksibel' ? 'bg-[#ac0c0c] text-white font-bold border-[#ac0c0c] shadow-xs' : 'bg-[#FFFEFC] text-[#292929] border-[#E8E2D9] hover:bg-[#EFEBE3]'"
                                                     class="py-2.5 px-2 rounded-xl border text-xs text-center font-medium transition-all">
                                                 {{ __('Fleksibel') }}
                                             </button>
@@ -476,31 +476,31 @@
                             <!-- ============================================== -->
                             <!-- STEP 4: UPLOAD FOTO & CATATAN KEBUTUHAN       -->
                             <!-- ============================================== -->
-                            <div class="space-y-5 pt-8 border-t border-[#EFE9DF]">
+                            <div class="space-y-5 pt-8 border-t border-[#E8E2D9]">
                                 <div class="flex items-center gap-2">
                                     <span class="w-6 h-6 rounded-full bg-[#ac0c0c] text-white text-xs font-black flex items-center justify-center">4</span>
-                                    <h3 class="text-xs sm:text-sm font-black uppercase tracking-wider text-gray-900">
+                                    <h3 class="text-xs sm:text-sm font-black uppercase tracking-wider text-[#292929]">
                                         {{ __('Foto Kondisi & Detail Kebutuhan') }}
                                     </h3>
                                 </div>
 
                                 <!-- Photo Upload Dropzone with Live Preview (Clean & Minimal) -->
                                 <div class="space-y-2">
-                                    <label class="block text-xs font-bold text-gray-800 flex items-center justify-between">
-                                        <span>{{ __('Foto Lokasi / Kerusakan / Area Layanan') }} <span class="text-gray-400 font-normal">({{ __('Opsional, Max 5MB') }})</span></span>
-                                        <span class="text-[11px] text-gray-400">JPG, PNG, WEBP</span>
+                                    <label class="block text-xs font-bold text-[#292929] flex items-center justify-between">
+                                        <span>{{ __('Foto Lokasi / Kerusakan / Area Layanan') }} <span class="text-[#6F6A63] font-normal">({{ __('Opsional, Max 5MB') }})</span></span>
+                                        <span class="text-[11px] text-[#6F6A63]">JPG, PNG, WEBP</span>
                                     </label>
 
-                                    <div class="relative rounded-2xl border-2 border-dashed border-gray-300 bg-[#F3EBDD] hover:bg-[#F3EBDD] transition-colors p-6 text-center">
+                                    <div class="relative rounded-2xl border-2 border-dashed border-[#E8E2D9] bg-[#FFFEFC] hover:bg-[#EFEBE3] transition-colors p-6 text-center">
                                         
                                         <!-- Template when image is selected -->
                                         <template x-if="photoPreview">
                                             <div class="space-y-3">
-                                                <div class="relative inline-block mx-auto rounded-xl overflow-hidden border border-[#E5DAC7] shadow-sm max-h-48">
+                                                <div class="relative inline-block mx-auto rounded-xl overflow-hidden border border-[#E8E2D9] shadow-sm max-h-48">
                                                     <img :src="photoPreview" alt="{{ __('Preview Foto') }}" class="h-44 w-auto object-cover rounded-xl">
                                                 </div>
                                                 <div class="flex items-center justify-center gap-3">
-                                                    <span class="text-xs font-semibold text-gray-700 truncate max-w-xs" x-text="photoName + ' (' + photoSize + ')'"></span>
+                                                    <span class="text-xs font-semibold text-[#292929] truncate max-w-xs" x-text="photoName + ' (' + photoSize + ')'"></span>
                                                     <button type="button" @click="removePhoto()" class="text-xs font-bold text-red-600 hover:text-red-700 underline">
                                                         {{ __('Hapus Foto') }}
                                                     </button>
@@ -511,10 +511,10 @@
                                         <!-- Template when no image is selected -->
                                         <template x-if="!photoPreview">
                                             <div class="space-y-1 cursor-pointer py-2" @click="$refs.photoInput.click()">
-                                                <p class="text-xs sm:text-sm font-bold text-gray-800">
+                                                <p class="text-xs sm:text-sm font-bold text-[#292929]">
                                                     {{ __('Klik untuk Mengunggah Foto') }}
                                                 </p>
-                                                <p class="text-[11px] text-gray-500">
+                                                <p class="text-[11px] text-[#6F6A63]">
                                                     {{ __('Lampirkan foto area yang kotor, bocor, rusak, atau tumpukan sampah untuk estimasi biaya kilat.') }}
                                                 </p>
                                             </div>
@@ -533,28 +533,28 @@
 
                                 <!-- Catatan Detail Kebutuhan -->
                                 <div class="space-y-1.5">
-                                    <label class="block text-xs font-bold text-gray-800">
+                                    <label class="block text-xs font-bold text-[#292929]">
                                         {{ __('Catatan Spesifik Kebutuhan & Kendala Properti') }}
                                     </label>
-                                    <textarea name="notes" rows="4" placeholder="Ceritakan detail kendala (misal: luas ruangan perkiraan, jumlah kamar mandi berkerak, pipa plafon bocor aktif, atau volume sampah yang perlu diangkut)..." class="w-full px-4 py-3 rounded-2xl border border-[#E5DAC7] bg-white text-xs sm:text-sm text-gray-900 font-medium focus:bg-[#F3EBDD] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none leading-relaxed">{{ old('notes', request('notes')) }}</textarea>
+                                    <textarea name="notes" rows="4" placeholder="Ceritakan detail kendala (misal: luas ruangan perkiraan, jumlah kamar mandi berkerak, pipa plafon bocor aktif, atau volume sampah yang perlu diangkut)..." class="w-full px-4 py-3 rounded-2xl border border-[#E8E2D9] bg-white text-xs sm:text-sm text-[#292929] font-medium focus:bg-[#FFFEFC] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none leading-relaxed">{{ old('notes', request('notes')) }}</textarea>
                                 </div>
                             </div>
 
                             <!-- ============================================== -->
                             <!-- STEP 5: SUBMISSION & CONFIRMATION              -->
                             <!-- ============================================== -->
-                            <div class="pt-8 border-t border-[#EFE9DF] space-y-4">
-                                <div class="p-4 rounded-2xl bg-[#F3EBDD] border border-[#EFE9DF] text-[11px] sm:text-xs text-gray-600 leading-relaxed">
+                            <div class="pt-8 border-t border-[#E8E2D9] space-y-4">
+                                <div class="p-4 rounded-2xl bg-[#FFFEFC] border border-[#E8E2D9] text-[11px] sm:text-xs text-[#6F6A63] leading-relaxed">
                                     {{ __('Data pemohon dijamin aman dan hanya digunakan oleh tim teknis KOOTA SERVICES untuk kebutuhan estimasi biaya serta konfirmasi jadwal survei lokasi.') }}
                                 </div>
 
                                 <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
-                                    <p class="text-xs text-gray-500 text-center sm:text-left">
+                                    <p class="text-xs text-[#6F6A63] text-center sm:text-left">
                                         {{ __('Estimasi biaya & konfirmasi akan dikirim ke WhatsApp Anda.') }}
                                     </p>
 
                                     <button type="submit" 
-                                            class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-2xl bg-gradient-to-r from-[#ac0c0c] to-[#8f0a0a] hover:brightness-110 text-white font-black text-xs sm:text-sm shadow-xl shadow-red-950/20 hover:shadow-2xl hover:shadow-red-900/30 transition-all hover:-translate-y-0.5 active:scale-95">
+                                            class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-2xl bg-[#ac0c0c] hover:bg-[#8f0a0a] hover:brightness-110 text-white font-black text-xs sm:text-sm shadow-xl shadow-red-950/20 hover:shadow-2xl hover:shadow-red-900/30 transition-all hover:-translate-y-0.5 active:scale-95">
                                         <span>{{ __('Kirim Permintaan Konsultasi & Jadwalkan Survei') }} &rarr;</span>
                                     </button>
                                 </div>
