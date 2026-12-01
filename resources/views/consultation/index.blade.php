@@ -22,14 +22,13 @@
                 this.photoName = '';
                 this.photoSize = '';
                 this.$refs.photoInput.value = '';
-            },
-            activeFaq: null
+            }
          }">
         
         <!-- Subtle Top Ambient Glow -->
         
 
-        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+        <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
 
             <!-- Success State Toast / Banner -->
             @if(session('success'))
@@ -52,147 +51,18 @@
                 </div>
             @endif
 
-            <!-- 1. Refined Editorial Header (Modern, Concise, Zero AI Fluff) -->
-            <div class="pt-2 sm:pt-4 pb-2 border-b border-[#E8E2D9]">
-                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-6">
-                    <div class="space-y-2 max-w-2xl">
-                        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#292929] tracking-tight leading-tight">
-                            {{ __('Konsultasi & Reservasi') }}
-                        </h1>
-                        <p class="text-sm sm:text-base text-[#6F6A63] leading-relaxed">
-                            {{ __('Sampaikan kebutuhan perawatan properti Anda untuk mendapatkan estimasi biaya transparan dan jadwal survei gratis.') }}
-                        </p>
-                    </div>
-
-                    </div>
-
-                </div>
-
-
+            <!-- 1. Refined Editorial Header -->
+            <div class="pt-2 sm:pt-4 text-center space-y-2 max-w-2xl mx-auto">
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#292929] tracking-tight leading-tight">
+                    {{ __('Konsultasi & Reservasi') }}
+                </h1>
+                <p class="text-sm sm:text-base text-[#6F6A63] leading-relaxed">
+                    {{ __('Sampaikan kebutuhan perawatan properti Anda untuk mendapatkan estimasi biaya transparan dan jadwal survei gratis.') }}
+                </p>
             </div>
 
-            <!-- 2. Main 12-Column Layout Grid -->
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
-
-                <!-- Left Column: Support Desk & Authority Info (4 Cols) -->
-                <aside class="lg:col-span-4 space-y-6">
-                    
-                    <!-- Card 1: Live Support Consultant Card -->
-                    <div class="rounded-3xl border border-[#E8E2D9] bg-[#FFFEFC] p-6 sm:p-7 shadow-xs space-y-5">
-                        
-                        <!-- Consultant Header with Live Indicator -->
-                        <div class="pb-3 border-b border-[#E8E2D9]">
-                            <h3 class="text-base font-extrabold text-[#292929] leading-tight">
-                                {{ __('Konsultan Siaga KOOTA') }}
-                            </h3>
-                            <p class="text-[11px] font-bold text-emerald-600 mt-1">
-                                {{ __('Online & Siap Membantu') }}
-                            </p>
-                        </div>
-
-                        <p class="text-xs text-[#6F6A63] leading-relaxed">
-                            {{ __('Butuh konsultasi mendesak atau penawaran kontrak perusahaan? Tim konsultan kami siap merespon langsung.') }}
-                        </p>
-
-                        <!-- Email Direct -->
-                        <a href="mailto:kootaproduction@gmail.com?subject=Konsultasi%20Layanan%20KOOTA%20SERVICES" 
-                           class="flex items-center justify-between gap-3 p-3.5 rounded-2xl bg-[#FFFEFC] border border-[#E8E2D9] hover:bg-[#EFEBE3] transition-all text-[#292929]">
-                            <div class="min-w-0">
-                                <span class="block text-[10px] font-bold uppercase tracking-wider text-[#6F6A63]">{{ __('Email Resmi') }}</span>
-                                <span class="block text-xs font-bold text-[#292929] truncate">kootaproduction@gmail.com</span>
-                            </div>
-                            <span class="text-xs font-bold text-[#6F6A63]">&rarr;</span>
-                        </a>
-
-                        <!-- Operating Hours Badge -->
-                        <div class="pt-3 border-t border-[#E8E2D9] flex items-center justify-between text-[11px] text-[#6F6A63] font-medium">
-                            <span>{{ __('Jam Kerja Tim Survei:') }}</span>
-                            <span class="font-bold text-[#292929]">07.30 – 21.00 WIB</span>
-                        </div>
-                    </div>
-
-                    <!-- Card 2: 3 Core Guarantees & Why KOOTA -->
-                    <div class="rounded-3xl border border-[#E8E2D9] bg-[#FFFEFC] p-6 sm:p-7 shadow-xs space-y-4">
-                        <h3 class="text-xs font-black uppercase tracking-wider text-[#ac0c0c]">
-                            {{ __('Jaminan Layanan KOOTA') }}
-                        </h3>
-
-                        <ul class="space-y-3.5 text-xs text-[#292929]">
-                            <li class="flex items-start gap-3">
-                                <div class="w-6 h-6 rounded-lg bg-red-50 text-[#ac0c0c] flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">
-                                    1
-                                </div>
-                                <div>
-                                    <span class="font-bold text-[#292929] block">{{ __('Estimasi Transparan & Terukur') }}</span>
-                                    <span class="text-[#6F6A63] leading-relaxed">{{ __('Rincian material, volume pekerjaan, dan durasi kerja disepakati di awal tanpa biaya siluman.') }}</span>
-                                </div>
-                            </li>
-
-                            <li class="flex items-start gap-3">
-                                <div class="w-6 h-6 rounded-lg bg-red-50 text-[#ac0c0c] flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">
-                                    2
-                                </div>
-                                <div>
-                                    <span class="font-bold text-[#292929] block">{{ __('Teknisi Terlatih & Berasuransi') }}</span>
-                                    <span class="text-[#6F6A63] leading-relaxed">{{ __('Kru berseragam resmi dengan verifikasi identitas, SOP sanitasi ketat, dan perlengkapan safety.') }}</span>
-                                </div>
-                            </li>
-
-                            <li class="flex items-start gap-3">
-                                <div class="w-6 h-6 rounded-lg bg-red-50 text-[#ac0c0c] flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">
-                                    3
-                                </div>
-                                <div>
-                                    <span class="font-bold text-[#292929] block">{{ __('Garansi Hasil Rapi & Bersih') }}</span>
-                                    <span class="text-[#6F6A63] leading-relaxed">{{ __('Pengerjaan ulang tanpa biaya tambahan bila hasil akhir belum memenuhi checklist kepuasan Anda.') }}</span>
-                                </div>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <!-- Card 3: Coverage Area Strip -->
-                    <div class="rounded-3xl border border-[#E8E2D9] bg-[#292929] text-white p-6 shadow-md space-y-2">
-                        <span class="text-xs font-bold text-red-300 uppercase tracking-wider block">
-                            {{ __('Wilayah Layanan Aktif') }}
-                        </span>
-                        <p class="text-xs text-gray-300 leading-relaxed">
-                            {{ __('Surabaya, Sidoarjo, Gresik, Bali (Denpasar, Badung, Sanur), dan DKI Jakarta.') }}
-                        </p>
-                    </div>
-
-                    <!-- Card 4: Quick Mini FAQ Accordion -->
-                    <div class="rounded-3xl border border-[#E8E2D9] bg-[#FFFEFC] p-6 shadow-xs space-y-3">
-                        <h4 class="text-xs font-black uppercase tracking-wider text-[#292929]">
-                            {{ __('Pertanyaan Umum (FAQ)') }}
-                        </h4>
-
-                        <div class="space-y-2 text-xs">
-                            <div class="border border-[#E8E2D9] rounded-xl overflow-hidden">
-                                <button type="button" @click="activeFaq = activeFaq === 1 ? null : 1" class="w-full p-3 text-left font-bold text-[#292929] flex items-center justify-between bg-[#FFFEFC] hover:bg-[#EFEBE3] transition-colors">
-                                    <span>{{ __('Berapa lama estimasi biaya keluar?') }}</span>
-                                    <span class="text-[#6F6A63] font-mono text-sm" x-text="activeFaq === 1 ? '−' : '+'"></span>
-                                </button>
-                                <div x-show="activeFaq === 1" x-collapse class="p-3 text-[#6F6A63] leading-relaxed bg-white border-t border-[#E8E2D9]">
-                                    {{ __('Untuk layanan standar, tim kami memberikan estimasi dalam waktu 15–30 menit via WhatsApp setelah spesifikasi properti diterima.') }}
-                                </div>
-                            </div>
-
-                            <div class="border border-[#E8E2D9] rounded-xl overflow-hidden">
-                                <button type="button" @click="activeFaq = activeFaq === 2 ? null : 2" class="w-full p-3 text-left font-bold text-[#292929] flex items-center justify-between bg-[#FFFEFC] hover:bg-[#EFEBE3] transition-colors">
-                                    <span>{{ __('Apakah survei lokasi berbayar?') }}</span>
-                                    <span class="text-[#6F6A63] font-mono text-sm" x-text="activeFaq === 2 ? '−' : '+'"></span>
-                                </button>
-                                <div x-show="activeFaq === 2" x-collapse class="p-3 text-[#6F6A63] leading-relaxed bg-white border-t border-[#E8E2D9]">
-                                    {{ __('Survei lokasi 100% GRATIS dan tanpa ikatan komitmen untuk seluruh wilayah operasional utama kami.') }}
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                </aside>
-
-                <!-- Right Column: Interactive Consultation & Booking Form (8 Cols) -->
-                <div class="lg:col-span-8">
+            <!-- 2. Consultation & Booking Form -->
+            <div>
                     
                     <form action="{{ route('consultation.store') }}" 
                           method="POST" 
@@ -535,8 +405,6 @@
 
                         </div>
                     </form>
-
-                </div>
 
             </div>
 
