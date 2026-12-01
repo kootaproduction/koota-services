@@ -243,7 +243,7 @@
                                         {{ __('Alamat Lengkap Lokasi Properti') }}
                                         <span class="text-[#6F6A63] font-normal">({{ __('Nama jalan, nomor rumah/unit, RT/RW, kelurahan/kecamatan') }})</span>
                                     </label>
-                                    <textarea name="address" rows="2" placeholder="Contoh: Jl. Mayjen Sungkono No. 45, Dukuh Pakis, Surabaya Barat (Dekat Bundaran Satelit)..." class="w-full px-4 py-3 rounded-2xl border border-[#E8E2D9] bg-white text-xs sm:text-sm text-[#292929] font-medium focus:bg-[#FFFEFC] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none leading-relaxed">{{ old('address') }}</textarea>
+                                    <textarea name="address" rows="2" placeholder="{{ __('Contoh: Jl. Mayjen Sungkono No. 45, Dukuh Pakis, Surabaya Barat (Dekat Bundaran Satelit)...') }}" class="w-full px-4 py-3 rounded-2xl border border-[#E8E2D9] bg-white text-xs sm:text-sm text-[#292929] font-medium focus:bg-[#FFFEFC] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none leading-relaxed">{{ old('address') }}</textarea>
                                     @error('address') <span class="text-[11px] text-red-600 block">{{ $message }}</span> @enderror
                                 </div>
                             </div>
@@ -265,7 +265,7 @@
                                         <label class="block text-xs font-bold text-[#292929]">
                                             {{ __('Nama Lengkap / Instansi') }} <span class="text-red-500">*</span>
                                         </label>
-                                        <input type="text" name="name" value="{{ old('name') }}" required placeholder="Contoh: Bpk. Hendra Gunawan" class="w-full px-4 py-3 rounded-2xl border border-[#E8E2D9] bg-white text-xs sm:text-sm text-[#292929] font-medium focus:bg-[#FFFEFC] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none">
+                                        <input type="text" name="name" value="{{ old('name') }}" required placeholder="{{ __('Contoh: Bpk. Hendra Gunawan') }}" class="w-full px-4 py-3 rounded-2xl border border-[#E8E2D9] bg-white text-xs sm:text-sm text-[#292929] font-medium focus:bg-[#FFFEFC] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none">
                                         @error('name') <span class="text-[11px] text-red-600 block">{{ $message }}</span> @enderror
                                     </div>
 
@@ -285,7 +285,7 @@
                                         <label class="block text-xs font-bold text-[#292929]">
                                             {{ __('Alamat Email') }} <span class="text-red-500">*</span>
                                         </label>
-                                        <input type="email" name="email" value="{{ old('email') }}" required placeholder="email@perusahaan.com" class="w-full px-4 py-3 rounded-2xl border border-[#E8E2D9] bg-white text-xs sm:text-sm text-[#292929] font-medium focus:bg-[#FFFEFC] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none">
+                                        <input type="email" name="email" value="{{ old('email') }}" required placeholder="{{ __('email@perusahaan.com') }}" class="w-full px-4 py-3 rounded-2xl border border-[#E8E2D9] bg-white text-xs sm:text-sm text-[#292929] font-medium focus:bg-[#FFFEFC] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none">
                                         @error('email') <span class="text-[11px] text-red-600 block">{{ $message }}</span> @enderror
                                     </div>
 
@@ -379,7 +379,7 @@
                                     <label class="block text-xs font-bold text-[#292929]">
                                         {{ __('Catatan Spesifik Kebutuhan & Kendala Properti') }}
                                     </label>
-                                    <textarea name="notes" rows="4" placeholder="Ceritakan detail kendala (misal: luas ruangan perkiraan, jumlah kamar mandi berkerak, pipa plafon bocor aktif, atau volume sampah yang perlu diangkut)..." class="w-full px-4 py-3 rounded-2xl border border-[#E8E2D9] bg-white text-xs sm:text-sm text-[#292929] font-medium focus:bg-[#FFFEFC] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none leading-relaxed">{{ old('notes', request('notes')) }}</textarea>
+                                    <textarea name="notes" rows="4" placeholder="{{ __('Ceritakan detail kendala (misal: luas ruangan perkiraan, jumlah kamar mandi berkerak, pipa plafon bocor aktif, atau volume sampah yang perlu diangkut)...') }}" class="w-full px-4 py-3 rounded-2xl border border-[#E8E2D9] bg-white text-xs sm:text-sm text-[#292929] font-medium focus:bg-[#FFFEFC] focus:border-[#ac0c0c] focus:ring-4 focus:ring-[#ac0c0c]/10 transition-all outline-none leading-relaxed">{{ old('notes', request('notes')) }}</textarea>
                                 </div>
                             </div>
 

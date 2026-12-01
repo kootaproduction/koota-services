@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'KOOTA SERVICES - Kita Wujudkan Kota Bersih')
+@section('title', __('KOOTA SERVICES - Kita Wujudkan Kota Bersih'))
 
 @section('content')
     <!-- Hero Section -->
@@ -218,15 +218,15 @@
                             <!-- Before & After Comparison Frame -->
                             <div class="grid grid-cols-2 h-56 sm:h-64 relative bg-gray-900 overflow-hidden">
                                 <div class="relative group">
-                                    <img src="{{ $item->image_before }}" alt="Sebelum" class="w-full h-full object-cover">
+                                    <img src="{{ $item->image_before }}" alt="{{ __('Sebelum') }}" class="w-full h-full object-cover">
                                     <span class="absolute bottom-3 left-3 px-2.5 py-1 rounded-lg text-[10px] font-black uppercase bg-red-600 text-white shadow-md">
-                                        BEFORE
+                                        {{ __('Sebelum') }}
                                     </span>
                                 </div>
                                 <div class="relative group border-l-2 border-white/40">
-                                    <img src="{{ $item->image_after }}" alt="Sesudah" class="w-full h-full object-cover">
+                                    <img src="{{ $item->image_after }}" alt="{{ __('Sesudah') }}" class="w-full h-full object-cover">
                                     <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg text-[10px] font-black uppercase bg-emerald-600 text-white shadow-md">
-                                        AFTER
+                                        {{ __('Sesudah') }}
                                     </span>
                                 </div>
                             </div>
@@ -235,11 +235,11 @@
                             <div class="p-6 sm:p-7 space-y-3">
                                 <div class="flex items-center justify-between">
                                     <span class="text-xs font-bold text-[#ac0c0c] uppercase tracking-wider">
-                                        {{ $item->category }}
+                                        {{ __($item->category) }}
                                     </span>
                                     @if($item->location)
                                         <span class="text-xs font-medium text-[#6F6A63]">
-                                            {{ $item->location }}
+                                            {{ __($item->location) }}
                                         </span>
                                     @endif
                                 </div>

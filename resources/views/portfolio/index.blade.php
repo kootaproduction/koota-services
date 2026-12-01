@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Portofolio Project - KOOTA SERVICES')
+@section('title', __('Portofolio Project - KOOTA SERVICES'))
 
 @section('content')
     @if(file_exists(public_path('images/portfolio-banner.png')))
@@ -106,7 +106,7 @@
                             <div class="p-6 space-y-3">
                                 @if($project->location)
                                     <p class="text-[11px] font-semibold text-[#6F6A63]">
-                                        {{ $project->location }}
+                                        {{ __($project->location) }}
                                     </p>
                                 @endif
 

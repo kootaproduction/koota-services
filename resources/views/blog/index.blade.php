@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Blog yang Lagi Hits & Terbaru - KOOTA SERVICES')
+@section('title', __('Blog yang Lagi Hits & Terbaru - KOOTA SERVICES'))
 
 @section('content')
     <!-- 1. Urutan Pertama: Slider Artikel Hits & Terbaru (Desain Sama Persis dengan Konten Kedua, Ukuran Lebih Besar, Hover Animation) -->

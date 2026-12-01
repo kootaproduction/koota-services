@@ -214,7 +214,7 @@
                     ["q" => "02 Apakah ada garansi untuk jasa perbaikan?", "a" => "Ya, kami memberikan garansi pengerjaan hingga 30 hari tergantung jenis pekerjaan. Jika masalah yang sama timbul kembali selama masa garansi, kami perbaiki tanpa tambahan biaya tukang."],
                     ["q" => "03 Bagaimana sistem penyediaan material bangunannya?", "a" => "Sangat fleksibel. Anda dapat menyediakan material sendiri, atau menyerahkan pengadaan material kepada tim kami dengan nota transparan dan material standar SNI pilihan terbaik."],
                     ["q" => "04 Apakah bisa memesan untuk perbaikan skala kecil?", "a" => "Tentu saja! Kami melayani perbaikan kecil harian seperti penggantian kran, saklar rusak, engsel pintu, hingga renovasi skala besar."],
-                    ["q" => "05 Bagaimana cara meminta jadwal survey ke lokasi?", "a" => "Cukup klik tombol Konsultasi WhatsApp, kirimkan foto/video bagian yang rusak, dan tim admin kami akan segera menjadwalkan kunjungan teknisi ke lokasi Anda."],
+                    ["q" => "05 Bagaimana cara meminta jadwal survei ke lokasi?", "a" => "Cukup klik tombol Konsultasi WhatsApp, kirimkan foto/video bagian yang rusak, dan tim admin kami akan segera menjadwalkan kunjungan teknisi ke lokasi Anda."],
                     ["q" => "06 Apakah tukang yang dikirim dapat dipercaya?", "a" => "Seluruh tenaga kerja kami telah melalui proses verifikasi identitas, uji keahlian lapangan, dan dibekali SOP kerja yang sopan, jujur, serta menjaga privasi rumah klien."],
                     ["q" => "07 Kapan waktu operasional layanan perbaikan rumah?", "a" => "Layanan konsultasi dan penjadwalan beroperasi 24/7, sedangkan pengerjaan on-site teknisi dapat disesuaikan mulai jam 08.00 hingga 17.00 WIB setiap hari."]
                 ];
@@ -653,15 +653,15 @@
                                             {{ $i <= ($rev['rating'] ?? 5) ? '★' : '☆' }}
                                         @endfor
                                     </span>
-                                    <span class="text-[11px] font-medium text-[#6F6A63]">{{ $rev['loc'] }}</span>
+                                    <span class="text-[11px] font-medium text-[#6F6A63]">{{ __($rev['loc']) }}</span>
                                 </div>
                                 <p class="text-xs sm:text-sm text-[#292929] leading-relaxed">
-                                    "{{ $rev['text'] }}"
+                                    "{{ __($rev['text']) }}"
                                 </p>
                             </div>
                             <div class="pt-3 border-t border-[#EFEBE3]">
                                 <h4 class="text-xs font-bold text-[#292929]">{{ $rev['name'] }}</h4>
-                                <p class="text-[11px] text-[#6F6A63]">{{ $rev['role'] }}</p>
+                                <p class="text-[11px] text-[#6F6A63]">{{ __($rev['role']) }}</p>
                             </div>
                         </article>
                     @endforeach
@@ -696,7 +696,7 @@
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                             <div class="space-y-1">
                                 <label class="block text-xs font-semibold text-[#292929]">{{ __('Nama Lengkap') }} <span class="text-red-500">*</span></label>
-                                <input type="text" name="client_name" value="{{ old('client_name') }}" required placeholder="Contoh: Budi Santoso" class="w-full px-3.5 py-2.5 rounded-xl border border-[#E8E2D9] text-xs text-[#292929] focus:border-[#ac0c0c] focus:ring-2 focus:ring-[#ac0c0c]/10 outline-none">
+                                <input type="text" name="client_name" value="{{ old('client_name') }}" required placeholder="{{ __('Contoh: Budi Santoso') }}" class="w-full px-3.5 py-2.5 rounded-xl border border-[#E8E2D9] text-xs text-[#292929] focus:border-[#ac0c0c] focus:ring-2 focus:ring-[#ac0c0c]/10 outline-none">
                             </div>
 
                             <div class="space-y-1">
@@ -714,7 +714,7 @@
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 items-center">
                             <div class="space-y-1">
                                 <label class="block text-xs font-semibold text-[#292929]">{{ __('Pekerjaan / Layanan') }}</label>
-                                <input type="text" name="client_title" value="{{ old('client_title') }}" placeholder="Contoh: Deep Cleaning Rumah" class="w-full px-3.5 py-2.5 rounded-xl border border-[#E8E2D9] text-xs text-[#292929] focus:border-[#ac0c0c] focus:ring-2 focus:ring-[#ac0c0c]/10 outline-none">
+                                <input type="text" name="client_title" value="{{ old('client_title') }}" placeholder="{{ __('Contoh: Deep Cleaning Rumah') }}" class="w-full px-3.5 py-2.5 rounded-xl border border-[#E8E2D9] text-xs text-[#292929] focus:border-[#ac0c0c] focus:ring-2 focus:ring-[#ac0c0c]/10 outline-none">
                             </div>
 
                             <div class="space-y-1">
@@ -730,7 +730,7 @@
 
                         <div class="space-y-1">
                             <label class="block text-xs font-semibold text-[#292929]">{{ __('Ulasan Anda') }} <span class="text-red-500">*</span></label>
-                            <textarea name="content" rows="3" required minlength="10" placeholder="Ceritakan hasil pengerjaan dan pelayanan tim kami..." class="w-full px-3.5 py-2.5 rounded-xl border border-[#E8E2D9] text-xs text-[#292929] focus:border-[#ac0c0c] focus:ring-2 focus:ring-[#ac0c0c]/10 outline-none resize-none">{{ old('content') }}</textarea>
+                            <textarea name="content" rows="3" required minlength="10" placeholder="{{ __('Ceritakan hasil pengerjaan dan pelayanan tim kami...') }}" class="w-full px-3.5 py-2.5 rounded-xl border border-[#E8E2D9] text-xs text-[#292929] focus:border-[#ac0c0c] focus:ring-2 focus:ring-[#ac0c0c]/10 outline-none resize-none">{{ old('content') }}</textarea>
                         </div>
 
                         <button type="submit" class="w-full py-3 rounded-xl bg-[#ac0c0c] hover:bg-[#8f0a0a] text-white font-bold text-xs sm:text-sm transition-colors shadow-xs cursor-pointer">
