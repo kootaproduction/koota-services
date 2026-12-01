@@ -32,7 +32,6 @@
                                 decoding="async"
                                 fetchpriority="high"
                             >
-                            <div class="city-hero__colorwash" aria-hidden="true"></div>
                             <p class="city-hero__status" data-city-hero-status role="status" aria-live="polite" hidden>
                                 Gambar hero tidak tersedia.
                             </p>

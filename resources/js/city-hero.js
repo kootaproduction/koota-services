@@ -28,17 +28,12 @@ function mountCityHero(host) {
 
         image.dataset.cityHeroFallbackTried = 'true';
         host.classList.add('is-fallback');
-        host.classList.remove('has-color-effect');
-        host.style.removeProperty('--city-hero-image-mask');
-        console.info('KOOTA hero image not found; using the temporary team photo fallback.');
         image.src = fallbackSrc;
     };
 
     const onImageLoad = () => {
         if (image.dataset.cityHeroFallbackTried !== 'true') {
             host.classList.remove('is-fallback', 'is-unavailable');
-            host.style.setProperty('--city-hero-image-mask', `url("${image.currentSrc}")`);
-            host.classList.add('has-color-effect');
         }
         if (status) status.hidden = true;
     };

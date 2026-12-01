@@ -121,46 +121,8 @@ body {
     will-change: transform;
 }
 
-.city-hero__colorwash {
-    position: absolute;
-    z-index: 1;
-    inset: 0;
-    pointer-events: none;
-    opacity: 0;
-    background: conic-gradient(
-        from 125deg at 50% 50%,
-        #00ead2,
-        #efff66 22%,
-        #ff4e9b 45%,
-        #63cfff 72%,
-        #00ead2
-    );
-    mix-blend-mode: color;
-    mask-image: var(--city-hero-image-mask);
-    mask-position: center;
-    mask-repeat: no-repeat;
-    mask-size: contain;
-    -webkit-mask-image: var(--city-hero-image-mask);
-    -webkit-mask-position: center;
-    -webkit-mask-repeat: no-repeat;
-    -webkit-mask-size: contain;
-    transform: translate3d(var(--city-hero-shift-x), var(--city-hero-shift-y), 0)
-        rotateX(var(--city-hero-rotate-x)) rotateY(var(--city-hero-rotate-y));
-    transform-style: preserve-3d;
-    will-change: transform, opacity;
-}
-
-.city-hero.is-tilting.has-color-effect .city-hero__colorwash {
-    opacity: 0.58;
-}
-
-.city-hero.is-fallback .city-hero__colorwash {
-    display: none;
-}
-
-.city-hero.is-returning .city-hero__image,
-.city-hero.is-returning .city-hero__colorwash {
-    transition: transform 100ms ease-out, opacity 100ms ease-out;
+.city-hero.is-returning .city-hero__image {
+    transition: transform 100ms ease-out;
 }
 
 .city-hero__image[hidden] {
@@ -184,8 +146,7 @@ body {
 }
 
 @media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
-    .city-hero__image,
-    .city-hero__colorwash {
+    .city-hero__image {
         transform: none;
         transition: none;
         will-change: auto;
