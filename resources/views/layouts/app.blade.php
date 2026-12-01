@@ -311,6 +311,7 @@
     <!-- Floating Chatbot Widget -->
     <div x-data="kootaChatbot"
          x-init="
+            locale = '{{ app()->getLocale() }}';
             messages = [{ role: 'bot', text: '{{ addslashes(__('Halo! Saya asisten virtual KOOTA Services. Ada yang bisa kami bantu seputar pembersihan rumah (home cleaning), perbaikan & tukang, atau pengangkutan sampah?')) }}' }];
             suggestions = [
                 '{{ addslashes(__('Cuci toren air & tandon')) }}',

@@ -15,28 +15,41 @@ class ChatbotController extends Controller
 {
     public function ask(Request $request)
     {
+        $locale = $this->resolveLocale($request);
+        app()->setLocale($locale);
+
         $message = trim((string) $request->input('message', ''));
 
         if ($message === '') {
             return response()->json([
-                'reply' => 'Halo! Saya asisten pintar KOOTA Services. Silakan tulis pertanyaan atau kebutuhan layanan Anda.',
+                'reply' => $locale === 'en'
+                    ? 'Hello! I am KOOTA Services smart assistant. Please type your question or service needs.'
+                    : 'Halo! Saya asisten pintar KOOTA Services. Silakan tulis pertanyaan atau kebutuhan layanan Anda.',
             ], 422);
         }
 
-        $reply = $this->resolveResponse($message);
+        $reply = $this->resolveResponse($message, $locale);
 
         return response()->json([
             'reply' => $reply,
         ]);
     }
 
-    protected function resolveResponse(string $message): string
+    protected function resolveLocale(Request $request): string
+    {
+        $locale = strtolower((string) $request->input('locale', app()->getLocale()));
+        return str_starts_with($locale, 'en') ? 'en' : 'id';
+    }
+
+    protected function resolveResponse(string $message, string $locale = 'id'): string
     {
         $normalized = mb_strtolower(trim($message));
 
         // 0. Quick greeting detection
         if ($this->isGreeting($normalized)) {
-            $greetingReply = "Halo! Selamat datang di KOOTA Services. Saya asisten virtual KOOTA. Ada yang bisa kami bantu seputar pembersihan rumah (home cleaning), perbaikan rumah & tukang, atau pengangkutan sampah & puing? Silakan ketik pertanyaan Anda atau konsultasikan langsung!";
+            $greetingReply = $locale === 'en'
+                ? 'Hello! Welcome to KOOTA Services. I am KOOTA\'s virtual assistant. How can we help you with Home Cleaning, Home Repair & Handyman, or Waste Management? Feel free to type your question or consult directly with us!'
+                : 'Halo! Selamat datang di KOOTA Services. Saya asisten virtual KOOTA. Ada yang bisa kami bantu seputar pembersihan rumah (home cleaning), perbaikan rumah & tukang, atau pengangkutan sampah? Silakan ketik pertanyaan Anda atau konsultasikan langsung!';
             ChatbotLog::create([
                 'user_message' => $message,
                 'bot_reply' => $greetingReply,
@@ -50,20 +63,23 @@ class ChatbotController extends Controller
         $knowledgeMatch = $this->findBestKnowledgeMatch($message);
         if ($knowledgeMatch !== null) {
             $knowledgeMatch->increment('hit_count');
+            $reply = $locale === 'en'
+                ? (string) __($knowledgeMatch->answer, [], 'en')
+                : (string) $knowledgeMatch->answer;
 
             ChatbotLog::create([
                 'user_message' => $message,
-                'bot_reply' => $knowledgeMatch->answer,
+                'bot_reply' => $reply,
                 'matched_source' => 'Knowledge Base: ' . $knowledgeMatch->category,
                 'chatbot_knowledge_id' => $knowledgeMatch->id,
                 'is_resolved' => true,
             ]);
 
-            return $knowledgeMatch->answer;
+            return $reply;
         }
 
         // 2. Tier 2: Search Core Business Models (Service & Solutions)
-        $serviceReply = $this->findServiceMatch($message);
+        $serviceReply = $this->findServiceMatch($message, $locale);
         if ($serviceReply !== null) {
             ChatbotLog::create([
                 'user_message' => $message,
@@ -76,7 +92,7 @@ class ChatbotController extends Controller
         }
 
         // 3. Tier 3: Search General FAQ Model
-        $faqReply = $this->findFaqMatch($message);
+        $faqReply = $this->findFaqMatch($message, $locale);
         if ($faqReply !== null) {
             ChatbotLog::create([
                 'user_message' => $message,
@@ -89,7 +105,7 @@ class ChatbotController extends Controller
         }
 
         // 4. Tier 4: Search Portfolio / Projects
-        $portfolioReply = $this->findPortfolioMatch($message);
+        $portfolioReply = $this->findPortfolioMatch($message, $locale);
         if ($portfolioReply !== null) {
             ChatbotLog::create([
                 'user_message' => $message,
@@ -104,7 +120,7 @@ class ChatbotController extends Controller
         // 5. Tier 5: OpenAI Fallback (if API key is present)
         $openAiKey = trim((string) config('services.openai.key'));
         if ($openAiKey !== '') {
-            $aiReply = $this->requestAiReply($message);
+            $aiReply = $this->requestAiReply($message, $locale);
             if ($aiReply !== null) {
                 ChatbotLog::create([
                     'user_message' => $message,
@@ -118,7 +134,9 @@ class ChatbotController extends Controller
         }
 
         // 6. Tier 6: Unresolved Query Logging & Helpful Fallback
-        $fallbackReply = "Halo! Terima kasih atas pertanyaan Anda. Kami dapat membantu Anda terkait layanan KOOTA Services seperti Home Cleaning, Perbaikan Rumah, dan Pengangkutan Sampah di area Surabaya, Malang, Bali, dan Jakarta. Pertanyaan ini telah dicatat sistem kami agar dapat dievaluasi lebih lanjut. Untuk respons cepat dan konsultasi langsung dengan tim teknis kami, silakan hubungi WhatsApp kami di 0812-1759-7109 atau kunjungi halaman Konsultasi & Reservasi.";
+        $fallbackReply = $locale === 'en'
+            ? 'Hello! Thank you for your question. We can assist you with KOOTA Services such as Home Cleaning, Home Repair, and Waste Management across Surabaya, Sidoarjo, Gresik, Bali, and Jakarta. Your question has been logged by our system for further review. For a fast response and direct consultation with our technical team, please contact our WhatsApp at 0812-1759-7109 or visit the Consultation & Booking page.'
+            : 'Halo! Terima kasih atas pertanyaan Anda. Kami dapat membantu Anda terkait layanan KOOTA Services seperti Home Cleaning, Perbaikan Rumah, dan Pengangkutan Sampah di area Surabaya, Sidoarjo, Gresik, Bali, dan Jakarta. Pertanyaan ini telah dicatat sistem kami agar dapat dievaluasi lebih lanjut. Untuk respons cepat dan konsultasi langsung dengan tim teknis kami, silakan hubungi WhatsApp kami di 0812-1759-7109 atau kunjungi halaman Konsultasi & Reservasi.';
 
         ChatbotLog::create([
             'user_message' => $message,
@@ -137,10 +155,10 @@ class ChatbotController extends Controller
         $clean = preg_replace('/\s+/', ' ', $clean);
 
         $greetings = [
-            'halo', 'hai', 'hi', 'hey', 'hello',
+            'halo', 'hai', 'hi', 'hey', 'hello', 'good morning', 'good afternoon', 'good evening', 'greetings',
             'selamat pagi', 'selamat siang', 'selamat sore', 'selamat malam',
-            'pagi', 'siang', 'sore', 'malam',
-            'assalamualaikum', 'tes', 'test', 'ping', 'halo admin', 'halo koota', 'pagi min'
+            'pagi', 'siang', 'sore', 'malam', 'morning', 'afternoon', 'evening',
+            'assalamualaikum', 'tes', 'test', 'ping', 'halo admin', 'halo koota', 'pagi min', 'hello koota', 'hi koota'
         ];
 
         if (in_array($clean, $greetings, true)) {
@@ -150,7 +168,7 @@ class ChatbotController extends Controller
         // Check if message consists primarily of greeting terms (e.g. "halo selamat pagi", "hai halo")
         $words = explode(' ', $clean);
         if (count($words) <= 3) {
-            $matchedWords = array_filter($words, fn($w) => in_array($w, ['halo', 'hai', 'hi', 'hey', 'hello', 'selamat', 'pagi', 'siang', 'sore', 'malam', 'koota', 'admin', 'min'], true));
+            $matchedWords = array_filter($words, fn($w) => in_array($w, ['halo', 'hai', 'hi', 'hey', 'hello', 'good', 'morning', 'afternoon', 'evening', 'greetings', 'selamat', 'pagi', 'siang', 'sore', 'malam', 'koota', 'admin', 'min'], true));
             if (count($matchedWords) === count($words)) {
                 return true;
             }
@@ -174,29 +192,35 @@ class ChatbotController extends Controller
 
         foreach ($knowledges as $item) {
             $score = 0;
-            $itemQuestion = mb_strtolower((string) $item->question);
-            $itemCategory = mb_strtolower((string) $item->category);
-            $itemKeywords = mb_strtolower((string) ($item->keywords ?? ''));
+            $questions = array_unique([
+                mb_strtolower((string) $item->question),
+                mb_strtolower((string) __($item->question, [], 'en')),
+            ]);
+            $categories = array_unique([
+                mb_strtolower((string) $item->category),
+                mb_strtolower((string) __($item->category, [], 'en')),
+            ]);
+            $keywordsJoined = mb_strtolower((string) ($item->keywords ?? '')) . ',' . mb_strtolower((string) __((string) ($item->keywords ?? ''), [], 'en'));
 
-            // 1. Exact or near phrase match with question
-            if (Str::contains($cleanMessage, $itemQuestion) || Str::contains($itemQuestion, $cleanMessage)) {
-                $score += 35;
+            // 1. Exact or near phrase match with question (ID or EN)
+            foreach ($questions as $q) {
+                if ($q !== '' && (Str::contains($cleanMessage, $q) || Str::contains($q, $cleanMessage))) {
+                    $score += 35;
+                    break;
+                }
             }
 
-            // 2. Keyword phrase containment (high weight)
-            $phrases = array_map('trim', explode(',', $itemKeywords));
+            // 2. Keyword phrase containment (high weight, deduplicated across ID & EN)
+            $phrases = array_unique(array_filter(array_map('trim', explode(',', $keywordsJoined))));
             foreach ($phrases as $phrase) {
-                if ($phrase === '') {
-                    continue;
-                }
                 if (Str::contains($cleanMessage, $phrase)) {
                     $score += str_contains($phrase, ' ') ? 20 : 12;
                 }
             }
 
             // 3. User word matching against question and keywords words
-            $kwWords = array_values(array_filter(explode(' ', preg_replace('/[^\p{L}\p{N}\s]/u', ' ', $itemKeywords)), fn ($w) => mb_strlen($w) >= 3));
-            $qWords = array_values(array_filter(explode(' ', preg_replace('/[^\p{L}\p{N}\s]/u', ' ', $itemQuestion)), fn ($w) => mb_strlen($w) >= 3));
+            $kwWords = array_values(array_unique(array_filter(explode(' ', preg_replace('/[^\p{L}\p{N}\s]/u', ' ', $keywordsJoined)), fn ($w) => mb_strlen($w) >= 3)));
+            $qWords = array_values(array_unique(array_filter(explode(' ', preg_replace('/[^\p{L}\p{N}\s]/u', ' ', implode(' ', $questions))), fn ($w) => mb_strlen($w) >= 3)));
 
             foreach ($userWords as $uWord) {
                 if (in_array($uWord, $kwWords, true)) {
@@ -208,8 +232,11 @@ class ChatbotController extends Controller
             }
 
             // 4. Category bonus
-            if ($itemCategory !== '' && Str::contains($cleanMessage, $itemCategory)) {
-                $score += 5;
+            foreach ($categories as $cat) {
+                if ($cat !== '' && Str::contains($cleanMessage, $cat)) {
+                    $score += 5;
+                    break;
+                }
             }
 
             if ($score > $highestScore) {
@@ -226,41 +253,70 @@ class ChatbotController extends Controller
         return null;
     }
 
-    protected function findServiceMatch(string $message): ?array
+    protected function findServiceMatch(string $message, string $locale = 'id'): ?array
     {
         $cleanMessage = mb_strtolower((string) preg_replace('/[^\p{L}\p{N}\s]/u', ' ', $message));
         $services = Service::with('solutions')->get();
 
         foreach ($services as $service) {
-            $serviceTitle = mb_strtolower((string) $service->title);
-            $serviceCat = mb_strtolower((string) $service->category);
+            $serviceTitles = [
+                mb_strtolower((string) $service->title),
+                mb_strtolower((string) __($service->title, [], 'en')),
+            ];
+            $serviceCats = [
+                mb_strtolower((string) $service->category),
+                mb_strtolower((string) __($service->category, [], 'en')),
+            ];
 
             $matchedSolution = null;
             foreach ($service->solutions as $sol) {
-                $solTitle = mb_strtolower((string) $sol->title);
-                if (Str::contains($cleanMessage, $solTitle)) {
-                    $matchedSolution = $sol;
+                $solTitles = [
+                    mb_strtolower((string) $sol->title),
+                    mb_strtolower((string) __($sol->title, [], 'en')),
+                ];
+                foreach ($solTitles as $solTitle) {
+                    if ($solTitle !== '' && Str::contains($cleanMessage, $solTitle)) {
+                        $matchedSolution = $sol;
+                        break 2;
+                    }
+                }
+            }
+
+            $matchesService = false;
+            foreach (array_merge($serviceTitles, $serviceCats) as $term) {
+                if ($term !== '' && Str::contains($cleanMessage, $term)) {
+                    $matchesService = true;
                     break;
                 }
             }
 
-            $matchesService = Str::contains($cleanMessage, $serviceTitle) || ($serviceCat !== '' && Str::contains($cleanMessage, $serviceCat));
-
             if ($matchedSolution !== null || $matchesService) {
-                $reply = "KOOTA Services menyediakan layanan **" . e($service->title) . "**.\n\n";
+                $localizedTitle = $locale === 'en' ? (string) __($service->title, [], 'en') : (string) $service->title;
+                $localizedDesc = $locale === 'en' ? (string) __((string) $service->description, [], 'en') : (string) $service->description;
+
+                $reply = $locale === 'en'
+                    ? "KOOTA Services provides **" . e($localizedTitle) . "** service.\n\n"
+                    : "KOOTA Services menyediakan layanan **" . e($localizedTitle) . "**.\n\n";
 
                 if ($matchedSolution !== null) {
-                    $reply .= "Khusus untuk **" . e($matchedSolution->title) . "**:\n" . e($matchedSolution->description) . "\n\n";
-                } elseif ($service->description) {
-                    $reply .= e(Str::limit($service->description, 200)) . "\n\n";
+                    $solTitle = $locale === 'en' ? (string) __($matchedSolution->title, [], 'en') : (string) $matchedSolution->title;
+                    $solDesc = $locale === 'en' ? (string) __((string) $matchedSolution->description, [], 'en') : (string) $matchedSolution->description;
+                    $reply .= ($locale === 'en' ? "Specifically for **" : "Khusus untuk **") . e($solTitle) . "**:\n" . e($solDesc) . "\n\n";
+                } elseif ($localizedDesc !== '') {
+                    $reply .= e(Str::limit($localizedDesc, 200)) . "\n\n";
                 }
 
                 if ($service->solutions->isNotEmpty()) {
-                    $solutionNames = $service->solutions->pluck('title')->take(4)->implode(', ');
-                    $reply .= "Cakupan solusi: " . $solutionNames . ".\n\n";
+                    $solutionNames = $service->solutions->pluck('title')
+                        ->map(fn ($t) => $locale === 'en' ? (string) __($t, [], 'en') : (string) $t)
+                        ->take(4)
+                        ->implode(', ');
+                    $reply .= ($locale === 'en' ? "Service scope: " : "Cakupan solusi: ") . $solutionNames . ".\n\n";
                 }
 
-                $reply .= "Anda dapat melihat detail lengkap di menu Layanan atau reservasi langsung melalui WhatsApp 0812-1759-7109.";
+                $reply .= $locale === 'en'
+                    ? "You can view full details in the Services menu or book directly via our Consultation page or WhatsApp at 0812-1759-7109."
+                    : "Anda dapat melihat detail lengkap di menu Layanan atau reservasi langsung melalui halaman Konsultasi atau WhatsApp 0812-1759-7109.";
 
                 return [
                     'title' => $service->title,
@@ -272,7 +328,7 @@ class ChatbotController extends Controller
         return null;
     }
 
-    protected function findFaqMatch(string $message): ?string
+    protected function findFaqMatch(string $message, string $locale = 'id'): ?string
     {
         $search = mb_strtolower((string) preg_replace('/[^a-z0-9\s]/i', ' ', $message));
         $keywords = array_values(array_filter(array_unique(preg_split('/\s+/', $search) ?: []), fn ($word) => strlen($word) > 2));
@@ -286,7 +342,10 @@ class ChatbotController extends Controller
         $bestScore = 0;
 
         foreach ($faqs as $faq) {
-            $haystack = mb_strtolower(($faq->question ?? '') . ' ' . ($faq->answer ?? ''));
+            $haystack = mb_strtolower(
+                ($faq->question ?? '') . ' ' . ($faq->answer ?? '') . ' ' .
+                __($faq->question ?? '', [], 'en') . ' ' . __($faq->answer ?? '', [], 'en')
+            );
             $score = 0;
 
             foreach ($keywords as $keyword) {
@@ -306,16 +365,18 @@ class ChatbotController extends Controller
         }
 
         if ($bestMatch && $bestScore >= 4) {
-            return trim((string) $bestMatch->answer);
+            return $locale === 'en'
+                ? trim((string) __((string) $bestMatch->answer, [], 'en'))
+                : trim((string) $bestMatch->answer);
         }
 
         return null;
     }
 
-    protected function findPortfolioMatch(string $message): ?string
+    protected function findPortfolioMatch(string $message, string $locale = 'id'): ?string
     {
         $clean = mb_strtolower($message);
-        $portfolioKeywords = ['portofolio', 'portfolio', 'proyek', 'project', 'hasil kerja', 'dokumentasi', 'klien', 'koleksi'];
+        $portfolioKeywords = ['portofolio', 'portfolio', 'proyek', 'project', 'projects', 'hasil kerja', 'dokumentasi', 'documentation', 'klien', 'client', 'clients', 'koleksi', 'gallery'];
 
         $matched = false;
         foreach ($portfolioKeywords as $kw) {
@@ -331,27 +392,38 @@ class ChatbotController extends Controller
 
         $recentProjects = Project::latest()->take(3)->get();
         if ($recentProjects->isEmpty()) {
-            return "KOOTA Services telah menyelesaikan berbagai proyek pembersihan, perbaikan bangunan, dan pengelolaan sampah untuk rumah tinggal, restoran, hingga properti komersial. Anda dapat melihat foto & video dokumentasi lengkap di menu Portofolio pada website kami.";
+            return $locale === 'en'
+                ? "KOOTA Services has completed various cleaning, building repair, and waste management projects for residential homes, restaurants, and commercial properties. You can view complete photo & video documentation in the Portfolio menu on our website."
+                : "KOOTA Services telah menyelesaikan berbagai proyek pembersihan, perbaikan bangunan, dan pengelolaan sampah untuk rumah tinggal, restoran, hingga properti komersial. Anda dapat melihat foto & video dokumentasi lengkap di menu Portofolio pada website kami.";
         }
 
-        $reply = "KOOTA Services telah menyelesaikan berbagai proyek berkualitas. Beberapa proyek terbaru kami meliputi:\n";
+        $reply = $locale === 'en'
+            ? "KOOTA Services has completed various high-quality projects. Some of our latest projects include:\n"
+            : "KOOTA Services telah menyelesaikan berbagai proyek berkualitas. Beberapa proyek terbaru kami meliputi:\n";
         foreach ($recentProjects as $p) {
             $loc = $p->location ? ' (' . $p->location . ')' : '';
-            $reply .= "• " . $p->title . $loc . "\n";
+            $title = $locale === 'en' ? (string) __((string) $p->title, [], 'en') : (string) $p->title;
+            $reply .= "• " . $title . $loc . "\n";
         }
-        $reply .= "\nAnda dapat melihat dokumentasi foto dan video lengkap di menu Portofolio atau hubungi tim kami untuk konsultasi proyek Anda.";
+        $reply .= $locale === 'en'
+            ? "\nYou can view full photo and video documentation in the Portfolio menu or contact our team for a project consultation."
+            : "\nAnda dapat melihat dokumentasi foto dan video lengkap di menu Portofolio atau hubungi tim kami untuk konsultasi proyek Anda.";
 
         return $reply;
     }
 
-    protected function requestAiReply(string $message): ?string
+    protected function requestAiReply(string $message, string $locale = 'id'): ?string
     {
+        $systemPrompt = $locale === 'en'
+            ? 'You are the official assistant of KOOTA Services (Integrated Facility Care: Home Cleaning, Home Repair, and Waste Management). Service areas: Surabaya, Sidoarjo, Gresik, Bali, and Jakarta. On-site survey is 100% free. Official WhatsApp: 0812-1759-7109. Reply warmly, professionally, concisely, and clearly in English.'
+            : 'Kamu adalah asisten resmi KOOTA Services (Solusi Facility Care, Home Cleaning, Perbaikan Rumah, dan Pengangkutan Sampah). Area layanan: Surabaya, Sidoarjo, Gresik, Bali, dan Jakarta. Survei lokasi 100% gratis. WhatsApp resmi: 0812-1759-7109. Jawablah dengan ramah, profesional, ringkas, dan jelas dalam bahasa Indonesia.';
+
         $payload = [
             'model' => config('services.openai.model', 'gpt-4o-mini'),
             'messages' => [
                 [
                     'role' => 'system',
-                    'content' => 'Kamu adalah asisten resmi KOOTA Services (Solusi Facility Care, Home Cleaning, Perbaikan Rumah, dan Pengangkutan Sampah). Area layanan: Surabaya, Sidoarjo, Gresik, Malang, Bali, dan Jakarta. Survei lokasi 100% gratis. WhatsApp resmi: 0812-1759-7109. Jawablah dengan ramah, profesional, ringkas, dan jelas dalam bahasa Indonesia.',
+                    'content' => $systemPrompt,
                 ],
                 [
                     'role' => 'user',

@@ -7,6 +7,7 @@ Alpine.plugin(collapse);
 
 Alpine.data('kootaChatbot', () => ({
     isOpen: false,
+    locale: document.documentElement.lang || 'id',
     draft: '',
     isSending: false,
     messages: [
@@ -22,6 +23,16 @@ Alpine.data('kootaChatbot', () => ({
         'Angkut puing renovasi',
         'Apakah survei gratis?'
     ],
+    get emptyReplyText() {
+        return this.locale === 'en'
+            ? 'Sorry, I cannot respond right now. Please contact KOOTA Services official WhatsApp at 0812-1759-7109.'
+            : 'Maaf, saya belum dapat menjawab saat ini. Silakan hubungi WhatsApp resmi KOOTA Services di 0812-1759-7109.';
+    },
+    get connectionErrorText() {
+        return this.locale === 'en'
+            ? 'Sorry, a connection error occurred. Please contact our team via official WhatsApp at 0812-1759-7109.'
+            : 'Maaf, terjadi kendala koneksi. Silakan hubungi tim kami via WhatsApp resmi di 0812-1759-7109.';
+    },
     toggleChat() {
         this.isOpen = !this.isOpen;
         window.dispatchEvent(new CustomEvent('koota-chat-state', { detail: { isOpen: this.isOpen } }));
@@ -61,7 +72,7 @@ Alpine.data('kootaChatbot', () => ({
                     'Accept': 'application/json',
                     'X-CSRF-TOKEN': csrfToken
                 },
-                body: JSON.stringify({ message })
+                body: JSON.stringify({ message, locale: this.locale })
             });
 
             if (!response.ok) {
@@ -69,12 +80,12 @@ Alpine.data('kootaChatbot', () => ({
             }
 
             const data = await response.json();
-            const reply = data?.reply || 'Maaf, saya belum dapat menjawab saat ini. Silakan hubungi WhatsApp resmi KOOTA Services di 0812-1759-7109.';
+            const reply = data?.reply || this.emptyReplyText;
             this.messages.push({ role: 'bot', text: reply });
         } catch (error) {
             this.messages.push({
                 role: 'bot',
-                text: 'Maaf, terjadi kendala koneksi. Silakan hubungi tim kami via WhatsApp resmi di 0812-1759-7109.'
+                text: this.connectionErrorText
             });
         } finally {
             this.isSending = false;
