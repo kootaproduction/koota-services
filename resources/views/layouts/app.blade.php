@@ -321,7 +321,7 @@
                 '{{ addslashes(__('Apakah survei gratis?')) }}'
             ];
          "
-         class="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-[100] flex flex-col items-end">
+         class="fixed bottom-3 right-3 sm:bottom-5 sm:right-6 z-[100] flex flex-col items-end">
         <!-- Chatbot Room Window -->
         <div
             x-show="isOpen"
@@ -332,10 +332,10 @@
             x-transition:leave-start="opacity-100 translate-y-0 scale-100"
             x-transition:leave-end="opacity-0 translate-y-6 scale-95"
             x-cloak
-            class="mb-3 w-[min(94vw,380px)] overflow-hidden rounded-3xl border border-[#E8E2D9] bg-[#FFFEFC] shadow-[0_20px_50px_rgba(0,0,0,0.2)] flex flex-col max-h-[85vh] sm:max-h-[580px]"
+            class="mb-2.5 w-[min(94vw,380px)] h-[min(460px,calc(100dvh-7rem))] overflow-hidden rounded-3xl border border-[#E8E2D9] bg-[#FFFEFC] shadow-[0_20px_50px_rgba(0,0,0,0.2)] flex flex-col"
         >
             <!-- Chat Header -->
-            <div class="flex items-center justify-between bg-[#ac0c0c] px-4 py-3.5 text-white shadow-xs">
+            <div class="shrink-0 flex items-center justify-between bg-[#ac0c0c] px-4 py-3 text-white shadow-xs">
                 <div class="flex items-center gap-3">
                     <div class="relative w-10 h-10 rounded-full bg-white/10 p-0.5 flex items-center justify-center shrink-0 border border-white/20">
                         <img src="{{ asset('images/bot.png') }}" alt="KOOTA Assistant" class="h-full w-full object-contain">
@@ -363,7 +363,7 @@
             </div>
 
             <!-- Messages Stream -->
-            <div x-ref="messageContainer" class="flex-1 overflow-y-auto p-4 space-y-3 bg-[#FFFEFC] min-h-[260px] max-h-[360px]">
+            <div x-ref="messageContainer" class="flex-1 min-h-0 overflow-y-auto p-4 space-y-3 bg-[#FFFEFC]">
                 <template x-for="(message, index) in messages" :key="index">
                     <div :class="message.role === 'user' ? 'flex justify-end' : 'flex justify-start gap-2.5'">
                         <template x-if="message.role === 'bot'">
@@ -399,7 +399,7 @@
             </div>
 
             <!-- Quick Suggestions Pills -->
-            <div class="px-3 py-2 bg-white border-t border-[#E8E2D9] flex gap-1.5 overflow-x-auto no-scrollbar">
+            <div class="shrink-0 px-3 py-2 bg-white border-t border-[#E8E2D9] flex gap-1.5 overflow-x-auto [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
                 <template x-for="(sug, sIdx) in suggestions" :key="sIdx">
                     <button
                         type="button"
@@ -411,7 +411,7 @@
             </div>
 
             <!-- Chat Input Footer -->
-            <form @submit.prevent="sendMessage" class="p-3 bg-white border-t border-[#E8E2D9] flex items-center gap-2">
+            <form @submit.prevent="sendMessage" class="shrink-0 p-3 bg-white border-t border-[#E8E2D9] flex items-center gap-2">
                 <input
                     x-ref="chatInput"
                     x-model="draft"
@@ -448,7 +448,7 @@
             <button
                 type="button"
                 @click="toggleChat()"
-                class="group relative flex h-14 w-14 sm:h-16 sm:w-16 items-center justify-center rounded-full bg-[#FFFEFC] p-1 shadow-[0_8px_25px_rgba(172,12,12,0.20)] border-2 border-[#ac0c0c] transition-all duration-300 hover:scale-110 active:scale-95 cursor-pointer"
+                class="group relative flex h-14 w-14 items-center justify-center rounded-full bg-[#FFFEFC] p-1 shadow-[0_8px_25px_rgba(172,12,12,0.20)] border-2 border-[#ac0c0c] transition-all duration-300 hover:scale-110 active:scale-95 cursor-pointer"
                 aria-label="{{ __('Buka Chatbot KOOTA') }}"
             >
                 <img
