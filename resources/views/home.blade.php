@@ -282,35 +282,70 @@
                     </p>
                 </div>
 
-                <!-- Horizontal Scrollable Testimonials (Mouse Drag / Wheel, No Arrows) -->
+                <!-- Horizontal Scrollable Testimonials (Smooth Mouse Wheel & Drag, No Arrows) -->
                 <div
                     x-data="{
                         isDown: false,
                         startX: 0,
                         scrollLeft: 0,
+                        targetX: 0,
+                        rafId: null,
                         startDrag(e) {
                             if (e.button !== 0) return;
                             this.isDown = true;
+                            if (this.rafId) {
+                                cancelAnimationFrame(this.rafId);
+                                this.rafId = null;
+                            }
                             this.startX = e.pageX - this.$refs.testiTrack.offsetLeft;
                             this.scrollLeft = this.$refs.testiTrack.scrollLeft;
+                            this.targetX = this.scrollLeft;
                         },
                         stopDrag() {
                             this.isDown = false;
+                            this.targetX = this.$refs.testiTrack ? this.$refs.testiTrack.scrollLeft : 0;
                         },
                         onDrag(e) {
                             if (!this.isDown) return;
                             e.preventDefault();
                             const x = e.pageX - this.$refs.testiTrack.offsetLeft;
-                            const walk = (x - this.startX) * 1.4;
+                            const walk = (x - this.startX) * 1.25;
                             this.$refs.testiTrack.scrollLeft = this.scrollLeft - walk;
+                            this.targetX = this.$refs.testiTrack.scrollLeft;
+                        },
+                        animateScroll() {
+                            const track = this.$refs.testiTrack;
+                            if (!track || this.isDown) {
+                                this.rafId = null;
+                                return;
+                            }
+                            const diff = this.targetX - track.scrollLeft;
+                            if (Math.abs(diff) < 0.5) {
+                                track.scrollLeft = this.targetX;
+                                this.rafId = null;
+                                return;
+                            }
+                            track.scrollLeft += diff * 0.18;
+                            this.rafId = requestAnimationFrame(() => this.animateScroll());
                         },
                         onWheel(e) {
                             const track = this.$refs.testiTrack;
                             const delta = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
                             const maxScroll = track.scrollWidth - track.clientWidth;
-                            if (delta !== 0 && maxScroll > 0 && ((delta < 0 && track.scrollLeft > 0) || (delta > 0 && track.scrollLeft < maxScroll - 1))) {
-                                track.scrollLeft += delta;
-                                e.preventDefault();
+                            if (delta === 0 || maxScroll <= 0) return;
+
+                            if (!this.rafId) {
+                                this.targetX = track.scrollLeft;
+                            }
+
+                            const atStart = this.targetX <= 0 && delta < 0;
+                            const atEnd = this.targetX >= maxScroll - 1 && delta > 0;
+                            if (atStart || atEnd) return;
+
+                            e.preventDefault();
+                            this.targetX = Math.max(0, Math.min(maxScroll, this.targetX + delta * 1.35));
+                            if (!this.rafId) {
+                                this.rafId = requestAnimationFrame(() => this.animateScroll());
                             }
                         }
                     }"
@@ -323,10 +358,10 @@
                         @mousemove="onDrag($event)"
                         @wheel="onWheel($event)"
                         :class="{ 'is-dragging': isDown }"
-                        class="blog-slider-track flex gap-6 overflow-x-auto snap-x snap-mandatory py-2 cursor-grab"
+                        class="blog-slider-track flex gap-6 overflow-x-auto py-2 cursor-grab select-none"
                     >
                         @foreach($testimonials as $testi)
-                            <div class="w-[82vw] sm:w-[320px] lg:w-[330px] shrink-0 snap-start bg-[#FFFEFC] rounded-3xl p-6 border border-[#E8E2D9] shadow-[0_2px_10px_rgba(41,41,41,0.04)] hover:shadow-lg transition-all duration-300 flex flex-col justify-between space-y-4">
+                            <div class="w-[82vw] sm:w-[320px] lg:w-[330px] shrink-0 bg-[#FFFEFC] rounded-3xl p-6 border border-[#E8E2D9] shadow-[0_2px_10px_rgba(41,41,41,0.04)] hover:shadow-lg transition-all duration-300 flex flex-col justify-between space-y-4">
                                 <div class="space-y-3">
                                     <!-- Star Rating -->
                                     <div class="flex items-center gap-1 text-amber-400">
