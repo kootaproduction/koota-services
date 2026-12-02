@@ -92,7 +92,7 @@ class DatabaseSeeder extends Seeder
             'service_id' => $cleaningService->id,
             'title' => 'Deep Cleaning Menyeluruh',
             'description' => 'Sanitasi mendalam dengan chemical ramah lingkungan dan alat modern untuk kerak toilet, sudut sulit, lantai marmer/granit, dan kaca jendela.',
-            'image' => 'https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=800&q=80',
+            'image' => '/images/blog/bathroom-cleaning.jpg',
             'icon' => 'shield',
             'order' => 2,
         ]);
@@ -100,7 +100,7 @@ class DatabaseSeeder extends Seeder
             'service_id' => $cleaningService->id,
             'title' => 'Hydro Vacuum & Sedot Tungau',
             'description' => 'Pembersihan kasur, sofa, karpet, dan gorden dari tungau, debu mikro, dan alergen menggunakan teknologi hydro cleaning vacuum berkekuatan tinggi.',
-            'image' => 'https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=800&q=80',
+            'image' => '/images/blog/hydro-vacuum.jpg',
             'icon' => 'sparkles',
             'order' => 3,
         ]);
@@ -108,7 +108,7 @@ class DatabaseSeeder extends Seeder
             'service_id' => $cleaningService->id,
             'title' => 'Pembersihan Pasca Renovasi',
             'description' => 'Pembersihan total debu semen, sisa cat, serpihan gypsum, dan kotoran konstruksi hingga rumah siap ditempati dengan higienis.',
-            'image' => 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80',
+            'image' => '/images/home-cleaning.jpg',
             'icon' => 'building',
             'order' => 4,
         ]);
@@ -126,7 +126,7 @@ class DatabaseSeeder extends Seeder
             'service_id' => $handymanService->id,
             'title' => 'Instalasi & Servis Kelistrikan',
             'description' => 'Perbaikan korsleting, pemasangan stop kontak, saklar, lampu dekoratif, MCB panel, dan instalasi jalur kabel rapi terstandar.',
-            'image' => 'https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=800&q=80',
+            'image' => '/images/blog/electrical-mcb.jpg',
             'icon' => 'settings',
             'order' => 2,
         ]);
@@ -134,7 +134,7 @@ class DatabaseSeeder extends Seeder
             'service_id' => $handymanService->id,
             'title' => 'Servis & Perawatan AC Rumah',
             'description' => 'Cuci AC berkala, isi freon, perbaikan AC bocor atau tidak dingin oleh teknisi berpengalaman dan bergaransi.',
-            'image' => 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80',
+            'image' => '/images/portfolio/ac-service.jpg',
             'icon' => 'settings',
             'order' => 3,
         ]);
@@ -142,7 +142,7 @@ class DatabaseSeeder extends Seeder
             'service_id' => $handymanService->id,
             'title' => 'Pengecatan & Renovasi Ruangan',
             'description' => 'Pengecatan interior/eksterior dinding, perbaikan plafon jebol, partisi gypsum, keramik pecah, dan renovasi ruangan.',
-            'image' => 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80',
+            'image' => '/images/blog/handyman-renovation.jpg',
             'icon' => 'hammer',
             'order' => 4,
         ]);
@@ -160,7 +160,7 @@ class DatabaseSeeder extends Seeder
             'service_id' => $wasteService->id,
             'title' => 'Sampah Komersial & Restoran / Kafe',
             'description' => 'Evakuasi sampah organik dan anorganik volume besar untuk kafe, resto, toko, dan ruko dengan standar higienitas bebas bau.',
-            'image' => 'https://images.unsplash.com/photo-1611284446314-60a58ac0deb9?auto=format&fit=crop&w=800&q=80',
+            'image' => '/images/blog/waste-sorting.jpg',
             'icon' => 'commercial',
             'order' => 2,
         ]);
@@ -168,7 +168,7 @@ class DatabaseSeeder extends Seeder
             'service_id' => $wasteService->id,
             'title' => 'Evakuasi Puing & Sisa Bangunan',
             'description' => 'Pembersihan dan angkut sisa puing bongkaran tembok, genteng, semen, dan kayu pascarenovasi dengan armada dump truck.',
-            'image' => 'https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=800&q=80',
+            'image' => '/images/transformations/puing-before.jpg',
             'icon' => 'hazard',
             'order' => 3,
         ]);
@@ -176,7 +176,7 @@ class DatabaseSeeder extends Seeder
             'service_id' => $wasteService->id,
             'title' => 'Panggilan Insidental (Bulky Waste)',
             'description' => 'Pengangkutan cepat on-demand untuk kasur bekas, lemari rusak, sofa tua, atau sampah acara/event keluarga.',
-            'image' => 'https://images.unsplash.com/photo-1530587191325-3db32d826c18?auto=format&fit=crop&w=800&q=80',
+            'image' => '/images/portfolio/bulky-hauling.jpg',
             'icon' => 'phone',
             'order' => 4,
         ]);
@@ -597,7 +597,7 @@ class DatabaseSeeder extends Seeder
             'client' => 'Ibu Anita Wibowo',
             'location' => 'Puri Surya Jaya, Sidoarjo',
             'completion_date' => 'Agustus 2024',
-            'image' => 'https://images.unsplash.com/photo-1541888946425-d0fbb186c5f7?auto=format&fit=crop&w=1200&q=80',
+            'image' => '/images/portfolio/gypsum-ceiling.jpg',
             'is_video' => false,
             'is_featured' => false,
         ]);
@@ -751,7 +751,7 @@ class DatabaseSeeder extends Seeder
             'client' => 'Ibu Laksmi Paramita',
             'location' => 'Pakuwon City, Surabaya',
             'completion_date' => 'November 2024',
-            'image' => 'https://images.unsplash.com/photo-1540518614846-7ede433c4ef4?auto=format&fit=crop&w=1200&q=80',
+            'image' => '/images/portfolio/bulky-hauling.jpg',
             'is_video' => false,
             'is_featured' => false,
         ]);
@@ -819,7 +819,7 @@ class DatabaseSeeder extends Seeder
             'title' => 'Aksi Cepat Tim Home Cleaning KOOTA SERVICE',
             'slug' => 'video-home-cleaning-koota',
             'description' => 'Transformasi rumah bersih berkilau dan bebas tungau bersama tim profesional Koota Services.',
-            'image' => 'https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?auto=format&fit=crop&w=1200&q=80',
+            'image' => '/images/home-cleaning.jpg',
             'video_url' => 'https://www.youtube.com/shorts/aqz-KE-bpKQ',
             'video_type' => 'shorts',
             'is_video' => true,
@@ -832,7 +832,7 @@ class DatabaseSeeder extends Seeder
             'title' => 'Proses Perbaikan & Renovasi Interior Presisi',
             'slug' => 'video-perbaikan-rumah-koota',
             'description' => 'Dari perbaikan pipa bocor hingga finishing dinding rapi oleh tukang ahli Koota Services.',
-            'image' => 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80',
+            'image' => '/images/perbaikan-rumah.jpg',
             'video_url' => 'https://www.youtube.com/shorts/aqz-KE-bpKQ',
             'video_type' => 'shorts',
             'is_video' => true,
@@ -845,7 +845,7 @@ class DatabaseSeeder extends Seeder
             'title' => 'Armada Truk Pengangkutan Sampah Terjadwal & Higienis',
             'slug' => 'video-pengangkutan-sampah-koota',
             'description' => 'Pengangkutan sampah rutin tertib tanpa bau ceceran dengan armada tertutup ramah lingkungan.',
-            'image' => 'https://images.unsplash.com/photo-1503596476-1c12a8ba09a9?auto=format&fit=crop&w=1200&q=80',
+            'image' => '/images/pengangkutan-sampah.jpg',
             'video_url' => 'https://www.youtube.com/shorts/aqz-KE-bpKQ',
             'video_type' => 'shorts',
             'is_video' => true,
@@ -859,7 +859,7 @@ class DatabaseSeeder extends Seeder
             'category' => 'Home Cleaning',
             'excerpt' => 'Menjaga rumah tetap sehat bukan sekadar menyapu dan mengepel. Pelajari langkah deep cleaning rutin untuk mencegah tungau kasur dan alergen.',
             'content' => '<p>Kesehatan keluarga berawal dari kualitas udara dan kebersihan sudut rumah Anda. Melalui jadwal pembersihan rutin, sedot tungau kasur berkala, dan penggunaan disinfektan aman, rumah Anda akan selalu menjadi tempat istirahat yang aman dan menyegarkan.</p>',
-            'image' => 'https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=1200&q=80',
+            'image' => '/images/blog/hydro-vacuum.jpg',
             'is_featured' => true,
             'published_at' => now(),
         ]);
@@ -870,7 +870,7 @@ class DatabaseSeeder extends Seeder
             'category' => 'Home Cleaning',
             'excerpt' => 'Pahami kapan rumah Anda cukup dibersihkan secara harian atau membutuhkan chemical khusus dan penanganan deep cleaning tuntas.',
             'content' => '<p>Pembersihan menyeluruh (deep cleaning) membersihkan sudut-sudut mati, celah furnitur, serta sanitasi mendalam yang tidak terjangkau pembersihan biasa.</p>',
-            'image' => 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=80',
+            'image' => '/images/home-cleaning.jpg',
             'is_featured' => false,
             'published_at' => now()->subDays(2),
         ]);
@@ -881,7 +881,7 @@ class DatabaseSeeder extends Seeder
             'category' => 'Home Cleaning',
             'excerpt' => 'Panduan membersihkan kerak air dan jamur membandel di kamar mandi menggunakan teknik pembersihan profesional aman keramik.',
             'content' => '<p>Kerak kalsium dan sabun yang menumpuk bertahun-tahun membutuhkan chemical pembersih khusus dengan pH seimbang agar nat keramik tidak rusak.</p>',
-            'image' => 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80',
+            'image' => '/images/blog/bathroom-cleaning.jpg',
             'is_featured' => false,
             'published_at' => now()->subDays(6),
         ]);
@@ -892,7 +892,7 @@ class DatabaseSeeder extends Seeder
             'category' => 'Perbaikan Rumah',
             'excerpt' => 'Kenali tanda-tanda awal kebocoran air tersembunyi dan indikasi korsleting listrik sebelum merusak struktur plafon serta dinding rumah Anda.',
             'content' => '<p>Bercak lembap pada dinding atau tagihan listrik yang tiba-tiba membengkak sering kali menjadi pertanda adanya masalah instalasi. Tim tukang ahli Koota Services siap membantu melakukan inspeksi menyeluruh.</p>',
-            'image' => 'https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=1200&q=80',
+            'image' => '/images/blog/electrical-mcb.jpg',
             'is_featured' => true,
             'published_at' => now()->subDays(3),
         ]);
@@ -903,7 +903,7 @@ class DatabaseSeeder extends Seeder
             'category' => 'Perbaikan Rumah',
             'excerpt' => 'Langkah preventif memeriksa talang air, waterproofing dak beton, dan perbaikan retak rambut dinding sebelum curah hujan tinggi tiba.',
             'content' => '<p>Pemeriksaan berkala pada waterproofing talang dan sambungan atap mencegah kerusakan plafon gypsum yang mahal biaya perbaikannya.</p>',
-            'image' => 'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1200&q=80',
+            'image' => '/images/blog/waterproofing-deck.jpg',
             'is_featured' => false,
             'published_at' => now()->subDays(7),
         ]);
@@ -914,7 +914,7 @@ class DatabaseSeeder extends Seeder
             'category' => 'Perbaikan Rumah',
             'excerpt' => 'Hindari renovasi mangkrak dan pembengkakan biaya dengan memahami sistem kerja tukang terstandarisasi dan bergaransi resmi.',
             'content' => '<p>Tukang profesional selalu memberikan estimasi material dan waktu kerja yang terukur sebelum pekerjaan dimulai.</p>',
-            'image' => 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80',
+            'image' => '/images/blog/handyman-renovation.jpg',
             'is_featured' => false,
             'published_at' => now()->subDays(10),
         ]);
@@ -925,7 +925,7 @@ class DatabaseSeeder extends Seeder
             'category' => 'Pengangkutan Sampah',
             'excerpt' => 'Tips memilah sampah organik dapur dan jadwal pengangkutan sampah teratur agar lingkungan perumahan tetap asri, higienis, dan sehat.',
             'content' => '<p>Pengangkutan sampah yang terjadwal mencegah penumpukan limbah dan perkembangbiakan lalat serta bakteri berbahaya di pekarangan rumah Anda.</p>',
-            'image' => 'https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=1200&q=80',
+            'image' => '/images/blog/waste-sorting.jpg',
             'is_featured' => true,
             'published_at' => now()->subDays(5),
         ]);
@@ -936,7 +936,7 @@ class DatabaseSeeder extends Seeder
             'category' => 'Pengangkutan Sampah',
             'excerpt' => 'Cara mudah memisahkan sampah basah dapur dan kemasan daur ulang untuk mencegah bau menyengat serta mempermudah daur ulang.',
             'content' => '<p>Pemisahan sejak dari tempat sampah rumah membuat lingkungan lebih bersih dan mencegah timbulan bau tak sedap di sekitar tempat tinggal.</p>',
-            'image' => 'https://images.unsplash.com/photo-1611284446314-60a58ac0deb9?auto=format&fit=crop&w=1200&q=80',
+            'image' => '/images/pengangkutan-sampah.jpg',
             'is_featured' => false,
             'published_at' => now()->subDays(8),
         ]);
@@ -947,7 +947,7 @@ class DatabaseSeeder extends Seeder
             'category' => 'Pengangkutan Sampah',
             'excerpt' => 'Solusi bersih tuntas sisa puing renovasi dan sampah kafe atau ruko dengan armada truk tertutup yang higienis dan terstandar.',
             'content' => '<p>Puing bangunan tidak boleh dibuang sembarangan. KOOTA Service menyediakan layanan evakuasi terpadu hingga area kembali bersih rapi.</p>',
-            'image' => 'https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1200&q=80',
+            'image' => '/images/portfolio/bulky-hauling.jpg',
             'is_featured' => false,
             'published_at' => now()->subDays(12),
         ]);
