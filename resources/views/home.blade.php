@@ -282,43 +282,85 @@
                     </p>
                 </div>
 
-                <!-- Grid Testimonials -->
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                    @foreach($testimonials as $testi)
-                        <div class="bg-[#FFFEFC] rounded-3xl p-6 border border-[#E8E2D9] shadow-[0_2px_10px_rgba(41,41,41,0.04)] hover:shadow-lg transition-all duration-300 flex flex-col justify-between space-y-4">
-                            <div class="space-y-3">
-                                <!-- Star Rating -->
-                                <div class="flex items-center gap-1 text-amber-400">
-                                    @for($i = 1; $i <= 5; $i++)
-                                        <svg class="w-4 h-4 {{ $i <= $testi->rating ? 'fill-amber-400 text-amber-400' : 'fill-gray-200 text-gray-200' }}" viewBox="0 0 20 20" fill="currentColor">
-                                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-                                        </svg>
-                                    @endfor
+                <!-- Horizontal Scrollable Testimonials (Mouse Drag / Wheel, No Arrows) -->
+                <div
+                    x-data="{
+                        isDown: false,
+                        startX: 0,
+                        scrollLeft: 0,
+                        startDrag(e) {
+                            if (e.button !== 0) return;
+                            this.isDown = true;
+                            this.startX = e.pageX - this.$refs.testiTrack.offsetLeft;
+                            this.scrollLeft = this.$refs.testiTrack.scrollLeft;
+                        },
+                        stopDrag() {
+                            this.isDown = false;
+                        },
+                        onDrag(e) {
+                            if (!this.isDown) return;
+                            e.preventDefault();
+                            const x = e.pageX - this.$refs.testiTrack.offsetLeft;
+                            const walk = (x - this.startX) * 1.4;
+                            this.$refs.testiTrack.scrollLeft = this.scrollLeft - walk;
+                        },
+                        onWheel(e) {
+                            const track = this.$refs.testiTrack;
+                            const delta = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
+                            const maxScroll = track.scrollWidth - track.clientWidth;
+                            if (delta !== 0 && maxScroll > 0 && ((delta < 0 && track.scrollLeft > 0) || (delta > 0 && track.scrollLeft < maxScroll - 1))) {
+                                track.scrollLeft += delta;
+                                e.preventDefault();
+                            }
+                        }
+                    }"
+                >
+                    <div
+                        x-ref="testiTrack"
+                        @mousedown="startDrag($event)"
+                        @mouseleave="stopDrag()"
+                        @mouseup="stopDrag()"
+                        @mousemove="onDrag($event)"
+                        @wheel="onWheel($event)"
+                        :class="{ 'is-dragging': isDown }"
+                        class="blog-slider-track flex gap-6 overflow-x-auto snap-x snap-mandatory py-2 cursor-grab"
+                    >
+                        @foreach($testimonials as $testi)
+                            <div class="w-[82vw] sm:w-[320px] lg:w-[330px] shrink-0 snap-start bg-[#FFFEFC] rounded-3xl p-6 border border-[#E8E2D9] shadow-[0_2px_10px_rgba(41,41,41,0.04)] hover:shadow-lg transition-all duration-300 flex flex-col justify-between space-y-4">
+                                <div class="space-y-3">
+                                    <!-- Star Rating -->
+                                    <div class="flex items-center gap-1 text-amber-400">
+                                        @for($i = 1; $i <= 5; $i++)
+                                            <svg class="w-4 h-4 {{ $i <= $testi->rating ? 'fill-amber-400 text-amber-400' : 'fill-gray-200 text-gray-200' }}" viewBox="0 0 20 20" fill="currentColor">
+                                                <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                                            </svg>
+                                        @endfor
+                                    </div>
+
+                                    <!-- Content Quote -->
+                                    <p class="text-xs sm:text-sm text-[#292929] leading-relaxed italic">
+                                        "{{ __($testi->content) }}"
+                                    </p>
                                 </div>
 
-                                <!-- Content Quote -->
-                                <p class="text-xs sm:text-sm text-[#292929] leading-relaxed italic">
-                                    "{{ __($testi->content) }}"
-                                </p>
-                            </div>
-
-                            <div class="pt-4 border-t border-[#E8E2D9] space-y-0.5">
-                                <p class="font-bold text-sm text-[#292929] leading-tight">
-                                    {{ $testi->client_name }}
-                                </p>
-                                @if($testi->client_title)
-                                    <p class="text-[11px] text-[#6F6A63] leading-tight">
-                                        {{ __($testi->client_title) }}
+                                <div class="pt-4 border-t border-[#E8E2D9] space-y-0.5">
+                                    <p class="font-bold text-sm text-[#292929] leading-tight">
+                                        {{ $testi->client_name }}
                                     </p>
-                                @endif
-                                @if($testi->location)
-                                    <span class="inline-block mt-1 text-[10px] font-bold text-[#ac0c0c] bg-red-50 px-2 py-0.5 rounded-md">
-                                        {{ __($testi->location) }}
-                                    </span>
-                                @endif
+                                    @if($testi->client_title)
+                                        <p class="text-[11px] text-[#6F6A63] leading-tight">
+                                            {{ __($testi->client_title) }}
+                                        </p>
+                                    @endif
+                                    @if($testi->location)
+                                        <span class="inline-block mt-1 text-[10px] font-bold text-[#ac0c0c] bg-red-50 px-2 py-0.5 rounded-md">
+                                            {{ __($testi->location) }}
+                                        </span>
+                                    @endif
+                                </div>
                             </div>
-                        </div>
-                    @endforeach
+                        @endforeach
+                    </div>
                 </div>
             </div>
         </section>
