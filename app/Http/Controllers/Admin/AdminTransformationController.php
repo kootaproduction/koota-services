@@ -30,7 +30,7 @@ class AdminTransformationController extends Controller
         $transformations = $query->orderBy('order')->latest()->paginate(12)->withQueryString();
         $totalCount = Transformation::count();
         $featuredCount = Transformation::where('is_featured', true)->count();
-        $categories = ['Home Cleaning', 'Perbaikan Rumah', 'Pengangkutan Sampah'];
+        $categories = ['Home Cleaning', 'Pembersihan Rumah', 'Perbaikan Rumah', 'Pengangkutan Sampah'];
 
         return view('admin.transformations.index', compact('transformations', 'totalCount', 'featuredCount', 'categories'));
     }
@@ -38,7 +38,7 @@ class AdminTransformationController extends Controller
     public function create()
     {
         $services = Service::orderBy('title')->get();
-        $categories = ['Home Cleaning', 'Perbaikan Rumah', 'Pengangkutan Sampah'];
+        $categories = ['Home Cleaning', 'Pembersihan Rumah', 'Perbaikan Rumah', 'Pengangkutan Sampah'];
         $maxOrder = (Transformation::max('order') ?? 0) + 1;
 
         return view('admin.transformations.create', compact('services', 'categories', 'maxOrder'));
@@ -90,7 +90,7 @@ class AdminTransformationController extends Controller
     public function edit(Transformation $transformation)
     {
         $services = Service::orderBy('title')->get();
-        $categories = ['Home Cleaning', 'Perbaikan Rumah', 'Pengangkutan Sampah'];
+        $categories = ['Home Cleaning', 'Pembersihan Rumah', 'Perbaikan Rumah', 'Pengangkutan Sampah'];
 
         return view('admin.transformations.edit', compact('transformation', 'services', 'categories'));
     }

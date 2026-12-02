@@ -22,8 +22,14 @@ class AdminProjectController extends Controller
         $services = Service::orderBy('title')->get();
         $categories = [
             'Cleaning Service',
+            'Pembersihan Dapur Rumah',
+            'Pembersihan Sofa Kain',
             'Pengangkutan Sampah',
+            'Puing Sisa Renovasi Bangunan',
+            'Pembuangan Barang Bekas Besar',
             'Jasa Tukang & Renovasi',
+            'Perbaikan Dinding Lembap',
+            'Panel Listrik Rumah',
             'IPAL',
         ];
         return view('admin.projects.create', compact('services', 'categories'));
@@ -86,8 +92,14 @@ class AdminProjectController extends Controller
         $services = Service::orderBy('title')->get();
         $categories = [
             'Cleaning Service',
+            'Pembersihan Dapur Rumah',
+            'Pembersihan Sofa Kain',
             'Pengangkutan Sampah',
+            'Puing Sisa Renovasi Bangunan',
+            'Pembuangan Barang Bekas Besar',
             'Jasa Tukang & Renovasi',
+            'Perbaikan Dinding Lembap',
+            'Panel Listrik Rumah',
             'IPAL',
         ];
         return view('admin.projects.edit', compact('project', 'services', 'categories'));

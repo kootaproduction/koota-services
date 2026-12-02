@@ -40,7 +40,7 @@
                 $narrativeP2 = "Focus your valuable time on family or career. Leave the deep cleaning entirely to us. Our team handles every narrow corner, tile grout, toilet limescale, and sofa crevice with high precision.";
                 $narrativeP3 = "Backed by honest and dedicated on-site staff, we ensure the cleaning process runs orderly and safe for all your valuable furnishings.";
 
-                $categories = ["Residential Homes", "Apartments & Studios", "Bathroom Scale Cleaning", "Mattress & Sofa Mite Vacuum", "Post-Renovation Cleaning"];
+                $categories = ["Residential Homes", "Apartments & Studios", "Bathroom Scale Cleaning", "Mattress & Sofa Mite Vacuum", "Post-Renovation Cleaning", "Kitchen Cleaning", "Fabric Sofa Cleaning"];
                 $seeMoreText = "View Home Cleaning Documentation";
 
                 $testimonials = [
@@ -91,7 +91,7 @@
                 $narrativeP2 = "Fokuskan waktu berharga Anda untuk berkumpul bersama keluarga atau menjalankan karir. Serahkan urusan pembersihan menyeluruh sepenuhnya kepada kami. Tim kami menangani setiap sudut sempit, nat keramik, kerak toilet, dan sela sofa dengan tingkat ketelitian tinggi.";
                 $narrativeP3 = "Didukung oleh staf pelaksana on-site yang jujur dan berdedikasi, kami memastikan proses pembersihan berjalan tertib dan aman bagi seluruh perabotan berharga Anda.";
 
-                $categories = ["Rumah Residensial", "Apartemen & Studio", "Pembersihan Kerak Kamar Mandi", "Sedot Tungau Kasur & Sofa", "Pembersihan Pasca Renovasi"];
+                $categories = ["Rumah Residensial", "Apartemen & Studio", "Pembersihan Kerak Kamar Mandi", "Sedot Tungau Kasur & Sofa", "Pembersihan Pasca Renovasi", "Pembersihan Dapur Rumah", "Pembersihan Sofa Kain"];
                 $seeMoreText = "Lihat Dokumentasi Pembersihan Rumah";
 
                 $testimonials = [
@@ -144,7 +144,7 @@
                 $narrativeP2 = "Leave confusing and hazardous technical tasks like high-voltage wiring or high roof leaks to certified experts equipped with standard protective gear.";
                 $narrativeP3 = "The result you receive is sturdy structural integrity, clean installations, and worry-free living.";
 
-                $categories = ["Pipes & Drainage Repair", "Electrical & Breaker Panels", "Roof & Leak Repair", "Residential AC Service", "Painting & Ceilings"];
+                $categories = ["Pipes & Drainage Repair", "Electrical & Breaker Panels", "Roof & Leak Repair", "Residential AC Service", "Painting & Ceilings", "Damp Wall Repair", "Home Electrical Panel"];
                 $seeMoreText = "View Home Repair Documentation";
 
                 $testimonials = [
@@ -195,7 +195,7 @@
                 $narrativeP2 = "Serahkan urusan teknis yang membingungkan dan berbahaya seperti kelistrikan atau atap bocor sepenuhnya kepada para ahlinya. Tim kami dilengkapi peralatan proteksi standar dan perkakas presisi tinggi.";
                 $narrativeP3 = "Hasil pengerjaan yang Anda dapatkan adalah struktur yang kokoh, instalasi yang rapi, dan rasa tenang bebas cemas.";
 
-                $categories = ["Perbaikan Pipa & Saluran", "Kelistrikan & Panel Listrik", "Perbaikan Atap & Bocor", "Servis AC Rumah", "Pengecatan & Plafon"];
+                $categories = ["Perbaikan Pipa & Saluran", "Kelistrikan & Panel Listrik", "Perbaikan Atap & Bocor", "Servis AC Rumah", "Pengecatan & Plafon", "Perbaikan Dinding Lembap", "Panel Listrik Rumah"];
                 $seeMoreText = "Lihat Dokumentasi Perbaikan Rumah";
 
                 $testimonials = [
@@ -327,9 +327,9 @@
         }
 
         if ($isCleaning) {
-            $canonicalCategories = ["Rumah Residensial", "Apartemen & Studio", "Pembersihan Kerak Kamar Mandi", "Sedot Tungau Kasur & Sofa", "Pembersihan Pasca Renovasi"];
+            $canonicalCategories = ["Rumah Residensial", "Apartemen & Studio", "Pembersihan Kerak Kamar Mandi", "Sedot Tungau Kasur & Sofa", "Pembersihan Pasca Renovasi", "Pembersihan Dapur Rumah", "Pembersihan Sofa Kain"];
         } elseif ($isTukang) {
-            $canonicalCategories = ["Perbaikan Pipa & Saluran", "Kelistrikan & Panel Listrik", "Perbaikan Atap & Bocor", "Servis AC Rumah", "Pengecatan & Plafon"];
+            $canonicalCategories = ["Perbaikan Pipa & Saluran", "Kelistrikan & Panel Listrik", "Perbaikan Atap & Bocor", "Servis AC Rumah", "Pengecatan & Plafon", "Perbaikan Dinding Lembap", "Panel Listrik Rumah"];
         } else {
             $canonicalCategories = ["Sampah Residensial Terjadwal", "Sampah Komersial Kafe & Resto", "Puing Sisa Renovasi Bangunan", "Pembuangan Barang Bekas Besar", "Sampah Acara & Pameran"];
         }
@@ -485,19 +485,36 @@
                     @endphp
 
                     @foreach($catProjects as $dp)
-                        <div x-show="activeIdx === {{ $cIdx }}"
+                        <a href="{{ route('portfolio.show', $dp) }}"
+                             x-show="activeIdx === {{ $cIdx }}"
                              x-transition:enter="transition ease-out duration-300"
                              x-transition:enter-start="opacity-0 scale-95"
                              x-transition:enter-end="opacity-100 scale-100"
-                             class="rounded-3xl overflow-hidden shadow-[0_2px_10px_rgba(41,41,41,0.04)] hover:shadow-lg transition-all duration-300 border border-[#E8E2D9] bg-[#FFFEFC] group aspect-[4/3] relative">
-                            <img src="{{ $dp->image }}" alt="{{ __($dp->title) }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent flex flex-col justify-end p-5">
+                             class="block rounded-3xl overflow-hidden shadow-[0_2px_10px_rgba(41,41,41,0.04)] hover:shadow-lg transition-all duration-300 border border-[#E8E2D9] bg-[#FFFEFC] group aspect-[4/3] relative">
+                            @php
+                                $projectPhotos = array_values(array_unique(array_filter(array_merge([$dp->image], $dp->gallery_images ?? []))));
+                            @endphp
+                            @if(count($projectPhotos) >= 2)
+                                <div class="grid grid-cols-2 w-full h-full">
+                                    <div class="relative border-r border-white/40 overflow-hidden">
+                                        <img src="{{ $projectPhotos[0] }}" alt="{{ __($dp->title) }} - Sebelum" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                        <span class="absolute bottom-3 left-3 px-2 py-1 rounded-md bg-red-600 text-white text-[9px] font-black uppercase">Sebelum</span>
+                                    </div>
+                                    <div class="relative overflow-hidden">
+                                        <img src="{{ $projectPhotos[1] }}" alt="{{ __($dp->title) }} - Sesudah" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                        <span class="absolute bottom-3 right-3 px-2 py-1 rounded-md bg-emerald-600 text-white text-[9px] font-black uppercase">Sesudah</span>
+                                    </div>
+                                </div>
+                            @else
+                                <img src="{{ $dp->image }}" alt="{{ __($dp->title) }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            @endif
+                            <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/55 to-transparent flex flex-col justify-end p-5 pt-14">
                                 @if($dp->location)
                                     <span class="text-[10px] font-bold text-red-300 uppercase tracking-wider mb-1">{{ $dp->location }}</span>
                                 @endif
                                 <span class="text-xs sm:text-sm font-bold text-white drop-shadow-sm leading-snug">{{ __($dp->title) }}</span>
                             </div>
-                        </div>
+                        </a>
                     @endforeach
                 @endforeach
             </div>

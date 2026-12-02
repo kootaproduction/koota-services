@@ -145,6 +145,91 @@
                             @endif
                         </div>
 
+                        @php
+                            $articleDetails = [
+                                'Home Cleaning' => [
+                                    'title' => 'Langkah Praktis Sebelum dan Sesudah Pembersihan',
+                                    'intro' => 'Hasil pembersihan akan lebih optimal bila ruang dipersiapkan dengan baik dan perawatan lanjutan dilakukan secara konsisten.',
+                                    'steps' => [
+                                        'Selesaikan barang-barang kecil dan rapikan permukaan agar semua sudut dapat dijangkau oleh tim.',
+                                        'Catat area bermasalah, seperti kerak membandel, noda lama, tungau, atau permukaan sensitif.',
+                                        'Biarkan ruangan berventilasi setelah proses selesai dan hindari penggunaan area basah sampai permukaan benar-benar kering.',
+                                    ],
+                                    'warningTitle' => 'Hal yang Perlu Diperhatikan',
+                                    'warning' => 'Gunakan larutan pembersih sesuai bahan permukaan. Paduan chemical yang tidak tepat dapat memudarkan cat, merusak nat keramik, atau meninggalkan residu berbahaya.',
+                                    'professionalTitle' => 'Kapan Memerlukan Tim Profesional',
+                                    'professional' => 'Hubungi tenaga profesional apabila debu tersimpan di serat kain dalam, kerak telah menahun, rumah baru selesai renovasi, atau anggota keluarga memiliki alergi atau masalah pernapasan.',
+                                ],
+                                'Perbaikan Rumah' => [
+                                    'title' => 'Langkah Pemeriksaan Aman Sebelum Perbaikan',
+                                    'intro' => 'Diagnosis awal membantu mempersempit sumber kerusakan sehingga perbaikan tidak berhenti pada permukaan saja.',
+                                    'steps' => [
+                                        'Matikan suplai air atau listrik pada titik yang bermasalah sebelum dilakukan pemeriksaan.',
+                                        'Dokumentasikan lokasi noda, suara tidak normal, bau, percikan, atau bagian yang mulai rusak.',
+                                        'Jangan membongkar dinding, panel, atau instalasi bila penyebab kerusakan belum dipastikan.',
+                                    ],
+                                    'warningTitle' => 'Hal yang Perlu Diperhatikan',
+                                    'warning' => 'Jangan menambah beban MCB, menutup kebocoran dengan tambalan sementara, atau memperbaiki kabel terbuka sendiri tanpa peralatan pengaman.',
+                                    'professionalTitle' => 'Kapan Memerlukan Teknisi',
+                                    'professional' => 'Segera minta inspeksi teknisi jika muncul bau menyengat, kabel panas, MCB sering trip, pompa terus menyala, atau cat dinding menjadi lembap dan menggelembung.',
+                                ],
+                                'Pengangkutan Sampah' => [
+                                    'title' => 'Persiapan Agar Pengangkutan Berjalan Lancar',
+                                    'intro' => 'Pemilahan awal dan penempatan sampah pada titik yang aman memudahkan petugas sekaligus menjaga lingkungan sekitar.',
+                                    'steps' => [
+                                        'Pisahkan sampah organik, kering, bahan berbahaya, dan barang berukuran besar.',
+                                        'Tutup wadah rapat dan pastikan kantong tidak bocor agar tidak meninggalkan genangan atau bau.',
+                                        'Siapkan jalur angkut yang aman serta informasikan perkiraan volume kepada tim operasional.',
+                                    ],
+                                    'warningTitle' => 'Hal yang Perlu Diperhatikan',
+                                    'warning' => 'Jangan mencampur cat, oli, aki, bahan kimia, limbah tajam, atau barang berbahaya ke dalam kantong sampah rumah tangga biasa.',
+                                    'professionalTitle' => 'Kapan Memerlukan Armada Profesional',
+                                    'professional' => 'Gunakan layanan on-demand atau terjadwal untuk puing renovasi, barang bulky, volume besar, atau kondisi yang tidak memungkinkan dibawa kendaraan pribadi.',
+                                ],
+                            ];
+                            $articleDetail = $articleDetails[$post->category] ?? [
+                                'title' => 'Panduan Praktis untuk Hasil yang Lebih Baik',
+                                'intro' => 'Persiapan, pemeriksaan menyeluruh, dan tindak lanjut yang teratur membantu masalah tidak berulang.',
+                                'steps' => [
+                                    'Lakukan pemeriksaan awal agar penyebab masalah dapat dipahami sebelum memilih solusi.',
+                                    'Ikuti urutan pekerjaan dan jangan meninggalkan tahapan pemeriksaan yang penting.',
+                                    'Catat hasilnya untuk mempermudah perawatan dan penanganan lanjutan.',
+                                ],
+                                'warningTitle' => 'Hal yang Perlu Diperhatikan',
+                                'warning' => 'Tambalan sementara tidak selalu menyelesaikan akar masalah. Pastikan semua pekerjaan dilakukan sesuai standar keselamatan.',
+                                'professionalTitle' => 'Kapan Memerlukan Bantuan Profesional',
+                                'professional' => 'Gunakan teknisi atau armada berpengalaman ketika pekerjaan berisiko, membutuhkan peralatan khusus, atau hasilnya memengaruhi keselamatan keluarga.',
+                            ];
+                        @endphp
+
+                        <div class="mt-10 pt-8 border-t border-[#E8E2D9] blog-rich-content">
+                            <h2>{{ $articleDetail['title'] }}</h2>
+                            <p>{{ $articleDetail['intro'] }}</p>
+                            <ol>
+                                @foreach($articleDetail['steps'] as $step)
+                                    <li>{{ $step }}</li>
+                                @endforeach
+                            </ol>
+
+                            <h2>{{ $articleDetail['warningTitle'] }}</h2>
+                            <p>{{ $articleDetail['warning'] }}</p>
+
+                            <h2>{{ $articleDetail['professionalTitle'] }}</h2>
+                            <p>{{ $articleDetail['professional'] }}</p>
+
+                            <blockquote>
+                                Konsultasi lebih awal dapat mencegah kerusakan kecil menjadi masalah besar, sekaligus membantu Anda memilih metode, estimasi waktu, dan anggaran yang paling tepat.
+                            </blockquote>
+
+                            <h2>Ringkasan Singkat</h2>
+                            <ul>
+                                <li>Kenali gejala dan sumber masalah sejak dini.</li>
+                                <li>Gunakan metode yang sesuai dengan kondisi dan bahan pada lokasi.</li>
+                                <li>Pastikan area aman sebelum dan sesudah pekerjaan.</li>
+                                <li>Gunakan bantuan profesional untuk kasus berisiko atau volume kerja besar.</li>
+                            </ul>
+                        </div>
+
 
 
                         <!-- Article Tags & Share Strip -->

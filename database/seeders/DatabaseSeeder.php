@@ -812,6 +812,97 @@ class DatabaseSeeder extends Seeder
             'is_featured' => false,
         ]);
 
+        // Proyek before & after baru dari dokumentasi terbaru
+        Project::create([
+            'service_id' => $cleaningService->id,
+            'category_name' => 'Pembersihan Dapur Rumah',
+            'title' => 'Pembersihan Dapur Rumah',
+            'slug' => 'pembersihan-dapur-rumah',
+            'description' => 'Pembersihan noda minyak, kerak, debu, dan sisa makanan pada seluruh area dapur. Peralatan dapur ditata kembali agar terlihat bersih, aman, dan mudah digunakan.',
+            'client' => 'Pelanggan Rumah Tinggal',
+            'location' => 'Surabaya',
+            'completion_date' => 'Desember 2026',
+            'image' => '/images/transformations/1_before.png',
+            'gallery_images' => ['/images/transformations/1_before.png', '/images/transformations/1_after.png'],
+            'is_video' => false,
+            'is_featured' => true,
+        ]);
+
+        Project::create([
+            'service_id' => $cleaningService->id,
+            'category_name' => 'Pembersihan Sofa Kain',
+            'title' => 'Pembersihan Sofa Kain',
+            'slug' => 'pembersihan-sofa-kain',
+            'description' => 'Pembersihan debu, noda, dan kotoran pada permukaan serta sela-sela sofa kain ruang tamu dengan metode yang sesuai serat kain.',
+            'client' => 'Pelanggan Rumah Tinggal',
+            'location' => 'Sidoarjo',
+            'completion_date' => 'Desember 2026',
+            'image' => '/images/transformations/2_before.png',
+            'gallery_images' => ['/images/transformations/2_before.png', '/images/transformations/2_after.png'],
+            'is_video' => false,
+            'is_featured' => true,
+        ]);
+
+        Project::create([
+            'service_id' => $handymanService->id,
+            'category_name' => 'Perbaikan Dinding Lembap',
+            'title' => 'Perbaikan Dinding Lembap',
+            'slug' => 'perbaikan-dinding-lembap',
+            'description' => 'Pengikisan cat mengelupas, penanganan permukaan dinding lembap, finishing acian, dan pengecatan ulang dengan warna netral.',
+            'client' => 'Pelanggan Rumah Tinggal',
+            'location' => 'Gresik',
+            'completion_date' => 'Desember 2026',
+            'image' => '/images/transformations/3_before.png',
+            'gallery_images' => ['/images/transformations/3_before.png', '/images/transformations/3_after.png'],
+            'is_video' => false,
+            'is_featured' => true,
+        ]);
+
+        Project::create([
+            'service_id' => $handymanService->id,
+            'category_name' => 'Panel Listrik Rumah',
+            'title' => 'Perbaikan Panel Listrik Rumah',
+            'slug' => 'perbaikan-panel-listrik-rumah',
+            'description' => 'Perbaikan boks dan penutup panel listrik, perapian jalur kabel, serta penataan pipa pelindung agar instalasi lebih aman dan rapi.',
+            'client' => 'Pelanggan Rumah Tinggal',
+            'location' => 'Surabaya',
+            'completion_date' => 'Desember 2026',
+            'image' => '/images/transformations/4_before.png',
+            'gallery_images' => ['/images/transformations/4_before.png', '/images/transformations/4_after.png'],
+            'is_video' => false,
+            'is_featured' => true,
+        ]);
+
+        Project::create([
+            'service_id' => $wasteService->id,
+            'category_name' => 'Puing Sisa Renovasi Bangunan',
+            'title' => 'Pengangkutan Puing Renovasi',
+            'slug' => 'pengangkutan-puing-renovasi',
+            'description' => 'Pengangkutan puing pecahan keramik, bata, semen, dan karung bekas renovasi dari area depan rumah hingga area bersih dari sisa material.',
+            'client' => 'Pelanggan Rumah Tinggal',
+            'location' => 'Malang',
+            'completion_date' => 'Desember 2026',
+            'image' => '/images/transformations/5_before.png',
+            'gallery_images' => ['/images/transformations/5_before.png', '/images/transformations/5_after.png'],
+            'is_video' => false,
+            'is_featured' => true,
+        ]);
+
+        Project::create([
+            'service_id' => $wasteService->id,
+            'category_name' => 'Pembuangan Barang Bekas Besar',
+            'title' => 'Pengangkutan Barang Bekas Besar',
+            'slug' => 'pengangkutan-barang-bekas-besar',
+            'description' => 'Pengangkutan sofa lama, kasur, lemari kayu, kardus, dan barang bekas berukuran besar dari gang rumah hingga area kembali bersih.',
+            'client' => 'Pelanggan Rumah Tinggal',
+            'location' => 'Jakarta',
+            'completion_date' => 'Desember 2026',
+            'image' => '/images/transformations/6_before.png',
+            'gallery_images' => ['/images/transformations/6_before.png', '/images/transformations/6_after.png'],
+            'is_video' => false,
+            'is_featured' => true,
+        ]);
+
         // Video Highlight Reels Projects (1 Distinct Video per Service)
         Project::create([
             'service_id' => $cleaningService->id,
@@ -951,6 +1042,8 @@ class DatabaseSeeder extends Seeder
             'is_featured' => false,
             'published_at' => now()->subDays(12),
         ]);
+
+        $this->call(UpdatePostContentSeeder::class);
 
         // 6. FAQs Data
         Faq::create([

@@ -83,6 +83,61 @@ class UpdatePostContentSeeder extends Seeder
                 $post->update($data);
             }
         }
+
+        $categoryGuides = [
+            'Home Cleaning' => '<h2>Panduan Persiapan dan Perawatan Setelah Pembersihan</h2>
+<p>Agar hasil pembersihan bertahan lebih lama, keluarkan barang kecil dari permukaan, rapikan alur masuk tim, dan siapkan ventilasi ruangan. Setelah pekerja selesai, biarkan lantai, kain, atau permukaan basah benar-benar kering sebelum digunakan kembali.</p>
+<h2>Jadwal Perawatan yang Direkomendasikan</h2>
+<p>Pembersihan permukaan dapat dilakukan setiap minggu, sedangkan deep cleaning lantai, nat, sofa, kasur, dan karpet sebaiknya dijadwalkan secara berkala. Rumah dengan anak kecil, lansia, hewan peliharaan, atau riwayat alergi memerlukan pembersihan lebih sering.</p>
+<h2>Kesalahan Umum yang Perlu Dihindari</h2>
+<ul>
+<li>Memakai pemutih atau desinfektan terlalu pekat pada permukaan sensitif.</li>
+<li>Mencampur beberapa chemical pembersih sekaligus.</li>
+<li>Mengabaikan sudut tersembunyi dan area di bawah furnitur.</li>
+<li>Kembali menggunakan permukaan sebelum residu benar-benar kering.</li>
+</ul>
+<h2>Langkah Saat Anda Membutuhkan Bantuan Profesional</h2>
+<p>Hubungi tim profesional bila kerak telah menahun, sofa menyerap noda dalam, debu tertimbun pada serat kasur, atau rumah baru selesai renovasi. Tim berpengalaman dapat memilih metode dan perlengkapan yang tepat tanpa merusak permukaan.</p>',
+            'Perbaikan Rumah' => '<h2>Pemeriksaan Awal Sebelum Perbaikan Dilakukan</h2>
+<p>Identifikasi kapan masalah mulai muncul, apakah diikuti bau, suara, panas, rembesan, atau perubahan pada utilitas rumah. Catat lokasi tepatnya dan hindari membongkar bagian yang dapat memperluas kerusakan sebelum penyebabnya diketahui.</p>
+<h2>Poin Keselamatan yang Tidak Boleh Diabaikan</h2>
+<ul>
+<li>Matikan suplai air atau listrik pada titik kerusakan saat diperlukan.</li>
+<li>Jangan menambah beban MCB atau mengganti komponen tanpa pengetahuan teknis.</li>
+<li>Gunakan sepatu pengaman, sarung tangan, dan perlengkapan kerja yang sesuai.</li>
+<li>Jangan menutup kebocoran atau korsleting hanya dengan tambalan sementara.</li>
+</ul>
+<h2>Perawatan Preventif untuk Mencegah Kerusakan Berulang</h2>
+<p>Periksa talang, sambungan pipa, panel listrik, ventilasi, dan permukaan dinding secara berkala. Penanganan kecil yang dilakukan sejak awal dapat mencegah kerusakan lebih luas pada plafon, furnitur, dan struktur bangunan.</p>
+<h2>Kapan Memanggil Teknisi Profesional</h2>
+<p>Segera panggil teknisi bila ada kabel panas, MCB sering trip, stop kontak menghitam, pompa terus menyala, cat menggelembung, atau rembesan membentuk jaringan luas. Kondisi tersebut memerlukan diagnosis dan peralatan pengaman khusus.</p>',
+            'Pengangkutan Sampah' => '<h2>Pemilahan Sederhana Sebelum Sampah Diangkut</h2>
+<p>Pisahkan sampah organik, kertas dan kardus, botol plastik, kaca, serta barang berukuran besar. Membungkus sampah basah dengan rapat dan menutup wadah dapat mencegah bau, genangan lindi, lalat, serta pencemaran area sekitar.</p>
+<h2>Barang yang Memerlukan Penanganan Khusus</h2>
+<ul>
+<li>Bahan kimia rumah tangga, oli, aki, cat, dan pestisida.</li>
+<li>Serpihan kaca atau logam tajam yang harus dibungkus aman.</li>
+<li>Baterai bekas dan elektronik yang tidak boleh dicampur sampah biasa.</li>
+<li>Puing, semen, bata, genteng, dan barang renovasi berkapasitas besar.</li>
+</ul>
+<h2>Persiapan Armada dan Titik Pengambilan</h2>
+<p>Pastikan jalur dari rumah menuju titik penjemputan bebas hambatan, informasikan perkiraan volume dan jenis barang, serta siapkan petugas untuk membuka area sempit. Hal ini mempercepat proses bongkar muat dan menghindari kerusakan pada pagar atau akses jalan.</p>
+<h2>Memilih Jadwal Rutin atau Pengangkutan Insidental</h2>
+<p>Jadwal rutin cocok untuk rumah tangga, klaster, kafe, atau restoran dengan timbulan sampah tetap. Pengangkutan insidental lebih tepat untuk pindahan, renovasi, puing bangunan, serta barang bulky yang tidak muat dalam jadwal harian.</p>',
+        ];
+
+        foreach (Post::all() as $post) {
+            if (str_contains((string) $post->content, 'Panduan Persiapan') || str_contains((string) $post->content, 'Pemeriksaan Awal') || str_contains((string) $post->content, 'Pemilahan Sederhana')) {
+                continue;
+            }
+
+            $guide = $categoryGuides[$post->category] ?? null;
+            if ($guide) {
+                $post->update([
+                    'content' => trim((string) $post->content) . $guide,
+                ]);
+            }
+        }
     }
 }
 

@@ -16,6 +16,19 @@
     <!-- Main Portfolio Grid & Filter Section -->
     <section class="py-16 bg-white" x-data="{ currentFilter: '{{ $category ?? 'All' }}' }">
         <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto space-y-3">
+                <span class="inline-flex items-center px-3.5 py-1 rounded-full text-[11px] font-bold uppercase tracking-widest bg-[#EFEBE3] text-[#ac0c0c] border border-[#E8E2D9]">
+                    {{ __('Transformasi Before & After') }}
+                </span>
+                <h1 class="text-3xl sm:text-4xl font-extrabold text-[#292929] tracking-tight">
+                    {{ __('Portofolio Hasil Pengerjaan Nyata') }}
+                </h1>
+                <p class="text-xs sm:text-sm text-[#6F6A63] leading-relaxed max-w-2xl mx-auto">
+                    {{ __('Lihat perbandingan kondisi sebelum dan sesudah pengerjaan oleh tim teknisi berpengalaman KOOTA SERVICES di setiap kategori layanan.') }}
+                </p>
+            </div>
+
             <!-- Filter Pills -->
             <div class="flex flex-wrap justify-center gap-2.5">
                 <button @click="currentFilter = 'All'" :class="currentFilter === 'All' || currentFilter === 'Semua' ? 'bg-[#ac0c0c] text-white shadow-md' : 'bg-white text-[#292929] border border-[#E8E2D9] hover:bg-[#EFEBE3]'" class="px-6 py-2.5 rounded-full text-xs font-bold transition-all">
@@ -32,101 +45,66 @@
                 </button>
             </div>
 
-            <!-- Portfolio Cards Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                @forelse($projects->where('is_video', false) as $project)
-                    @php
-                        $previewPhotos = array_values(array_unique(array_filter(array_merge([$project->image], $project->gallery_images ?? []))));
-                    @endphp
-                    <div x-data="{ galleryOpen: false, touchInteraction: false }"
-                         @pointerenter="if ($event.pointerType === 'mouse') galleryOpen = true"
-                         @pointerleave="if ($event.pointerType === 'mouse' && !$el.contains(document.activeElement)) galleryOpen = false"
-                         @pointerdown="touchInteraction = $event.pointerType === 'touch'"
-                         @pointerup="touchInteraction = false"
-                         @pointercancel="touchInteraction = false"
-                         @focusin="if (!touchInteraction) galleryOpen = true"
-                         @focusout="if (!$el.contains($event.relatedTarget)) galleryOpen = false"
-                         x-show="currentFilter === 'All' || currentFilter === 'Semua' || currentFilter === '{{ $project->category_name }}' || '{{ $project->service->title ?? '' }}'.includes(currentFilter) || (currentFilter === 'Pembersihan Rumah' && ({{ $project->service_id }} === {{ $services->where('slug', 'home-cleaning')->first()->id ?? 28 }} || '{{ $project->category_name }}'.includes('Pembersihan') || '{{ $project->category_name }}'.includes('Cleaning') || '{{ $project->category_name }}'.includes('Residensial') || '{{ $project->category_name }}'.includes('Apartemen') || '{{ $project->category_name }}'.includes('Tungau') || '{{ $project->category_name }}'.includes('Renovasi'))) || (currentFilter === 'Perbaikan Rumah' && ({{ $project->service_id }} === {{ $services->where('slug', 'perbaikan-rumah')->first()->id ?? 29 }} || '{{ $project->category_name }}'.includes('Perbaikan') || '{{ $project->category_name }}'.includes('Tukang') || '{{ $project->category_name }}'.includes('Listrik') || '{{ $project->category_name }}'.includes('Pipa') || '{{ $project->category_name }}'.includes('Atap') || '{{ $project->category_name }}'.includes('AC') || '{{ $project->category_name }}'.includes('Plafon'))) || (currentFilter === 'Pengangkutan Sampah' && ({{ $project->service_id }} === {{ $services->where('slug', 'pengangkutan-sampah')->first()->id ?? 30 }} || '{{ $project->category_name }}'.includes('Sampah') || '{{ $project->category_name }}'.includes('Puing') || '{{ $project->category_name }}'.includes('Barang Bekas')))"
-                         x-transition 
-                         class="relative bg-[#FFFEFC] rounded-3xl border border-[#E8E2D9] shadow-xs hover:shadow-xl transition-all duration-300 group flex flex-col justify-between hover:-translate-y-1 hover:z-20 focus-within:z-20">
-
-                        <div>
-                            <!-- Card Image -->
-                            <div class="h-60 overflow-hidden relative bg-[#EFEBE3]">
-                                <img src="{{ $project->image }}" alt="{{ $project->title }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                                @if(count($previewPhotos) > 1)
-                                    <button type="button"
-                                            @click.stop="galleryOpen = !galleryOpen"
-                                            @focusin.stop
-                                            :aria-expanded="galleryOpen.toString()"
-                                            aria-label="{{ __('Tampilkan foto dokumentasi proyek') }}"
-                                            class="portfolio-gallery-toggle absolute inset-0 z-[5] rounded-t-3xl bg-transparent focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#ac0c0c]">
-                                    </button>
-                                @endif
-                                <div class="portfolio-category-badge-wrap">
-                                    <span class="portfolio-category-badge">
-                                        {{ __($project->category_name) }}
-                                    </span>
-                                </div>
+            <!-- Before & After Portfolio Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                @forelse($transformations as $item)
+                    <div x-show="currentFilter === 'All' || currentFilter === 'Semua' || currentFilter === '{{ $item->category }}' || (currentFilter === 'Pembersihan Rumah' && '{{ $item->category }}' === 'Home Cleaning') || (currentFilter === 'Home Cleaning' && '{{ $item->category }}' === 'Pembersihan Rumah')"
+                         x-transition
+                         class="bg-[#FFFEFC] rounded-3xl border border-[#E8E2D9] overflow-hidden shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between group hover:-translate-y-1">
+                        <!-- Before & After Comparison Frame -->
+                        <div class="grid grid-cols-2 h-56 sm:h-64 relative bg-gray-900 overflow-hidden">
+                            <div class="relative overflow-hidden">
+                                <img src="{{ $item->image_before }}" alt="{{ __($item->title) }} - {{ __('Sebelum') }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <span class="absolute bottom-3 left-3 px-2.5 py-1 rounded-lg text-[10px] font-black uppercase bg-red-600 text-white shadow-md">
+                                    {{ __('Sebelum') }}
+                                </span>
                             </div>
-
-                            @if(count($previewPhotos) > 1)
-                                <div class="pointer-events-none absolute left-1/2 top-[-1.25rem] z-30 w-[min(90vw,420px)] -translate-x-1/2">
-                                    <div x-show="galleryOpen"
-                                         x-transition:enter="transition ease-out duration-200"
-                                         x-transition:enter-start="opacity-0 translate-y-2"
-                                         x-transition:enter-end="opacity-100 translate-y-0"
-                                         x-transition:leave="transition ease-in duration-150"
-                                         x-transition:leave-start="opacity-100 translate-y-0"
-                                         x-transition:leave-end="opacity-0 translate-y-2"
-                                         style="display: none;"
-                                         class="portfolio-gallery-strip pointer-events-auto flex snap-x snap-mandatory gap-2 overflow-x-auto overscroll-x-contain px-1 pt-1 pb-2 md:cursor-grab"
-                                         x-data="{ dragging: false, startX: 0, startScrollLeft: 0, scrollWithWheel(event) { const delta = Math.abs(event.deltaX) > Math.abs(event.deltaY) ? event.deltaX : event.deltaY; const maxScroll = this.$el.scrollWidth - this.$el.clientWidth; if (delta && maxScroll > 0 && ((delta < 0 && this.$el.scrollLeft > 0) || (delta > 0 && this.$el.scrollLeft < maxScroll))) { this.$el.scrollLeft += delta; event.preventDefault(); } } }"
-                                         @pointerdown="if ($event.pointerType === 'mouse' && $event.button === 0) { dragging = true; startX = $event.clientX; startScrollLeft = $el.scrollLeft; $el.setPointerCapture($event.pointerId); }"
-                                         @pointermove="if (dragging) { $event.preventDefault(); $el.scrollLeft = startScrollLeft + startX - $event.clientX; }"
-                                         @pointerup="dragging = false"
-                                         @pointercancel="dragging = false"
-                                         @lostpointercapture="dragging = false"
-                                         @wheel="scrollWithWheel($event)"
-                                         :class="{ 'is-dragging': dragging }"
-                                         role="region"
-                                         aria-label="{{ __('Foto dokumentasi proyek') }}"
-                                         :tabindex="galleryOpen ? 0 : -1">
-                                        @foreach($previewPhotos as $photo)
-                                            <img src="{{ $photo }}"
-                                                 alt="{{ __($project->title) }} - {{ __('Foto') }} {{ $loop->iteration }}"
-                                                 draggable="false"
-                                                 class="portfolio-gallery-thumbnail h-24 w-32 shrink-0 snap-start rounded-2xl object-cover shadow-lg shadow-black/20 sm:h-28 sm:w-36">
-                                        @endforeach
-                                    </div>
-                                </div>
-                            @endif
-
-                            <!-- Content -->
-                            <div class="p-6 space-y-3">
-                                @if($project->location)
-                                    <p class="text-[11px] font-semibold text-[#6F6A63]">
-                                        {{ __($project->location) }}
-                                    </p>
-                                @endif
-
-                                <h3 class="text-lg font-bold text-[#292929] group-hover:text-[#ac0c0c] transition-colors leading-snug">
-                                    <a href="{{ route('portfolio.show', $project->id) }}">
-                                        {{ __($project->title) }}
-                                    </a>
-                                </h3>
-
-                                <p class="text-xs text-[#6F6A63] leading-relaxed line-clamp-3">
-                                    {{ __($project->description) }}
-                                </p>
+                            <div class="relative overflow-hidden border-l-2 border-white/40">
+                                <img src="{{ $item->image_after }}" alt="{{ __($item->title) }} - {{ __('Sesudah') }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg text-[10px] font-black uppercase bg-emerald-600 text-white shadow-md">
+                                    {{ __('Sesudah') }}
+                                </span>
                             </div>
                         </div>
 
-                        <!-- Action Link to Dedicated Detail Page -->
-                        <div class="px-6 pb-6 pt-2 border-t border-gray-50">
-                            <a href="{{ route('portfolio.show', $project->id) }}" class="inline-flex items-center gap-1.5 text-xs font-bold text-[#ac0c0c] hover:text-[#8f0a0a] transition-colors">
-                                <span>{{ __('Lihat Dokumentasi Proyek') }}</span>
-                            </a>
+                        <!-- Content -->
+                        <div class="p-6 sm:p-7 space-y-3 flex-1 flex flex-col justify-between">
+                            <div class="space-y-3">
+                                <div class="flex items-center justify-between gap-2">
+                                    <span class="text-xs font-bold text-[#ac0c0c] uppercase tracking-wider">
+                                        {{ __($item->category) }}
+                                    </span>
+                                    @if($item->location)
+                                        <span class="text-xs font-medium text-[#6F6A63]">
+                                            {{ __($item->location) }}
+                                        </span>
+                                    @endif
+                                </div>
+
+                                <h2 class="text-lg font-bold text-[#292929] group-hover:text-[#ac0c0c] transition-colors leading-snug">
+                                    {{ __($item->title) }}
+                                </h2>
+
+                                @if($item->description)
+                                    <p class="text-xs sm:text-sm text-[#6F6A63] leading-relaxed">
+                                        {{ __($item->description) }}
+                                    </p>
+                                @endif
+                            </div>
+
+                            <div class="pt-3 mt-2 border-t border-[#E8E2D9] flex items-center justify-between gap-4 text-xs text-[#6F6A63]">
+                                @if($item->duration)
+                                    <div>
+                                        <span>{{ __('Estimasi Waktu') }}:</span>
+                                        <span class="font-bold text-[#292929] ml-1">{{ __($item->duration) }}</span>
+                                    </div>
+                                @endif
+                                @if($item->service)
+                                    <a href="{{ route('services.show', $item->service->slug) }}" class="font-bold text-[#ac0c0c] hover:text-[#8f0a0a] transition-colors whitespace-nowrap ml-auto">
+                                        {{ __('Lihat Layanan') }} &rarr;
+                                    </a>
+                                @endif
+                            </div>
                         </div>
                     </div>
                 @empty
