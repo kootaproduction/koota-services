@@ -49,7 +49,8 @@
                     
                     <div class="space-y-2">
                         <p class="text-xs font-bold text-gray-700">Pilih File Gambar Baru:</p>
-                        <input type="file" name="hero_image_file" accept="image/*" @change="previewUrl = URL.createObjectURL($event.target.files[0])" class="text-xs text-gray-600 w-full">
+                        <p class="text-[11px] text-gray-500">Klik tombol pilih file untuk membuka galeri foto di perangkat Anda.</p>
+                        <input type="file" name="hero_image_file" accept="image/*" @change="previewUrl = URL.createObjectURL($event.target.files[0])" class="w-full cursor-pointer rounded-xl border border-red-200 bg-white p-2 text-xs text-gray-600 file:mr-3 file:cursor-pointer file:rounded-lg file:border-0 file:bg-[#ac0c0c] file:px-4 file:py-2.5 file:text-xs file:font-bold file:text-white hover:file:bg-[#8f0a0a] focus:outline-none focus:ring-2 focus:ring-[#ac0c0c]">
                     </div>
 
                     <div class="space-y-1 pt-2 border-t border-gray-200">
