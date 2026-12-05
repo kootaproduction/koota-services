@@ -99,6 +99,21 @@ return [
             'sslmode' => env('DB_SSLMODE', 'prefer'),
         ],
 
+        'maintenance' => [
+            'driver' => 'pgsql',
+            'url' => env('MAINTENANCE_DB_URL'),
+            'host' => env('MAINTENANCE_DB_HOST'),
+            'port' => env('MAINTENANCE_DB_PORT', '5432'),
+            'database' => env('MAINTENANCE_DB_DATABASE'),
+            'username' => env('MAINTENANCE_DB_USERNAME'),
+            'password' => env('MAINTENANCE_DB_PASSWORD'),
+            'charset' => 'utf8',
+            'prefix' => '',
+            'prefix_indexes' => true,
+            'search_path' => env('MAINTENANCE_DB_SCHEMA', 'public'),
+            'sslmode' => env('MAINTENANCE_DB_SSLMODE', 'require'),
+        ],
+
         'sqlsrv' => [
             'driver' => 'sqlsrv',
             'url' => env('DB_URL'),

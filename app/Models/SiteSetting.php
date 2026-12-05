@@ -14,6 +14,17 @@ class SiteSetting extends Model
         'value',
     ];
 
+    public function getConnectionName(): ?string
+    {
+        $connection = config('database.connections.maintenance');
+
+        if (!empty($connection['host']) && !empty($connection['database'])) {
+            return 'maintenance';
+        }
+
+        return parent::getConnectionName();
+    }
+
     public static function get($key, $default = null)
     {
         try {
