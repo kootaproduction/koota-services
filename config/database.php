@@ -101,7 +101,6 @@ return [
 
         'maintenance' => [
             'driver' => 'pgsql',
-            'url' => env('MAINTENANCE_DB_URL'),
             'host' => env('MAINTENANCE_DB_HOST'),
             'port' => env('MAINTENANCE_DB_PORT', '5432'),
             'database' => env('MAINTENANCE_DB_DATABASE'),
